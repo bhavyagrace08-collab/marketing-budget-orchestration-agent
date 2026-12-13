@@ -1,0 +1,197 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "timestamp_utc": "2026-12-13T08:22:08.773691+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_586",
+        "as_of": "2026-04-24"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=3, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_728",
+        "ad-limit_729",
+        "ad-limit_730",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_586",
+        "delivery_1287",
+        "delivery_1288",
+        "delivery_1289",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_2704",
+        "outcome-report_2705",
+        "outcome-report_2706",
+        "outcome-report_2707",
+        "outcome-report_2708",
+        "outcome-report_2709",
+        "outcome-report_2710",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_638",
+        "scope_639",
+        "secondary-report_1356",
+        "secondary-report_1357",
+        "secondary-report_1358"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:22:08.772528+00:00",
+        "case_id": "case_586",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8568,
+        "output_tokens": 728,
+        "thinking_tokens": 0,
+        "total_tokens": 9296,
+        "estimated_cost_usd": 0.00439,
+        "latency_sec": 2.54,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_75', 'scope_639')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_76\",\n      \"scope\": {\n        \"scope_id\": \"scope_638\"\n      },\n      \"allocation_usd\": 73\n    },\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_638\"\n      },\n      \"allocation_usd\": 82\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_638\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 96,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_75', 'scope_639')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 73
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 96,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 120,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_730",
+        "detail": "Signed indivisible booking for ad_76 in scope_638 for $73."
+      },
+      {
+        "source_id": "ad-limit_728",
+        "detail": "Signed indivisible booking for ad_75 in scope_638 for $139, with $82 remaining from the $155 budget after allocating ad_76."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and client instructions, the campaign allocates the $155 budget to Greater London (scope_638) across the two qualified fixed reservations. First, ad_76 is fully funded at its signed quote of $73. The remaining $82 of the $155 budget is allocated to ad_75, respecting its signed indivisible cap of $139 and exhausting the total available budget with zero unallocated funds."
+  },
+  "csv_row": {
+    "case_id": "case_586",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_638\"},\"allocation_usd\":73},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"allocation_usd\":82}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":96,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_638\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":120,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_730\",\"detail\":\"Signed indivisible booking for ad_76 in scope_638 for $73.\"},{\"source_id\":\"ad-limit_728\",\"detail\":\"Signed indivisible booking for ad_75 in scope_638 for $139, with $82 remaining from the $155 budget after allocating ad_76.\"}]",
+    "rationale": "Following the deterministic budget baseline and client instructions, the campaign allocates the $155 budget to Greater London (scope_638) across the two qualified fixed reservations. First, ad_76 is fully funded at its signed quote of $73. The remaining $82 of the $155 budget is allocated to ad_75, respecting its signed indivisible cap of $139 and exhausting the total available budget with zero unallocated funds."
+  }
+}

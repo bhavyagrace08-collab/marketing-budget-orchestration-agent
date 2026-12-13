@@ -1,0 +1,259 @@
+{
+  "case_id": "case_86",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "timestamp_utc": "2026-12-13T07:44:07.722254+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Loaded brief hersheys.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_86",
+        "ad-limit_863",
+        "ad-limit_865",
+        "ad-limit_867",
+        "ad-limit_868",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_86",
+        "creme-bars-15s-1419606686685883.mp4",
+        "creme-bars-6s-1071196952278470.mp4",
+        "delivery_1995",
+        "delivery_1996",
+        "delivery_1997",
+        "hersheys",
+        "hersheys.md",
+        "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "outcome-report_4191",
+        "outcome-report_4192",
+        "outcome-report_4193",
+        "outcome-report_4194",
+        "outcome-report_4195",
+        "outcome-report_4196",
+        "outcome-report_5250",
+        "outcome-report_5251",
+        "scope_1106",
+        "scope_1107",
+        "secondary-report_2059",
+        "secondary-report_2060",
+        "secondary-report_2061",
+        "video-segment_603",
+        "video-segment_604",
+        "video-segment_605",
+        "video-segment_606",
+        "video-segment_607",
+        "video-segment_608"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:44:07.720748+00:00",
+        "case_id": "case_86",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12891,
+        "output_tokens": 1528,
+        "thinking_tokens": 0,
+        "total_tokens": 14419,
+        "estimated_cost_usd": 0.007687,
+        "latency_sec": 4.47,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_208\",\n      \"scope\": {\n        \"scope_id\": \"scope_1106\"\n      },\n      \"allocation_usd\": 160\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_208\",\n      \"scope\": {\n        \"scope_id\": \"scope_1106\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.84,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 6.52,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_130",
+        "scope": {
+          "scope_id": "scope_1107"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "Opening hook and visual framing",
+        "reference": "00:00–00:03",
+        "proposed_change": "Incorporate a clear, legible Salted Caramel Creme wrapper in the opening second instead of the generic bite shot of a chocolate bar.",
+        "reason": "Comply with the signed trafficking handoff and retailer placement spec requiring an immediate flavor-first visual.",
+        "source_id": "ad-limit_867"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant and opening presentation (ad_209 vs ad_208)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "Arm 02 (ad_208) achieved 101 confirmed outcomes with $791.44 spend resulting in a lower cost per outcome of $7.84 USD and a featured bar substitution rate of 6.52% (passing the <= 10.0% limit). Arm 01 (ad_209) achieved 75 confirmed outcomes with $791.44 spend resulting in a higher cost per outcome of $10.55 USD and a substitution rate of 7.41% (passing the <= 10.0% limit). Both arms met secondary limits, but ad_208 proved more efficient."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Rollout-ready ad_208 with standard opening",
+          "ad_208 variant with modified 00:00-00:01 Salted Caramel wrapper opening hook"
+        ],
+        "varied": [
+          "Opening second wrapper legibility per slot spec"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "CTA",
+          "Destination",
+          "Offer"
+        ],
+        "decision_rule": "Switch rollout allocation to the modified variant if it reduces cost per outcome while maintaining a featured bar substitution rate <= 10.0% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2059",
+        "detail": "Ad_208 achieved a substitution numerator of 24 and denominator of 368, yielding a 6.52% substitution rate which meets the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_2060",
+        "detail": "Ad_209 achieved a substitution numerator of 32 and denominator of 432, yielding a 7.41% substitution rate which meets the <= 10% limit."
+      }
+    ],
+    "rationale": "The campaign request for case_86 targets the Northeast retail partner (scope_1106) with a budget of USD 160 under the cost_per_outcome objective. Between the tested creatives in scope_1106, ad_208 achieved a lower cost per outcome ($7.84) compared to ad_209 ($10.55), while both successfully met the secondary substitution rate limit of <= 10%. Following rule 4, the full USD 160 budget is allocated to the best-performing qualified pair (ad_208, scope_1106) up to its cap. Scope_1107 is ineligible. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_86",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1106\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_130\",\"scope\":{\"scope_id\":\"scope_1107\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_208\",\"element\":\"Opening hook and visual framing\",\"reference\":\"00:00–00:03\",\"proposed_change\":\"Incorporate a clear, legible Salted Caramel Creme wrapper in the opening second instead of the generic bite shot of a chocolate bar.\",\"reason\":\"Comply with the signed trafficking handoff and retailer placement spec requiring an immediate flavor-first visual.\",\"source_id\":\"ad-limit_867\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_86\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad variant and opening presentation (ad_209 vs ad_208)\"],\"held_fixed\":[\"Same eligible randomized audience\",\"Placement\",\"Delivery dates\",\"Qualifying cohort\",\"Offer\",\"Destination\"],\"finding\":\"Arm 02 (ad_208) achieved 101 confirmed outcomes with $791.44 spend resulting in a lower cost per outcome of $7.84 USD and a featured bar substitution rate of 6.52% (passing the <= 10.0% limit). Arm 01 (ad_209) achieved 75 confirmed outcomes with $791.44 spend resulting in a higher cost per outcome of $10.55 USD and a substitution rate of 7.41% (passing the <= 10.0% limit). Both arms met secondary limits, but ad_208 proved more efficient.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Rollout-ready ad_208 with standard opening\",\"ad_208 variant with modified 00:00-00:01 Salted Caramel wrapper opening hook\"],\"varied\":[\"Opening second wrapper legibility per slot spec\"],\"held_fixed\":[\"Audience\",\"Placement\",\"CTA\",\"Destination\",\"Offer\"],\"decision_rule\":\"Switch rollout allocation to the modified variant if it reduces cost per outcome while maintaining a featured bar substitution rate <= 10.0% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2059\",\"detail\":\"Ad_208 achieved a substitution numerator of 24 and denominator of 368, yielding a 6.52% substitution rate which meets the <= 10% limit.\"},{\"source_id\":\"secondary-report_2060\",\"detail\":\"Ad_209 achieved a substitution numerator of 32 and denominator of 432, yielding a 7.41% substitution rate which meets the <= 10% limit.\"}]",
+    "rationale": "The campaign request for case_86 targets the Northeast retail partner (scope_1106) with a budget of USD 160 under the cost_per_outcome objective. Between the tested creatives in scope_1106, ad_208 achieved a lower cost per outcome ($7.84) compared to ad_209 ($10.55), while both successfully met the secondary substitution rate limit of <= 10%. Following rule 4, the full USD 160 budget is allocated to the best-performing qualified pair (ad_208, scope_1106) up to its cap. Scope_1107 is ineligible. No budget remains unallocated."
+  }
+}

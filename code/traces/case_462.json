@@ -1,0 +1,182 @@
+{
+  "case_id": "case_462",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "timestamp_utc": "2026-12-13T08:12:59.676495+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_462",
+        "as_of": "2026-12-17"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_354",
+        "ad-limit_355",
+        "ad-limit_356",
+        "ad-limit_357",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_462",
+        "delivery_1751",
+        "delivery_1752",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_3679",
+        "outcome-report_3680",
+        "outcome-report_3681",
+        "outcome-report_3682",
+        "scope_938",
+        "scope_939",
+        "secondary-report_1820",
+        "secondary-report_1821",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:12:59.673924+00:00",
+        "case_id": "case_462",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7611,
+        "output_tokens": 735,
+        "thinking_tokens": 0,
+        "total_tokens": 8346,
+        "estimated_cost_usd": 0.004121,
+        "latency_sec": 2.25,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_11\",\n      \"scope\": {\n        \"scope_id\": \"scope_939\"\n      },\n      \"allocation_usd\": 62\n    }\n  ],\n  \"unallocated_budget_usd\": 63,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_938\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 176,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 1.96,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_938"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 176,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 110,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_355",
+        "detail": "Ad limit for ad_09 in scope_938 has max_spend_usd = 0.0 and remaining_capacity = 0 as of 2026-12-16."
+      },
+      {
+        "source_id": "ad-limit_357",
+        "detail": "Ad limit for ad_11 in scope_939 has max_spend_usd = 62.0 as of 2026-12-16."
+      }
+    ],
+    "rationale": "Following the exact allocation rules and deterministic baseline, ad_09 in scope_938 is excluded from immediate allocation due to an active ad limit max spend of USD 0.0 and remaining capacity of 0 as of the cutoff date (ad-limit_355). Ad_11 in scope_939 is fully qualified with confirmed primary and secondary metrics meeting the required limit and has an approved ad cap of USD 62.0 (ad-limit_357), which is allocated in full. The remaining USD 63 of the USD 125 budget is left unallocated because all qualified capacity has been exhausted."
+  },
+  "csv_row": {
+    "case_id": "case_462",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_939\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_938\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":176,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":1.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_939\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":110,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_355\",\"detail\":\"Ad limit for ad_09 in scope_938 has max_spend_usd = 0.0 and remaining_capacity = 0 as of 2026-12-16.\"},{\"source_id\":\"ad-limit_357\",\"detail\":\"Ad limit for ad_11 in scope_939 has max_spend_usd = 62.0 as of 2026-12-16.\"}]",
+    "rationale": "Following the exact allocation rules and deterministic baseline, ad_09 in scope_938 is excluded from immediate allocation due to an active ad limit max spend of USD 0.0 and remaining capacity of 0 as of the cutoff date (ad-limit_355). Ad_11 in scope_939 is fully qualified with confirmed primary and secondary metrics meeting the required limit and has an approved ad cap of USD 62.0 (ad-limit_357), which is allocated in full. The remaining USD 63 of the USD 125 budget is left unallocated because all qualified capacity has been exhausted."
+  }
+}

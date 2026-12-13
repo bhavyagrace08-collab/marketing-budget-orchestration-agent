@@ -1,0 +1,203 @@
+{
+  "case_id": "case_466",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "timestamp_utc": "2026-12-13T08:13:20.550765+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_466",
+        "as_of": "2026-12-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_466",
+        "delivery_1169",
+        "delivery_1170",
+        "delivery_1171",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_2442",
+        "outcome-report_2443",
+        "outcome-report_2444",
+        "outcome-report_2445",
+        "outcome-report_2446",
+        "outcome-report_2447",
+        "scope_562",
+        "scope_563",
+        "secondary-report_1238",
+        "secondary-report_1239",
+        "secondary-report_1240",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:13:20.548482+00:00",
+        "case_id": "case_466",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7800,
+        "output_tokens": 862,
+        "thinking_tokens": 0,
+        "total_tokens": 8662,
+        "estimated_cost_usd": 0.004495,
+        "latency_sec": 2.55,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_11\",\n      \"scope\": {\n        \"scope_id\": \"scope_562\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_562\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 198,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 7.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\","
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 198,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_563"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 252,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 153,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1239",
+        "detail": "Ad 11 in scope_562 achieved a late gift fulfillment rate of 4.0%, meeting the <= 6% limit."
+      },
+      {
+        "source_id": "secondary-report_1238",
+        "detail": "Ad 09 in scope_562 achieved a late gift fulfillment rate of 7.0%, failing the <= 6% limit."
+      }
+    ],
+    "rationale": "The full budget of USD 125 is allocated to ad_11 in scope_562 as it is fully qualified, meets the secondary limit of a late gift fulfillment rate <= 6% (achieving 4.0%), and maximizes confirmed outcomes among eligible pairs in eligible scopes. Ad_09 in scope_562 failed the secondary limit (7.0% late fulfillment rate vs 6% limit), and ad_09 in scope_563 is located in an ineligible scope (eligible = 0). Thus, no budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_466",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_562\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_563\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":252,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1239\",\"detail\":\"Ad 11 in scope_562 achieved a late gift fulfillment rate of 4.0%, meeting the <= 6% limit.\"},{\"source_id\":\"secondary-report_1238\",\"detail\":\"Ad 09 in scope_562 achieved a late gift fulfillment rate of 7.0%, failing the <= 6% limit.\"}]",
+    "rationale": "The full budget of USD 125 is allocated to ad_11 in scope_562 as it is fully qualified, meets the secondary limit of a late gift fulfillment rate <= 6% (achieving 4.0%), and maximizes confirmed outcomes among eligible pairs in eligible scopes. Ad_09 in scope_562 failed the secondary limit (7.0% late fulfillment rate vs 6% limit), and ad_09 in scope_563 is located in an ineligible scope (eligible = 0). Thus, no budget remains unallocated."
+  }
+}

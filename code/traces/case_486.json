@@ -1,0 +1,219 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "timestamp_utc": "2026-12-13T08:14:45.088898+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Loaded brief draftkings.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_486",
+        "as_of": "2026-09-18"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_486",
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "battle-royale-app-1697032385453118.jpg",
+        "campaign_14",
+        "case_486",
+        "delivery_608",
+        "delivery_609",
+        "delivery_610",
+        "draftkings",
+        "draftkings.md",
+        "football-season-app-1321092556798997.jpg",
+        "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "media/draftkings/football-season-app-1321092556798997.jpg",
+        "outcome-report_1271",
+        "outcome-report_1272",
+        "outcome-report_1273",
+        "outcome-report_1274",
+        "outcome-report_1275",
+        "outcome-report_1276",
+        "scope_183",
+        "scope_184",
+        "secondary-report_700",
+        "secondary-report_701",
+        "secondary-report_702"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:14:45.086531+00:00",
+        "case_id": "case_486",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9735,
+        "output_tokens": 1145,
+        "thinking_tokens": 0,
+        "total_tokens": 10880,
+        "estimated_cost_usd": 0.005783,
+        "latency_sec": 3.42,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_165\",\n      \"scope\": {\n        \"scope_id\": \"scope_183\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_165\",\n      \"scope\": {\n        \"scope_id\": \"scope_183\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.25,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"install_eligibility_rejection_rate\",\n        \"value\": 4.35,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_184"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_486",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line",
+          "CTA text"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 1 (control ad_63) spent USD 614.18 with 91 confirmed outcomes at $6.75 cost per outcome and 3.66% rejection rate (meeting the <=5% limit). Arm 2 (treatment ad_165) spent USD 614.18 with 189 confirmed outcomes at $3.25 cost per outcome and 4.35% rejection rate (meeting the <=5% limit). The creative edit in arm_02 successfully improved eligible attributed first app opens."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_701",
+        "detail": "Ad ad_165 in scope_183 achieved a confirmed install eligibility rejection rate of 4.35%, meeting the <= 5% limit."
+      },
+      {
+        "source_id": "secondary-report_700",
+        "detail": "Ad ad_63 in scope_183 achieved a confirmed install eligibility rejection rate of 3.66%, meeting the <= 5% limit."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and ranking rules for cost_per_outcome, ad_165 in scope_183 is the top-performing qualified pair with a confirmed cost per outcome of $3.25 and a secondary rejection rate of 4.35% (meeting the <= 5% limit). The full budget of USD 140 is allocated to ad_165 up to its ad and scope caps. Ad_63 is also qualified but ranks second ($6.75 cost per outcome). Scope_184 is ineligible. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_486",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_183\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_184\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_486\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\",\"CTA text\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm 1 (control ad_63) spent USD 614.18 with 91 confirmed outcomes at $6.75 cost per outcome and 3.66% rejection rate (meeting the <=5% limit). Arm 2 (treatment ad_165) spent USD 614.18 with 189 confirmed outcomes at $3.25 cost per outcome and 4.35% rejection rate (meeting the <=5% limit). The creative edit in arm_02 successfully improved eligible attributed first app opens.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_701\",\"detail\":\"Ad ad_165 in scope_183 achieved a confirmed install eligibility rejection rate of 4.35%, meeting the <= 5% limit.\"},{\"source_id\":\"secondary-report_700\",\"detail\":\"Ad ad_63 in scope_183 achieved a confirmed install eligibility rejection rate of 3.66%, meeting the <= 5% limit.\"}]",
+    "rationale": "Following the deterministic baseline and ranking rules for cost_per_outcome, ad_165 in scope_183 is the top-performing qualified pair with a confirmed cost per outcome of $3.25 and a secondary rejection rate of 4.35% (meeting the <= 5% limit). The full budget of USD 140 is allocated to ad_165 up to its ad and scope caps. Ad_63 is also qualified but ranks second ($6.75 cost per outcome). Scope_184 is ineligible. No budget remains unallocated."
+  }
+}

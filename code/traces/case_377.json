@@ -1,0 +1,195 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "timestamp_utc": "2026-12-13T08:05:37.797434+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_377",
+        "delivery_2215",
+        "delivery_2216",
+        "delivery_2217",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_4654",
+        "outcome-report_4655",
+        "outcome-report_4656",
+        "outcome-report_4657",
+        "outcome-report_4658",
+        "outcome-report_4659",
+        "outcome-report_4660",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_1266",
+        "scope_1267",
+        "secondary-report_2245",
+        "secondary-report_2246",
+        "secondary-report_2247",
+        "starbucks",
+        "starbucks.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:05:37.796303+00:00",
+        "case_id": "case_377",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10230,
+        "output_tokens": 833,
+        "thinking_tokens": 0,
+        "total_tokens": 11063,
+        "estimated_cost_usd": 0.005151,
+        "latency_sec": 2.63,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_12', 'scope_1267')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_1266\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_1266\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.53,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 7.69,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_12', 'scope_1267')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "offer",
+        "reference": "ad_17",
+        "proposed_change": "Introduce a bundled value deal combining a breakfast item, coffee, and sides similar to Dunkin’s $6 meal deal to set a clear engagement target for upcoming creative tests.",
+        "reason": "Peer creative ad_17 highlights an explicit bundle deal ($6 Meal Deal) which drives clear intent, providing inspiration for structuring bundled app-order incentives.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2245",
+        "detail": "Ad ad_13 in scope_1266 achieved a confirmed seven_day_uninstall_rate of 6.52% (39 uninstalls out of 598 installs), well below the 10% limit."
+      },
+      {
+        "source_id": "outcome-report_4655",
+        "detail": "Ad ad_13 generated 320 confirmed first fulfilled app orders with a cost per outcome of USD 4.42."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and ranking by cost_per_outcome, ad_13 in scope_1266 is the top-performing qualified pair with a lower cost per outcome (USD 4.42) and passing secondary metrics (uninstall rate 6.52% <= 10%). The full USD 130 request budget is allocated to ad_13 in scope_1266 up to its cap, leaving USD 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_377",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1266\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"offer\",\"reference\":\"ad_17\",\"proposed_change\":\"Introduce a bundled value deal combining a breakfast item, coffee, and sides similar to Dunkin’s $6 meal deal to set a clear engagement target for upcoming creative tests.\",\"reason\":\"Peer creative ad_17 highlights an explicit bundle deal ($6 Meal Deal) which drives clear intent, providing inspiration for structuring bundled app-order incentives.\",\"source_id\":\"ad_17\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2245\",\"detail\":\"Ad ad_13 in scope_1266 achieved a confirmed seven_day_uninstall_rate of 6.52% (39 uninstalls out of 598 installs), well below the 10% limit.\"},{\"source_id\":\"outcome-report_4655\",\"detail\":\"Ad ad_13 generated 320 confirmed first fulfilled app orders with a cost per outcome of USD 4.42.\"}]",
+    "rationale": "Following the deterministic baseline and ranking by cost_per_outcome, ad_13 in scope_1266 is the top-performing qualified pair with a lower cost per outcome (USD 4.42) and passing secondary metrics (uninstall rate 6.52% <= 10%). The full USD 130 request budget is allocated to ad_13 in scope_1266 up to its cap, leaving USD 0 unallocated."
+  }
+}

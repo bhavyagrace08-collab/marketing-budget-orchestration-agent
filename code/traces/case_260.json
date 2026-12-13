@@ -1,0 +1,197 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "timestamp_utc": "2026-12-13T07:57:08.148939+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Loaded brief nvidia.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_260",
+        "as_of": "2026-08-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_98",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "ai-factory-build-1713723466935127.jpg",
+        "ai-factory-roi-1124811817134233.jpg",
+        "campaign_10",
+        "case_260",
+        "delivery_1010",
+        "delivery_1011",
+        "delivery_1012",
+        "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "nvidia",
+        "nvidia.md",
+        "outcome-report_2079",
+        "outcome-report_2080",
+        "outcome-report_2081",
+        "outcome-report_2082",
+        "outcome-report_2084",
+        "outcome-report_2085",
+        "outcome-report_2086",
+        "scope_457",
+        "scope_458",
+        "secondary-report_1079",
+        "secondary-report_1080",
+        "secondary-report_1081"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:57:08.146694+00:00",
+        "case_id": "case_260",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7122,
+        "output_tokens": 908,
+        "thinking_tokens": 0,
+        "total_tokens": 8030,
+        "estimated_cost_usd": 0.004407,
+        "latency_sec": 2.8,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_47\",\n      \"scope\": {\n        \"scope_id\": \"scope_457\"\n      },\n      \"allocation_usd\": 60\n    }\n  ],\n  \"unallocated_budget_usd\": 60,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_457\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.52,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n       "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_458"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2082",
+        "detail": "Qualification review for ad_46 on scope_457 is still open with settles_on = 2026-08-23, leaving confirmed outcomes pending as of 2026-08-19."
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "ad_47 on scope_457 has an active max_spend_usd limit of 60.0."
+      }
+    ],
+    "rationale": "We allocate USD 60 to ad_47 in scope_457, matching its active ad spend cap. ad_47 is fully qualified with a confirmed cost per outcome of USD 5.29 and meets the secondary limit. ad_46 in scope_457 has pending primary outcomes because its outcome report settles on 2026-08-23 (after the as_of date of 2026-08-19), rendering it pending and ineligible for immediate rollout allocation. scope_458 is ineligible (eligible = 0). USD 60 remains unallocated because ad_47's cap is fully utilized and no other qualified pairs are available."
+  },
+  "csv_row": {
+    "case_id": "case_260",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_457\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_458\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2082\",\"detail\":\"Qualification review for ad_46 on scope_457 is still open with settles_on = 2026-08-23, leaving confirmed outcomes pending as of 2026-08-19.\"},{\"source_id\":\"ad-limit_98\",\"detail\":\"ad_47 on scope_457 has an active max_spend_usd limit of 60.0.\"}]",
+    "rationale": "We allocate USD 60 to ad_47 in scope_457, matching its active ad spend cap. ad_47 is fully qualified with a confirmed cost per outcome of USD 5.29 and meets the secondary limit. ad_46 in scope_457 has pending primary outcomes because its outcome report settles on 2026-08-23 (after the as_of date of 2026-08-19), rendering it pending and ineligible for immediate rollout allocation. scope_458 is ineligible (eligible = 0). USD 60 remains unallocated because ad_47's cap is fully utilized and no other qualified pairs are available."
+  }
+}

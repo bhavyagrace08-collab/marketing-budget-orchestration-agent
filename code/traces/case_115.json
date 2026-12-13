@@ -1,0 +1,186 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "timestamp_utc": "2026-12-13T07:45:52.674120+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_115",
+        "as_of": "2026-12-17"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_154",
+        "ad-limit_155",
+        "ad-limit_156",
+        "ad-limit_157",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_115",
+        "delivery_1391",
+        "delivery_1392",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_2929",
+        "outcome-report_2930",
+        "outcome-report_2931",
+        "outcome-report_2932",
+        "scope_704",
+        "scope_705",
+        "secondary-report_1460",
+        "secondary-report_1461",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:45:52.670904+00:00",
+        "case_id": "case_115",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7679,
+        "output_tokens": 785,
+        "thinking_tokens": 0,
+        "total_tokens": 8464,
+        "estimated_cost_usd": 0.004266,
+        "latency_sec": 2.74,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_704\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_704\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 128,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 1.96,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 128,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 80,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_155",
+        "detail": "Approved ad limit of USD 125 on scope_704 for ad_09 effective by cutoff on 2026-12-16."
+      },
+      {
+        "source_id": "ad-limit_157",
+        "detail": "Approved ad limit of USD 62 on scope_705 for ad_11 effective by cutoff on 2026-12-16."
+      },
+      {
+        "source_id": "outcome-report_2930",
+        "detail": "Confirmed 128 net fulfilled featured Apple units for delivery_1391 (ad_09, scope_704)."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and ranking criteria, ad_09 in scope_704 is ranked first with 128 confirmed outcomes and meets all secondary limit requirements (late gift fulfillment rate of 1.96% against a <= 6% limit). The full remaining requested budget of USD 125 is allocated to ad_09 in scope_704 up to its ad limit cap. Ad_11 in scope_705 is also qualified but ranks lower in confirmed outcomes (80), and since the requested budget is fully exhausted by the top-ranked pair, no allocation is made to scope_705. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_115",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":128,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":1.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_705\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":80,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_155\",\"detail\":\"Approved ad limit of USD 125 on scope_704 for ad_09 effective by cutoff on 2026-12-16.\"},{\"source_id\":\"ad-limit_157\",\"detail\":\"Approved ad limit of USD 62 on scope_705 for ad_11 effective by cutoff on 2026-12-16.\"},{\"source_id\":\"outcome-report_2930\",\"detail\":\"Confirmed 128 net fulfilled featured Apple units for delivery_1391 (ad_09, scope_704).\"}]",
+    "rationale": "Following the deterministic budget baseline and ranking criteria, ad_09 in scope_704 is ranked first with 128 confirmed outcomes and meets all secondary limit requirements (late gift fulfillment rate of 1.96% against a <= 6% limit). The full remaining requested budget of USD 125 is allocated to ad_09 in scope_704 up to its ad limit cap. Ad_11 in scope_705 is also qualified but ranks lower in confirmed outcomes (80), and since the requested budget is fully exhausted by the top-ranked pair, no allocation is made to scope_705. No budget remains unallocated."
+  }
+}

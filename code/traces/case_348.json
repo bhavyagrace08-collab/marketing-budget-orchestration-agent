@@ -1,0 +1,185 @@
+{
+  "case_id": "case_348",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "timestamp_utc": "2026-12-13T08:03:35.783997+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Loaded brief dailyobjects.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_348",
+        "as_of": "2026-05-13"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=5, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_105",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_348",
+        "dailyobjects",
+        "dailyobjects.md",
+        "delivery_1084",
+        "delivery_1085",
+        "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "outcome-report_2250",
+        "outcome-report_2251",
+        "outcome-report_2252",
+        "outcome-report_2253",
+        "outcome-report_2254",
+        "scope_506",
+        "secondary-report_1153",
+        "secondary-report_1154",
+        "stack-leatherette-camera-control-1737526587462512.mp4",
+        "stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Attached cached VLM analysis for 3/6 ads",
+      "ads_with_media_analysis": [
+        "ad_32",
+        "ad_34",
+        "ad_35"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:03:35.781557+00:00",
+        "case_id": "case_348",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7656,
+        "output_tokens": 883,
+        "thinking_tokens": 0,
+        "total_tokens": 8539,
+        "estimated_cost_usd": 0.004504,
+        "latency_sec": 3.16,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_506\"\n      },\n      \"allocation_usd\": 75\n    },\n    {\n      \"ad_variant_id\": \"ad_34\",\n      \"scope\": {\n        \"scope_id\": \"scope_506\"\n      },\n      \"allocation_usd\": 75\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_506\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.16,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_506"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2254",
+        "detail": "Ad ad_33 achieved 22 confirmed retained eligible stack case orders under scope_506."
+      },
+      {
+        "source_id": "outcome-report_2252",
+        "detail": "Ad ad_34 achieved 13 confirmed retained eligible stack case orders under scope_506, satisfying the minimum requirement of 11 confirmed outcomes."
+      },
+      {
+        "source_id": "secondary-report_1153",
+        "detail": "Ad ad_33 return rate is 7.41%, meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1154",
+        "detail": "Ad ad_34 return rate is 8.00%, meeting the <= 10% limit."
+      }
+    ],
+    "rationale": "Both ad variants (ad_33 and ad_34) are qualified with confirmed primary and secondary metrics meeting all criteria under scope_506. Ad ad_33 has already reached its baseline allocation of $150 based on the deterministic baseline, but since the client requested committing the full remaining $150 today and ad_34 has an ad limit cap of $75 with confirmed outcomes (13 outcomes, exceeding the minimum requirement of 11), we allocate $75 to ad_34 to fulfill its cap and the remaining $75 to ad_33 (up to its campaign/scope allowance). All $150 of the requested budget is fully allocated with zero unallocated funds."
+  },
+  "csv_row": {
+    "case_id": "case_348",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_506\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_506\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_506\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_506\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2254\",\"detail\":\"Ad ad_33 achieved 22 confirmed retained eligible stack case orders under scope_506.\"},{\"source_id\":\"outcome-report_2252\",\"detail\":\"Ad ad_34 achieved 13 confirmed retained eligible stack case orders under scope_506, satisfying the minimum requirement of 11 confirmed outcomes.\"},{\"source_id\":\"secondary-report_1153\",\"detail\":\"Ad ad_33 return rate is 7.41%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_1154\",\"detail\":\"Ad ad_34 return rate is 8.00%, meeting the <= 10% limit.\"}]",
+    "rationale": "Both ad variants (ad_33 and ad_34) are qualified with confirmed primary and secondary metrics meeting all criteria under scope_506. Ad ad_33 has already reached its baseline allocation of $150 based on the deterministic baseline, but since the client requested committing the full remaining $150 today and ad_34 has an ad limit cap of $75 with confirmed outcomes (13 outcomes, exceeding the minimum requirement of 11), we allocate $75 to ad_34 to fulfill its cap and the remaining $75 to ad_33 (up to its campaign/scope allowance). All $150 of the requested budget is fully allocated with zero unallocated funds."
+  }
+}

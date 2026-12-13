@@ -1,0 +1,274 @@
+{
+  "case_id": "case_192",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "timestamp_utc": "2026-12-13T07:51:29.921906+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Loaded brief jbl.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_192",
+        "as_of": "2026-07-16"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_192",
+        "ad-limit_821",
+        "ad-limit_823",
+        "ad-limit_825",
+        "ad-limit_826",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "campaign_25",
+        "case_192",
+        "delivery_2072",
+        "delivery_2073",
+        "delivery_2074",
+        "jbl",
+        "jbl.md",
+        "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "outcome-report_4353",
+        "outcome-report_4354",
+        "outcome-report_4355",
+        "outcome-report_4356",
+        "outcome-report_4357",
+        "outcome-report_4358",
+        "outcome-report_5236",
+        "outcome-report_5237",
+        "scope_1161",
+        "scope_1162",
+        "secondary-report_2125",
+        "secondary-report_2126",
+        "secondary-report_2127",
+        "soundgear-sisters-getaway-1148597707925628.mp4",
+        "soundgear-sisters-training-1022795287549995.mp4",
+        "video-segment_561",
+        "video-segment_562",
+        "video-segment_563",
+        "video-segment_564",
+        "video-segment_565",
+        "video-segment_566"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:51:29.918367+00:00",
+        "case_id": "case_192",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 17942,
+        "output_tokens": 1580,
+        "thinking_tokens": 0,
+        "total_tokens": 19522,
+        "estimated_cost_usd": 0.009333,
+        "latency_sec": 6.83,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_201\",\n      \"scope\": {\n        \"scope_id\": \"scope_1161\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_201\",\n      \"scope\": {\n        \"scope_id\": \"scope_1161\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.94,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_soundgear_clips_return_rate\",\n        \"value\": 6.35,\n        \"unit\": \"percent\",\n        \"status\": \"con"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_1162"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "cta",
+        "reference": "timestamp 00:00–00:53",
+        "proposed_change": "Move the Shop Now call-to-action earlier into the video or include an explicit product purchase overlay during the opening seconds.",
+        "reason": "Current video segment metrics show drop-off and late engagement, and potential issues note a late/missing direct purchase call-to-action.",
+        "source_id": "ad_201"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_192",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation / ad variant"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer and destination"
+        ],
+        "finding": "Arm 01 (ad_201) in scope_1161 spent USD 685.71 with 64,839 impressions, 1,576 clicks, 69 confirmed outcomes, a cost per outcome of USD 9.94, and a return rate of 6.35% (meeting the <= 10% limit). Arm 02 (ad_200) spent USD 685.71 with 58,936 impressions, 1,659 clicks, 51 confirmed outcomes, a cost per outcome of USD 13.45, and a return rate of 6.67% (meeting the <= 10% limit). Ad_201 outperformed ad_200 with a lower cost per outcome."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original ad_201 video",
+          "Edited ad_201 video with early CTA"
+        ],
+        "varied": [
+          "CTA timing / early placement"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "soundgear clips creative base"
+        ],
+        "decision_rule": "Switch rollout entirely to the winning arm if it achieves a lower cost per outcome while maintaining a return rate <= 10% after both arms settle.",
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 280,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5237",
+        "detail": "Ad_201 achieved 69 confirmed retained eligible Soundgear Clips orders in scope_1161."
+      },
+      {
+        "source_id": "outcome-report_5236",
+        "detail": "Ad_200 achieved 51 confirmed retained eligible Soundgear Clips orders in scope_1161."
+      },
+      {
+        "source_id": "secondary-report_2126",
+        "detail": "Ad_201 return rate is 6.35% (numerator 20, denominator 315), meeting the 10% limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and objective of minimizing cost per outcome, ad_201 in scope_1161 is the top-ranked qualified pair with a superior cost per outcome of USD 9.94 compared to ad_200 (USD 13.45). Both ads meet the secondary return rate limit of <= 10%. Scope_1162 is ineligible. The full request budget of USD 150 is allocated entirely to ad_201 in scope_1161 up to its cap, leaving USD 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_192",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1161\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1161\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_200\",\"scope\":{\"scope_id\":\"scope_1161\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_1162\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_201\",\"element\":\"cta\",\"reference\":\"timestamp 00:00–00:53\",\"proposed_change\":\"Move the Shop Now call-to-action earlier into the video or include an explicit product purchase overlay during the opening seconds.\",\"reason\":\"Current video segment metrics show drop-off and late engagement, and potential issues note a late/missing direct purchase call-to-action.\",\"source_id\":\"ad_201\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_192\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"presentation / ad variant\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer and destination\"],\"finding\":\"Arm 01 (ad_201) in scope_1161 spent USD 685.71 with 64,839 impressions, 1,576 clicks, 69 confirmed outcomes, a cost per outcome of USD 9.94, and a return rate of 6.35% (meeting the <= 10% limit). Arm 02 (ad_200) spent USD 685.71 with 58,936 impressions, 1,659 clicks, 51 confirmed outcomes, a cost per outcome of USD 13.45, and a return rate of 6.67% (meeting the <= 10% limit). Ad_201 outperformed ad_200 with a lower cost per outcome.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original ad_201 video\",\"Edited ad_201 video with early CTA\"],\"varied\":[\"CTA timing / early placement\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"soundgear clips creative base\"],\"decision_rule\":\"Switch rollout entirely to the winning arm if it achieves a lower cost per outcome while maintaining a return rate <= 10% after both arms settle.\",\"estimated_cost_usd\":150,\"available_for_test_usd\":280,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5237\",\"detail\":\"Ad_201 achieved 69 confirmed retained eligible Soundgear Clips orders in scope_1161.\"},{\"source_id\":\"outcome-report_5236\",\"detail\":\"Ad_200 achieved 51 confirmed retained eligible Soundgear Clips orders in scope_1161.\"},{\"source_id\":\"secondary-report_2126\",\"detail\":\"Ad_201 return rate is 6.35% (numerator 20, denominator 315), meeting the 10% limit.\"}]",
+    "rationale": "Following the deterministic budget baseline and objective of minimizing cost per outcome, ad_201 in scope_1161 is the top-ranked qualified pair with a superior cost per outcome of USD 9.94 compared to ad_200 (USD 13.45). Both ads meet the secondary return rate limit of <= 10%. Scope_1162 is ineligible. The full request budget of USD 150 is allocated entirely to ad_201 in scope_1161 up to its cap, leaving USD 0 unallocated."
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "case_id": "case_600",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "timestamp_utc": "2026-12-13T08:23:19.881858+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Loaded brief draftkings.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_600",
+        "as_of": "2026-09-15"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_609",
+        "ad-limit_610",
+        "ad-limit_611",
+        "ad-limit_612",
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "battle-royale-app-1697032385453118.jpg",
+        "campaign_14",
+        "case_600",
+        "delivery_2456",
+        "delivery_2457",
+        "delivery_2458",
+        "draftkings",
+        "draftkings.md",
+        "football-season-app-1321092556798997.jpg",
+        "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "media/draftkings/football-season-app-1321092556798997.jpg",
+        "outcome-report_5147",
+        "outcome-report_5148",
+        "outcome-report_5149",
+        "outcome-report_5150",
+        "outcome-report_5151",
+        "outcome-report_5152",
+        "scope_1445",
+        "scope_1446",
+        "secondary-report_2467",
+        "secondary-report_2468",
+        "secondary-report_2469"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:23:19.879626+00:00",
+        "case_id": "case_600",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9277,
+        "output_tokens": 1292,
+        "thinking_tokens": 0,
+        "total_tokens": 10569,
+        "estimated_cost_usd": 0.006013,
+        "latency_sec": 3.36,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_63\",\n      \"scope\": {\n        \"scope_id\": \"scope_1445\"\n      },\n      \"allocation_usd\": 50\n    },\n    {\n      \"ad_variant_id\": \"ad_64\",\n      \"scope\": {\n        \"scope_id\": \"scope_1446\"\n      },\n      \"allocation_usd\": 80\n    }\n  ],\n  \"unallocated_budget_usd\": 10,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_63\",\n      \"scope\": {\n        \"scope_id\": \"scope_1445\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.03,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "allocation_usd": 50
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1446"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1446"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 9.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "Draft creative question: 'would explaining the first session more plainly improve verified opens?'",
+        "proposed_change": "Test an ad variant that explicitly clarifies the first session steps for new users.",
+        "reason": "Addresses the client's draft creative question regarding first session clarity, though it is currently awaiting approval and should not alter today's rollout budget allocation.",
+        "source_id": "scope_1445"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Standard ad copy",
+          "Plain explanation of first session"
+        ],
+        "varied": [
+          "Ad copy explaining the first session more plainly"
+        ],
+        "held_fixed": [
+          "Creative media",
+          "Targeting scope",
+          "Platform"
+        ],
+        "decision_rule": "Switch budget to the arm yielding lower cost per eligible attributed first app open while meeting the install eligibility rejection rate limit <= 5% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2467",
+        "detail": "Ad_63 in scope_1445 achieved a confirmed install eligibility rejection rate of 2.80% (21/749), meeting the 5% limit."
+      },
+      {
+        "source_id": "secondary-report_2468",
+        "detail": "Ad_64 in scope_1446 achieved a confirmed install eligibility rejection rate of 2.65% (18/678), meeting the 5% limit."
+      },
+      {
+        "source_id": "secondary-report_2469",
+        "detail": "Ad_164 in scope_1445 failed the secondary limit with an install eligibility rejection rate of 9.57% (45/470)."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline and campaign constraints. Ad_63 is allocated $50 (reaching its current ad limit cap in scope_1445) and Ad_64 is allocated $80 in scope_1446, both meeting confirmed primary and secondary criteria. Ad_164 is disqualified due to failing the secondary limit (9.57% rejection rate vs 5% max limit). The remaining $10 of the $140 budget is left unallocated because qualified pair caps have been fully reached. The proposed creative test is awaiting approval and does not affect today's rollout."
+  },
+  "csv_row": {
+    "case_id": "case_600",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1445\"},\"allocation_usd\":50},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1446\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1445\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1446\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_1445\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":9.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"ad_copy\",\"reference\":\"Draft creative question: 'would explaining the first session more plainly improve verified opens?'\",\"proposed_change\":\"Test an ad variant that explicitly clarifies the first session steps for new users.\",\"reason\":\"Addresses the client's draft creative question regarding first session clarity, though it is currently awaiting approval and should not alter today's rollout budget allocation.\",\"source_id\":\"scope_1445\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Standard ad copy\",\"Plain explanation of first session\"],\"varied\":[\"Ad copy explaining the first session more plainly\"],\"held_fixed\":[\"Creative media\",\"Targeting scope\",\"Platform\"],\"decision_rule\":\"Switch budget to the arm yielding lower cost per eligible attributed first app open while meeting the install eligibility rejection rate limit <= 5% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2467\",\"detail\":\"Ad_63 in scope_1445 achieved a confirmed install eligibility rejection rate of 2.80% (21/749), meeting the 5% limit.\"},{\"source_id\":\"secondary-report_2468\",\"detail\":\"Ad_64 in scope_1446 achieved a confirmed install eligibility rejection rate of 2.65% (18/678), meeting the 5% limit.\"},{\"source_id\":\"secondary-report_2469\",\"detail\":\"Ad_164 in scope_1445 failed the secondary limit with an install eligibility rejection rate of 9.57% (45/470).\"}]",
+    "rationale": "Allocations follow the deterministic baseline and campaign constraints. Ad_63 is allocated $50 (reaching its current ad limit cap in scope_1445) and Ad_64 is allocated $80 in scope_1446, both meeting confirmed primary and secondary criteria. Ad_164 is disqualified due to failing the secondary limit (9.57% rejection rate vs 5% max limit). The remaining $10 of the $140 budget is left unallocated because qualified pair caps have been fully reached. The proposed creative test is awaiting approval and does not affect today's rollout."
+  }
+}

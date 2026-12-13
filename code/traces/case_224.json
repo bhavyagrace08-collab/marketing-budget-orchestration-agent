@@ -1,0 +1,235 @@
+{
+  "case_id": "case_224",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "timestamp_utc": "2026-12-13T07:54:03.149288+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Loaded brief puma.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_521",
+        "ad-limit_522",
+        "ad-limit_523",
+        "ad-limit_524",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "app-early-access-1829335934289583.jpg",
+        "app-exclusive-drops-1080446293931056.jpg",
+        "campaign_21",
+        "case_224",
+        "delivery_2397",
+        "delivery_2398",
+        "delivery_2399",
+        "media/puma/app-early-access-1829335934289583.jpg",
+        "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "outcome-report_5029",
+        "outcome-report_5030",
+        "outcome-report_5031",
+        "outcome-report_5032",
+        "outcome-report_5033",
+        "outcome-report_5034",
+        "puma",
+        "puma.md",
+        "scope_1398",
+        "scope_1399",
+        "secondary-report_2408",
+        "secondary-report_2409",
+        "secondary-report_2410"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:54:03.147619+00:00",
+        "case_id": "case_224",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7327,
+        "output_tokens": 1396,
+        "thinking_tokens": 0,
+        "total_tokens": 8723,
+        "estimated_cost_usd": 0.005688,
+        "latency_sec": 4.73,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_97\",\n      \"scope\": {\n        \"scope_id\": \"scope_1398\"\n      },\n      \"allocation_usd\": 45\n    },\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_1399\"\n      },\n      \"allocation_usd\": 75\n    }\n  ],\n  \"unallocated_budget_usd\": 10,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_97\",\n      \"scope\": {\n        \"scope_id\": \"scope_1398\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.5,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "allocation_usd": 45
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad_copy",
+        "reference": "ad_97 copy vs proposed creative question",
+        "proposed_change": "Test moving the first-order cue earlier in the copy to evaluate low-intent install reduction.",
+        "reason": "Address the draft creative question ‘does moving the first-order cue earlier reduce low-intent installs?’ as requested.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_97 standard early-access copy)",
+          "Variant (ad_174 early-access copy with earlier first-order cue)"
+        ],
+        "varied": [
+          "Ad copy wording regarding first-order cue placement"
+        ],
+        "held_fixed": [
+          "Visual media asset",
+          "Platform",
+          "Targeting scope"
+        ],
+        "decision_rule": "Switch rollout allocation to the creative variant if it successfully lowers the seven_day_uninstall_rate below the 10% limit while maintaining a competitive cost per fulfilled first app order after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2408",
+        "detail": "Ad_97 in scope_1398 achieved a confirmed seven_day_uninstall_rate of 7.69%, meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_2409",
+        "detail": "Ad_98 in scope_1399 achieved a confirmed seven_day_uninstall_rate of 6.76%, meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_2410",
+        "detail": "Ad_99 in scope_1398 failed the secondary limit with a seven_day_uninstall_rate of 15.0%."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic budget baseline and priority ranking. Ad_97 in scope_1398 is allocated $45 (reaching its ad limit cap of $45) with a cost per outcome of $5.50 and a passing secondary uninstall rate of 7.69%. Ad_98 in scope_1399 is allocated $75 (reaching its ad limit cap of $75) with a cost per outcome of $8.47 and a passing secondary uninstall rate of 6.76%. Ad_99 in scope_1398 is excluded due to failing the secondary uninstall rate limit (15.0% vs 10% max). The remaining $10 of the $130 budget is left unallocated because all qualified pairs are filled to their current active caps. The proposed creative comparison is currently awaiting approval and does not affect today's spend, but can be tested using ad_174 against ad_97 to answer whether moving the first-order cue earlier reduces low-intent installs."
+  },
+  "csv_row": {
+    "case_id": "case_224",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1398\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"ad_copy\",\"reference\":\"ad_97 copy vs proposed creative question\",\"proposed_change\":\"Test moving the first-order cue earlier in the copy to evaluate low-intent install reduction.\",\"reason\":\"Address the draft creative question ‘does moving the first-order cue earlier reduce low-intent installs?’ as requested.\",\"source_id\":\"ad_97\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control (ad_97 standard early-access copy)\",\"Variant (ad_174 early-access copy with earlier first-order cue)\"],\"varied\":[\"Ad copy wording regarding first-order cue placement\"],\"held_fixed\":[\"Visual media asset\",\"Platform\",\"Targeting scope\"],\"decision_rule\":\"Switch rollout allocation to the creative variant if it successfully lowers the seven_day_uninstall_rate below the 10% limit while maintaining a competitive cost per fulfilled first app order after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2408\",\"detail\":\"Ad_97 in scope_1398 achieved a confirmed seven_day_uninstall_rate of 7.69%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_2409\",\"detail\":\"Ad_98 in scope_1399 achieved a confirmed seven_day_uninstall_rate of 6.76%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_2410\",\"detail\":\"Ad_99 in scope_1398 failed the secondary limit with a seven_day_uninstall_rate of 15.0%.\"}]",
+    "rationale": "Allocations follow the deterministic budget baseline and priority ranking. Ad_97 in scope_1398 is allocated $45 (reaching its ad limit cap of $45) with a cost per outcome of $5.50 and a passing secondary uninstall rate of 7.69%. Ad_98 in scope_1399 is allocated $75 (reaching its ad limit cap of $75) with a cost per outcome of $8.47 and a passing secondary uninstall rate of 6.76%. Ad_99 in scope_1398 is excluded due to failing the secondary uninstall rate limit (15.0% vs 10% max). The remaining $10 of the $130 budget is left unallocated because all qualified pairs are filled to their current active caps. The proposed creative comparison is currently awaiting approval and does not affect today's spend, but can be tested using ad_174 against ad_97 to answer whether moving the first-order cue earlier reduces low-intent installs."
+  }
+}

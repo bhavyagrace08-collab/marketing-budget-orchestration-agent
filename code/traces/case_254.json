@@ -1,0 +1,176 @@
+{
+  "case_id": "case_254",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "timestamp_utc": "2026-12-13T07:56:41.624390+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Loaded brief hersheys.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_254",
+        "as_of": "2026-05-05"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_97",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_254",
+        "creme-bars-15s-1419606686685883.mp4",
+        "creme-bars-6s-1071196952278470.mp4",
+        "delivery_1005",
+        "delivery_1006",
+        "hersheys",
+        "hersheys.md",
+        "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "outcome-report_2067",
+        "outcome-report_2068",
+        "outcome-report_2069",
+        "outcome-report_2070",
+        "scope_454",
+        "secondary-report_1074",
+        "secondary-report_1075"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:56:41.622189+00:00",
+        "case_id": "case_254",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9033,
+        "output_tokens": 861,
+        "thinking_tokens": 0,
+        "total_tokens": 9894,
+        "estimated_cost_usd": 0.004862,
+        "latency_sec": 3.44,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_454\"\n      },\n      \"allocation_usd\": 80\n    }\n  ],\n  \"unallocated_budget_usd\": 80,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_454\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 7.27,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_454"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_454"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_454"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2070",
+        "detail": "Delivery_1005 (ad_127) outcome report for retained orders has settles_on date 2026-05-10, which is after the cutoff date 2026-05-05, leaving primary status pending and outcome count null."
+      },
+      {
+        "source_id": "outcome-report_2069",
+        "detail": "Delivery_1006 (ad_128) reported 13 confirmed outcomes with a cost per outcome of $6.29, fully confirmed before the cutoff date."
+      },
+      {
+        "source_id": "secondary-report_1075",
+        "detail": "Ad_128 met the secondary substitution rate limit of <=10% with a confirmed rate of 8.11%."
+      }
+    ],
+    "rationale": "We allocated $80 to ad_128 in scope_454, matching its ad limit cap, because it has fully confirmed primary outcomes (13 outcomes at $6.29 per outcome) and successfully met the secondary substitution rate limit of 8.11% <= 10%. Ad_127 was excluded from immediate rollout allocation because its outcome cohort qualification review is still pending with a settles_on date of 2026-05-10 (beyond the 2026-05-05 cutoff), resulting in a null primary outcome count and pending primary status. The remaining $80 of the requested $160 budget is left unallocated because ad_128's ad limit cap is reached and no other qualified ad variants are available for funding without violating the requirement of having confirmed outcomes before funding an unproven option."
+  },
+  "csv_row": {
+    "case_id": "case_254",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_454\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_454\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_454\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2070\",\"detail\":\"Delivery_1005 (ad_127) outcome report for retained orders has settles_on date 2026-05-10, which is after the cutoff date 2026-05-05, leaving primary status pending and outcome count null.\"},{\"source_id\":\"outcome-report_2069\",\"detail\":\"Delivery_1006 (ad_128) reported 13 confirmed outcomes with a cost per outcome of $6.29, fully confirmed before the cutoff date.\"},{\"source_id\":\"secondary-report_1075\",\"detail\":\"Ad_128 met the secondary substitution rate limit of <=10% with a confirmed rate of 8.11%.\"}]",
+    "rationale": "We allocated $80 to ad_128 in scope_454, matching its ad limit cap, because it has fully confirmed primary outcomes (13 outcomes at $6.29 per outcome) and successfully met the secondary substitution rate limit of 8.11% <= 10%. Ad_127 was excluded from immediate rollout allocation because its outcome cohort qualification review is still pending with a settles_on date of 2026-05-10 (beyond the 2026-05-05 cutoff), resulting in a null primary outcome count and pending primary status. The remaining $80 of the requested $160 budget is left unallocated because ad_128's ad limit cap is reached and no other qualified ad variants are available for funding without violating the requirement of having confirmed outcomes before funding an unproven option."
+  }
+}

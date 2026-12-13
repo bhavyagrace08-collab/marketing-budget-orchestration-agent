@@ -1,0 +1,241 @@
+{
+  "case_id": "case_465",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "timestamp_utc": "2026-12-13T08:13:15.978984+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Loaded brief apple.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_585",
+        "ad-limit_586",
+        "ad-limit_587",
+        "ad-limit_588",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "android-trade-in-1059952120380116.jpg",
+        "apple",
+        "apple.md",
+        "campaign_08",
+        "case_465",
+        "delivery_2438",
+        "delivery_2439",
+        "delivery_2440",
+        "iphone-trade-in-1446205074020714.jpg",
+        "media/apple/android-trade-in-1059952120380116.jpg",
+        "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "outcome-report_5111",
+        "outcome-report_5112",
+        "outcome-report_5113",
+        "outcome-report_5114",
+        "outcome-report_5115",
+        "outcome-report_5116",
+        "scope_1431",
+        "scope_1432",
+        "secondary-report_2449",
+        "secondary-report_2450",
+        "secondary-report_2451"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:13:15.976450+00:00",
+        "case_id": "case_465",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8506,
+        "output_tokens": 1291,
+        "thinking_tokens": 0,
+        "total_tokens": 9797,
+        "estimated_cost_usd": 0.005779,
+        "latency_sec": 3.87,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_37\",\n      \"scope\": {\n        \"scope_id\": \"scope_1431\"\n      },\n      \"allocation_usd\": 57\n    },\n    {\n      \"ad_variant_id\": \"ad_38\",\n      \"scope\": {\n        \"scope_id\": \"scope_1432\"\n      },\n      \"allocation_usd\": 88\n    }\n  ],\n  \"unallocated_budget_usd\": 10,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_154\",\n      \"scope\": {\n        \"scope_id\": \"scope_1431\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.95,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "allocation_usd": 57
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "allocation_usd": 88
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_154",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 13.4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_37",
+        "element": "ad_copy",
+        "reference": "ad_37 copy",
+        "proposed_change": "Incorporate explicit model check wording to test whether it avoids low-quality starts.",
+        "reason": "Addresses the client's draft creative question on whether an explicit model check avoids low-quality starts.",
+        "source_id": "ad-limit_586"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_37 (Standard copy)",
+          "ad_37 with explicit model check copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope_id"
+        ],
+        "decision_rule": "Switch rollout budget to the winning creative variant if invalid_estimate_rate remains <= 8% and cost_per_outcome is optimized after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2449",
+        "detail": "Ad 37 in scope_1431 achieved an invalid estimate rate of 6.25% (40/640), meeting the limit <= 8%."
+      },
+      {
+        "source_id": "secondary-report_2450",
+        "detail": "Ad 38 in scope_1432 achieved an invalid estimate rate of 5.59% (72/1288), meeting the limit <= 8%."
+      },
+      {
+        "source_id": "secondary-report_2451",
+        "detail": "Ad 154 in scope_1431 failed the secondary limit with an invalid estimate rate of 13.4% (117/873)."
+      }
+    ],
+    "rationale": "We allocated $57 to ad_37 in scope_1431 and $88 to ad_38 in scope_1432 based on their qualified status, confirmed primary and secondary metrics meeting the <= 8% invalid estimate rate limit, and active ad limits. Ad 154 was excluded because its invalid estimate rate of 13.4% failed the secondary limit. The remaining $10 of the $155 budget is left unallocated because all qualified ad pair spend caps have been fully reached. The proposed creative comparison testing explicit model check copy should not divert today's rollout budget since it is currently awaiting approval, but it is recommended for future testing to address quality concerns."
+  },
+  "csv_row": {
+    "case_id": "case_465",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1431\"},\"allocation_usd\":57},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1432\"},\"allocation_usd\":88}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_1431\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":13.4,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1431\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1432\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_37\",\"element\":\"ad_copy\",\"reference\":\"ad_37 copy\",\"proposed_change\":\"Incorporate explicit model check wording to test whether it avoids low-quality starts.\",\"reason\":\"Addresses the client's draft creative question on whether an explicit model check avoids low-quality starts.\",\"source_id\":\"ad-limit_586\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_37 (Standard copy)\",\"ad_37 with explicit model check copy\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"scope_id\"],\"decision_rule\":\"Switch rollout budget to the winning creative variant if invalid_estimate_rate remains <= 8% and cost_per_outcome is optimized after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2449\",\"detail\":\"Ad 37 in scope_1431 achieved an invalid estimate rate of 6.25% (40/640), meeting the limit <= 8%.\"},{\"source_id\":\"secondary-report_2450\",\"detail\":\"Ad 38 in scope_1432 achieved an invalid estimate rate of 5.59% (72/1288), meeting the limit <= 8%.\"},{\"source_id\":\"secondary-report_2451\",\"detail\":\"Ad 154 in scope_1431 failed the secondary limit with an invalid estimate rate of 13.4% (117/873).\"}]",
+    "rationale": "We allocated $57 to ad_37 in scope_1431 and $88 to ad_38 in scope_1432 based on their qualified status, confirmed primary and secondary metrics meeting the <= 8% invalid estimate rate limit, and active ad limits. Ad 154 was excluded because its invalid estimate rate of 13.4% failed the secondary limit. The remaining $10 of the $155 budget is left unallocated because all qualified ad pair spend caps have been fully reached. The proposed creative comparison testing explicit model check copy should not divert today's rollout budget since it is currently awaiting approval, but it is recommended for future testing to address quality concerns."
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "case_id": "case_419",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "timestamp_utc": "2026-12-13T08:09:08.580094+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Loaded brief ikea.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_419",
+        "as_of": "2026-01-28"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_332",
+        "ad-limit_333",
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_419",
+        "delivery_1702",
+        "delivery_1703",
+        "delivery_1704",
+        "free-kit-family-context-1336231831609815.jpg",
+        "ikea",
+        "ikea.md",
+        "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "outcome-report_3576",
+        "outcome-report_3577",
+        "outcome-report_3578",
+        "outcome-report_3579",
+        "outcome-report_3580",
+        "outcome-report_3581",
+        "outcome-report_3582",
+        "scope_906",
+        "scope_907",
+        "secondary-report_1771",
+        "secondary-report_1772",
+        "secondary-report_1773",
+        "wall-anchoring-dresser-1642332730796213.jpg",
+        "wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:09:08.577934+00:00",
+        "case_id": "case_419",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8589,
+        "output_tokens": 1033,
+        "thinking_tokens": 0,
+        "total_tokens": 9622,
+        "estimated_cost_usd": 0.005159,
+        "latency_sec": 2.9,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_906\"\n      },\n      \"allocation_usd\": 60\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_907\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 25,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_906\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.56,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1771",
+        "detail": "ad_01 in scope_906 achieved a confirmed kit eligibility rejection rate of 9.46%, meeting the <= 12% limit."
+      },
+      {
+        "source_id": "secondary-report_1772",
+        "detail": "ad_05 in scope_906 achieved a confirmed kit eligibility rejection rate of 9.38%, meeting the <= 12% limit."
+      },
+      {
+        "source_id": "secondary-report_1773",
+        "detail": "ad_05 in scope_907 achieved a confirmed kit eligibility rejection rate of 9.73%, meeting the <= 12% limit."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and campaign rules, available budget is allocated starting with the best-performing qualified pair by cost_per_outcome. ad_01 in scope_906 performed best with a cost per confirmed outcome of $3.56 and is funded to its full cap of $60.0. Next, ad_05 in scope_907 is funded to its full cap of $35.0 (cost per outcome of $6.62). ad_05 in scope_906 also qualified but could not be funded because its scope/ad limits were exhausted by higher-ranked allocations and remaining budget constraints. Exactly $25.0 remains unallocated, perfectly reconciling the $120.0 request budget."
+  },
+  "csv_row": {
+    "case_id": "case_419",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_906\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1771\",\"detail\":\"ad_01 in scope_906 achieved a confirmed kit eligibility rejection rate of 9.46%, meeting the <= 12% limit.\"},{\"source_id\":\"secondary-report_1772\",\"detail\":\"ad_05 in scope_906 achieved a confirmed kit eligibility rejection rate of 9.38%, meeting the <= 12% limit.\"},{\"source_id\":\"secondary-report_1773\",\"detail\":\"ad_05 in scope_907 achieved a confirmed kit eligibility rejection rate of 9.73%, meeting the <= 12% limit.\"}]",
+    "rationale": "Following the deterministic baseline and campaign rules, available budget is allocated starting with the best-performing qualified pair by cost_per_outcome. ad_01 in scope_906 performed best with a cost per confirmed outcome of $3.56 and is funded to its full cap of $60.0. Next, ad_05 in scope_907 is funded to its full cap of $35.0 (cost per outcome of $6.62). ad_05 in scope_906 also qualified but could not be funded because its scope/ad limits were exhausted by higher-ranked allocations and remaining budget constraints. Exactly $25.0 remains unallocated, perfectly reconciling the $120.0 request budget."
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "timestamp_utc": "2026-12-13T07:42:44.804946+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_68",
+        "delivery_1974",
+        "delivery_1975",
+        "delivery_1976",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_4147",
+        "outcome-report_4148",
+        "outcome-report_4149",
+        "outcome-report_4150",
+        "outcome-report_4151",
+        "outcome-report_4152",
+        "outcome-report_4153",
+        "scope_1092",
+        "scope_1093",
+        "secondary-report_2041",
+        "secondary-report_2042",
+        "secondary-report_2043"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:42:44.802525+00:00",
+        "case_id": "case_68",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7716,
+        "output_tokens": 985,
+        "thinking_tokens": 0,
+        "total_tokens": 8701,
+        "estimated_cost_usd": 0.004777,
+        "latency_sec": 3.1,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_93', 'scope_1093')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_1092\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_1092\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.54,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 6.25,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_93', 'scope_1093')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_95",
+        "element": "offer_and_engagement_target",
+        "reference": "ad_95 on-screen text 'Up to 40% off select styles'",
+        "proposed_change": "Incorporate a clear promotional discount or holiday engagement target inspired by the New Balance peer ad (ad_95) to improve click-through and conversion efficiency.",
+        "reason": "Peer ad ad_95 successfully uses a structured promotional discount claim ('Up to 40% off select styles') which can serve as a benchmark engagement target for future Nike creative tests.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1974",
+        "detail": "Ad ad_92 in scope scope_1092 achieved confirmed cost per outcome of $4.54 with a return rate of 6.25%, meeting the <=10% limit."
+      },
+      {
+        "source_id": "delivery_1975",
+        "detail": "Ad ad_93 in scope scope_1092 achieved confirmed cost per outcome of $6.19 with a return rate of 7.35%, meeting the <=10% limit but ranking second."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "New Balance peer ad ad_95 features an engagement claim of 'Up to 40% off select styles' valid through December 28, 2026."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and campaign rules, ad_92 in scope_1092 is the top-ranked qualified pair with a lower cost per outcome ($4.54) and a successful secondary return rate of 6.25% (passing the <=10% limit). The full request budget of $125 is allocated to ad_92 up to its ad and scope caps. Ad_93 is qualified but ranks second on cost per outcome ($6.19). Regarding the New Balance reference (ad_95), its engagement target and discount structure ('Up to 40% off select styles') can be adapted to set a promotional engagement target for future creative testing."
+  },
+  "csv_row": {
+    "case_id": "case_68",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1092\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_95\",\"element\":\"offer_and_engagement_target\",\"reference\":\"ad_95 on-screen text 'Up to 40% off select styles'\",\"proposed_change\":\"Incorporate a clear promotional discount or holiday engagement target inspired by the New Balance peer ad (ad_95) to improve click-through and conversion efficiency.\",\"reason\":\"Peer ad ad_95 successfully uses a structured promotional discount claim ('Up to 40% off select styles') which can serve as a benchmark engagement target for future Nike creative tests.\",\"source_id\":\"ad_95\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1974\",\"detail\":\"Ad ad_92 in scope scope_1092 achieved confirmed cost per outcome of $4.54 with a return rate of 6.25%, meeting the <=10% limit.\"},{\"source_id\":\"delivery_1975\",\"detail\":\"Ad ad_93 in scope scope_1092 achieved confirmed cost per outcome of $6.19 with a return rate of 7.35%, meeting the <=10% limit but ranking second.\"},{\"source_id\":\"ad_95\",\"detail\":\"New Balance peer ad ad_95 features an engagement claim of 'Up to 40% off select styles' valid through December 28, 2026.\"}]",
+    "rationale": "Following the deterministic baseline and campaign rules, ad_92 in scope_1092 is the top-ranked qualified pair with a lower cost per outcome ($4.54) and a successful secondary return rate of 6.25% (passing the <=10% limit). The full request budget of $125 is allocated to ad_92 up to its ad and scope caps. Ad_93 is qualified but ranks second on cost per outcome ($6.19). Regarding the New Balance reference (ad_95), its engagement target and discount structure ('Up to 40% off select styles') can be adapted to set a promotional engagement target for future creative testing."
+  }
+}

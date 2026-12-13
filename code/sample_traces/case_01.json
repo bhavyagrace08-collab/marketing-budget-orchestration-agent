@@ -1,0 +1,293 @@
+{
+  "case_id": "case_01",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "timestamp_utc": "2026-12-12T18:36:18.078894+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_01",
+        "as_of": "2026-06-05"
+      },
+      "result_summary": "scopes=2, deliveries=4, outcomes=8, secondary=4, ad_limits=1, ab_tests=1, video_segments=4",
+      "record_ids": [
+        "ab-test_01",
+        "ad-limit_01",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_01",
+        "delivery_01",
+        "delivery_02",
+        "delivery_03",
+        "delivery_04",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_01",
+        "outcome-report_02",
+        "outcome-report_03",
+        "outcome-report_04",
+        "outcome-report_05",
+        "outcome-report_06",
+        "outcome-report_07",
+        "outcome-report_08",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_110",
+        "scope_29",
+        "secondary-report_01",
+        "secondary-report_02",
+        "secondary-report_03",
+        "secondary-report_04",
+        "starbucks",
+        "starbucks.md",
+        "video-segment_01",
+        "video-segment_02",
+        "video-segment_471",
+        "video-segment_472"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:36:18.075116+00:00",
+        "case_id": "case_01",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12486,
+        "output_tokens": 1758,
+        "thinking_tokens": 0,
+        "total_tokens": 14244,
+        "estimated_cost_usd": 0.008141,
+        "latency_sec": 4.57,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_29\"\n      },\n      \"allocation_usd\": 110\n    },\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_110\"\n      },\n      \"allocation_usd\": 55\n    }\n  ],\n  \"unallocated_budget_usd\": 15,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_110\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "allocation_usd": 110
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_110"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_110"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_110"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "opening_hook",
+        "reference": "00:00–00:03",
+        "proposed_change": "Test a tighter, faster opening shot emphasizing the mobile app ordering interface directly within the first 2 seconds.",
+        "reason": "Video segment metrics show a significant drop in playbacks from start (1,180) to end (690) in the 00:00–00:03 range, indicating early drop-off before the key call-to-action segments.",
+        "source_id": "video-segment_01"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_01",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad attachment (video vs text only)"
+        ],
+        "held_fixed": [
+          "Copy",
+          "CTA label",
+          "Offer",
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Total arm spend"
+        ],
+        "finding": "Arm A (ad_13 video in Boston, spend $72, 12 confirmed outcomes at $6.00/outcome) failed the secondary limit with a 12.0% seven-day uninstall rate against a 10.0% max limit. Arm B (ad_12 text in Boston, spend $72, 8 confirmed outcomes at $9.00/outcome) met the secondary limit with a 4.0% uninstall rate."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_13 control",
+          "ad_13 variant with opening-shot edit"
+        ],
+        "varied": [
+          "Opening hook timestamp range 00:00–00:03"
+        ],
+        "held_fixed": [
+          "Target audience",
+          "Platform",
+          "Copy",
+          "CTA"
+        ],
+        "decision_rule": "Switch to the variant if it improves retention and maintains a cost per outcome <= $6.00 while meeting the <= 10.0% secondary uninstall rate limit after both arms settle.",
+        "estimated_cost_usd": 90,
+        "available_for_test_usd": 280,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_04",
+        "detail": "Seattle text ad variant secondary metric settles on 2026-06-08, which is after the as_of cutoff date of 2026-06-05, making it pending and ineligible for immediate rollout."
+      },
+      {
+        "source_id": "ab-test_01",
+        "detail": "Boston completed A/B test shows ad_13 (video) failing the secondary uninstall rate limit and ad_12 (text) passing."
+      }
+    ],
+    "rationale": "Allocations follow deterministic rules and client constraints. For Boston (scope_110), ad_13 failed the secondary uninstall rate limit (12% vs 10% limit), leaving ad_12 as the qualified variant with an ad limit cap of $55. For Seattle (scope_29), ad_13 is fully qualified with a cost of $6.00 per outcome and meets the uninstall limit, receiving its full $110 cap. Ad_12 in Seattle has a pending secondary report settling on 2026-06-08 (after the 2026-06-05 cutoff), so it cannot be used for rollout today. The remaining $15 of the $180 budget is left unallocated because all qualified pairs have reached their respective capacity caps."
+  },
+  "csv_row": {
+    "case_id": "case_01",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_29\"},\"allocation_usd\":110},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_110\"},\"allocation_usd\":55}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_110\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_29\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_110\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":12.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_29\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":3.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening_hook\",\"reference\":\"00:00–00:03\",\"proposed_change\":\"Test a tighter, faster opening shot emphasizing the mobile app ordering interface directly within the first 2 seconds.\",\"reason\":\"Video segment metrics show a significant drop in playbacks from start (1,180) to end (690) in the 00:00–00:03 range, indicating early drop-off before the key call-to-action segments.\",\"source_id\":\"video-segment_01\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_01\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad attachment (video vs text only)\"],\"held_fixed\":[\"Copy\",\"CTA label\",\"Offer\",\"Audience\",\"Placement\",\"Delivery dates\",\"Total arm spend\"],\"finding\":\"Arm A (ad_13 video in Boston, spend $72, 12 confirmed outcomes at $6.00/outcome) failed the secondary limit with a 12.0% seven-day uninstall rate against a 10.0% max limit. Arm B (ad_12 text in Boston, spend $72, 8 confirmed outcomes at $9.00/outcome) met the secondary limit with a 4.0% uninstall rate.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_13 control\",\"ad_13 variant with opening-shot edit\"],\"varied\":[\"Opening hook timestamp range 00:00–00:03\"],\"held_fixed\":[\"Target audience\",\"Platform\",\"Copy\",\"CTA\"],\"decision_rule\":\"Switch to the variant if it improves retention and maintains a cost per outcome <= $6.00 while meeting the <= 10.0% secondary uninstall rate limit after both arms settle.\",\"estimated_cost_usd\":90,\"available_for_test_usd\":280,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_04\",\"detail\":\"Seattle text ad variant secondary metric settles on 2026-06-08, which is after the as_of cutoff date of 2026-06-05, making it pending and ineligible for immediate rollout.\"},{\"source_id\":\"ab-test_01\",\"detail\":\"Boston completed A/B test shows ad_13 (video) failing the secondary uninstall rate limit and ad_12 (text) passing.\"}]",
+    "rationale": "Allocations follow deterministic rules and client constraints. For Boston (scope_110), ad_13 failed the secondary uninstall rate limit (12% vs 10% limit), leaving ad_12 as the qualified variant with an ad limit cap of $55. For Seattle (scope_29), ad_13 is fully qualified with a cost of $6.00 per outcome and meets the uninstall limit, receiving its full $110 cap. Ad_12 in Seattle has a pending secondary report settling on 2026-06-08 (after the 2026-06-05 cutoff), so it cannot be used for rollout today. The remaining $15 of the $180 budget is left unallocated because all qualified pairs have reached their respective capacity caps."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "case_id": "case_565",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "timestamp_utc": "2026-12-13T08:20:33.582265+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded brief linkedin.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_565",
+        "as_of": "2026-08-28"
+      },
+      "result_summary": "scopes=2, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_565",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_565",
+        "delivery_693",
+        "delivery_694",
+        "delivery_695",
+        "delivery_696",
+        "designed-to-work-1117316390974202.jpg",
+        "linkedin",
+        "linkedin.md",
+        "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "outcome-report_1441",
+        "outcome-report_1442",
+        "outcome-report_1443",
+        "outcome-report_1444",
+        "outcome-report_1445",
+        "outcome-report_1446",
+        "outcome-report_1447",
+        "outcome-report_1448",
+        "scope_239",
+        "scope_240",
+        "secondary-report_791",
+        "secondary-report_792",
+        "secondary-report_793",
+        "secondary-report_794",
+        "views-without-conversions-1132163459198338.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:20:33.580022+00:00",
+        "case_id": "case_565",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8253,
+        "output_tokens": 1280,
+        "thinking_tokens": 0,
+        "total_tokens": 9533,
+        "estimated_cost_usd": 0.005676,
+        "latency_sec": 3.58,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_184\",\n      \"scope\": {\n        \"scope_id\": \"scope_239\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_239\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 11.2,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_240"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy caption: arm_01 uses original copy (ad_131), arm_02 adds introductory sentence for sandbox draft creation (ad_184)."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm_01 (ad_131) delivered 35,519 impressions, 1,096 clicks, spend of $615.90, and 55 confirmed outcomes at a cost per outcome of $11.20 with an 8.89% failure rate (meeting the <=10% limit). Arm_02 (ad_184) delivered 35,519 impressions, 1,453 clicks, spend of $615.90, and 110 confirmed outcomes at a cost per outcome of $5.60 with an 8.77% failure rate (meeting the <=10% limit). Ad_184 clearly outperforms ad_131 by cutting the cost per outcome in half."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_565",
+        "detail": "A/B test comparing ad_131 and ad_184 in Texas (scope_239) confirms ad_184 achieves a superior cost per outcome of $5.60 versus $11.20 while meeting the failure rate limit."
+      },
+      {
+        "source_id": "secondary-report_792",
+        "detail": "Secondary failure rate for delivery_694 confirmed at 8.45% (30/355)."
+      },
+      {
+        "source_id": "secondary-report_793",
+        "detail": "Secondary failure rate for delivery_695 confirmed at 9.30% (20/215)."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and ranking rules for cost_per_outcome, ad_184 in scope_239 (Texas) is the top-performing qualified ad with a confirmed cost per outcome of $5.60 and a passing secondary failure rate of 8.77%. Scope_240 (New York) is ineligible (eligible = 0). The entire remaining request budget of $120 is allocated to ad_184 in scope_239 up to its maximum spend cap, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_565",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_239\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_239\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_240\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_239\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_565\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad copy caption: arm_01 uses original copy (ad_131), arm_02 adds introductory sentence for sandbox draft creation (ad_184).\"],\"held_fixed\":[\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\"],\"finding\":\"Arm_01 (ad_131) delivered 35,519 impressions, 1,096 clicks, spend of $615.90, and 55 confirmed outcomes at a cost per outcome of $11.20 with an 8.89% failure rate (meeting the <=10% limit). Arm_02 (ad_184) delivered 35,519 impressions, 1,453 clicks, spend of $615.90, and 110 confirmed outcomes at a cost per outcome of $5.60 with an 8.77% failure rate (meeting the <=10% limit). Ad_184 clearly outperforms ad_131 by cutting the cost per outcome in half.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_565\",\"detail\":\"A/B test comparing ad_131 and ad_184 in Texas (scope_239) confirms ad_184 achieves a superior cost per outcome of $5.60 versus $11.20 while meeting the failure rate limit.\"},{\"source_id\":\"secondary-report_792\",\"detail\":\"Secondary failure rate for delivery_694 confirmed at 8.45% (30/355).\"},{\"source_id\":\"secondary-report_793\",\"detail\":\"Secondary failure rate for delivery_695 confirmed at 9.30% (20/215).\"}]",
+    "rationale": "Following the deterministic budget baseline and ranking rules for cost_per_outcome, ad_184 in scope_239 (Texas) is the top-performing qualified ad with a confirmed cost per outcome of $5.60 and a passing secondary failure rate of 8.77%. Scope_240 (New York) is ineligible (eligible = 0). The entire remaining request budget of $120 is allocated to ad_184 in scope_239 up to its maximum spend cap, leaving $0 unallocated."
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "case_id": "case_12",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-12T18:40:55.856211+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_12",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=32",
+      "record_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_12",
+        "delivery_185",
+        "delivery_186",
+        "delivery_187",
+        "delivery_188",
+        "delivery_189",
+        "delivery_190",
+        "delivery_191",
+        "delivery_192",
+        "delivery_193",
+        "delivery_194",
+        "delivery_195",
+        "delivery_196",
+        "delivery_197",
+        "delivery_198",
+        "delivery_199",
+        "delivery_200",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_369",
+        "outcome-report_370",
+        "outcome-report_371",
+        "outcome-report_372",
+        "outcome-report_373",
+        "outcome-report_374",
+        "outcome-report_375",
+        "outcome-report_376",
+        "outcome-report_377",
+        "outcome-report_378",
+        "outcome-report_379",
+        "outcome-report_380",
+        "outcome-report_381",
+        "outcome-report_382",
+        "outcome-report_383",
+        "outcome-report_384",
+        "outcome-report_385",
+        "outcome-report_386",
+        "outcome-report_387",
+        "outcome-report_388",
+        "outcome-report_389",
+        "outcome-report_390",
+        "outcome-report_391",
+        "outcome-report_392",
+        "outcome-report_393",
+        "outcome-report_394",
+        "outcome-report_395",
+        "outcome-report_396",
+        "outcome-report_397",
+        "outcome-report_398",
+        "outcome-report_399",
+        "outcome-report_400",
+        "scope_101",
+        "scope_102",
+        "scope_41",
+        "scope_46",
+        "secondary-report_206",
+        "secondary-report_207",
+        "secondary-report_208",
+        "secondary-report_210",
+        "secondary-report_211",
+        "secondary-report_212",
+        "secondary-report_213",
+        "secondary-report_214",
+        "secondary-report_215",
+        "secondary-report_216",
+        "secondary-report_217",
+        "secondary-report_219",
+        "secondary-report_220",
+        "secondary-report_221",
+        "secondary-report_222",
+        "secondary-report_223",
+        "video-segment_139",
+        "video-segment_140",
+        "video-segment_141",
+        "video-segment_142",
+        "video-segment_143",
+        "video-segment_144",
+        "video-segment_145",
+        "video-segment_146",
+        "video-segment_147",
+        "video-segment_148",
+        "video-segment_149",
+        "video-segment_150",
+        "video-segment_151",
+        "video-segment_152",
+        "video-segment_153",
+        "video-segment_154",
+        "video-segment_155",
+        "video-segment_156",
+        "video-segment_157",
+        "video-segment_158",
+        "video-segment_159",
+        "video-segment_160",
+        "video-segment_161",
+        "video-segment_162",
+        "video-segment_163",
+        "video-segment_164",
+        "video-segment_165",
+        "video-segment_166",
+        "video-segment_167",
+        "video-segment_168",
+        "video-segment_169",
+        "video-segment_170"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:40:55.852586+00:00",
+        "case_id": "case_12",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 24581,
+        "output_tokens": 1818,
+        "thinking_tokens": 0,
+        "total_tokens": 26399,
+        "estimated_cost_usd": 0.011919,
+        "latency_sec": 4.19,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_50', 'scope_102').",
+        "decision_metrics omitted ran pair ('ad_50', 'scope_41').",
+        "decision_metrics omitted ran pair ('ad_51', 'scope_102').",
+        "decision_metrics omitted ran pair ('ad_51', 'scope_41').",
+        "decision_metrics omitted ran pair ('ad_52', 'scope_102').",
+        "decision_metrics omitted ran pair ('ad_52', 'scope_41').",
+        "decision_metrics omitted ran pair ('ad_53', 'scope_102').",
+        "decision_metrics omitted ran pair ('ad_53', 'scope_41')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_53\",\n      \"scope\": {\n        \"scope_id\": \"scope_46\"\n      },\n      \"allocation_usd\": 89\n    },\n    {\n      \"ad_variant_id\": \"ad_53\",\n      \"scope\": {\n        \"scope_id\": \"scope_101\"\n      },\n      \"allocation_usd\": 36\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_46\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 150.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"na"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_50', 'scope_102').",
+    "decision_metrics omitted ran pair ('ad_50', 'scope_41').",
+    "decision_metrics omitted ran pair ('ad_51', 'scope_102').",
+    "decision_metrics omitted ran pair ('ad_51', 'scope_41').",
+    "decision_metrics omitted ran pair ('ad_52', 'scope_102').",
+    "decision_metrics omitted ran pair ('ad_52', 'scope_41').",
+    "decision_metrics omitted ran pair ('ad_53', 'scope_102').",
+    "decision_metrics omitted ran pair ('ad_53', 'scope_41')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "allocation_usd": 89
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "allocation_usd": 36
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 150.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 132.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 436.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 392.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_52",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 232.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_52",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 266.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 343.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 329.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_207",
+        "detail": "Ad 53 in scope_46 (Northeast) meets the return rate limit of <= 13% with a confirmed rate of 5.88%."
+      },
+      {
+        "source_id": "secondary-report_216",
+        "detail": "Ad 53 in scope_101 (Midwest) meets the return rate limit of <= 13% with a confirmed rate of 6.25%."
+      }
+    ],
+    "rationale": "Following the request objective of maximizing net value and strictly enforcing secondary limit rules (playset return rate <= 13%), budget is allocated starting with the highest-ranked qualified pairs. Ad 53 in scope_46 (Northeast) and scope_101 (Midwest) both have confirmed primary net value and meet the return rate limit (5.88% and 6.25% respectively). Ad 51 fails the secondary return rate limit (>13%), and Ad 52 has pending secondary reports (settles_on after as_of). Ad 50 qualifies but has lower net value than Ad 53. Therefore, $89 is allocated to ad_53 in scope_46 (reaching its scope cap) and the remaining $36 of the $125 budget is allocated to ad_53 in scope_101, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_12",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_46\"},\"allocation_usd\":89},{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_101\"},\"allocation_usd\":36}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_46\"},\"primary\":{\"name\":\"net_value\",\"value\":150.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":11.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_101\"},\"primary\":{\"name\":\"net_value\",\"value\":132.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":11.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_46\"},\"primary\":{\"name\":\"net_value\",\"value\":436.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":17.39,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_101\"},\"primary\":{\"name\":\"net_value\",\"value\":392.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":18.18,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_52\",\"scope\":{\"scope_id\":\"scope_46\"},\"primary\":{\"name\":\"net_value\",\"value\":232.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_52\",\"scope\":{\"scope_id\":\"scope_101\"},\"primary\":{\"name\":\"net_value\",\"value\":266.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_46\"},\"primary\":{\"name\":\"net_value\",\"value\":343.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_101\"},\"primary\":{\"name\":\"net_value\",\"value\":329.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"playset_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":13.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_207\",\"detail\":\"Ad 53 in scope_46 (Northeast) meets the return rate limit of <= 13% with a confirmed rate of 5.88%.\"},{\"source_id\":\"secondary-report_216\",\"detail\":\"Ad 53 in scope_101 (Midwest) meets the return rate limit of <= 13% with a confirmed rate of 6.25%.\"}]",
+    "rationale": "Following the request objective of maximizing net value and strictly enforcing secondary limit rules (playset return rate <= 13%), budget is allocated starting with the highest-ranked qualified pairs. Ad 53 in scope_46 (Northeast) and scope_101 (Midwest) both have confirmed primary net value and meet the return rate limit (5.88% and 6.25% respectively). Ad 51 fails the secondary return rate limit (>13%), and Ad 52 has pending secondary reports (settles_on after as_of). Ad 50 qualifies but has lower net value than Ad 53. Therefore, $89 is allocated to ad_53 in scope_46 (reaching its scope cap) and the remaining $36 of the $125 budget is allocated to ad_53 in scope_101, leaving $0 unallocated."
+  }
+}

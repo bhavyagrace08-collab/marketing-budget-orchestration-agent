@@ -1,0 +1,207 @@
+{
+  "case_id": "case_472",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "timestamp_utc": "2026-12-13T08:13:48.883098+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_472",
+        "as_of": "2026-12-17"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_368",
+        "ad-limit_369",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_472",
+        "delivery_1766",
+        "delivery_1767",
+        "delivery_1768",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_3710",
+        "outcome-report_3711",
+        "outcome-report_3712",
+        "outcome-report_3713",
+        "outcome-report_3714",
+        "outcome-report_3715",
+        "outcome-report_3716",
+        "scope_949",
+        "scope_950",
+        "secondary-report_1835",
+        "secondary-report_1836",
+        "secondary-report_1837"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:13:48.881020+00:00",
+        "case_id": "case_472",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10778,
+        "output_tokens": 1048,
+        "thinking_tokens": 0,
+        "total_tokens": 11826,
+        "estimated_cost_usd": 0.005853,
+        "latency_sec": 3.07,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_51\",\n      \"scope\": {\n        \"scope_id\": \"scope_949\"\n      },\n      \"allocation_usd\": 62\n    },\n    {\n      \"ad_variant_id\": \"ad_51\",\n      \"scope\": {\n        \"scope_id\": \"scope_950\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 28,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_949\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 2982.4,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n       "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2982.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4230.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2323.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_3713",
+        "detail": "Ad_51 in scope_949 generated 184 confirmed retained eligible playset orders, yielding the highest net value of USD 4,230.40."
+      },
+      {
+        "source_id": "outcome-report_3715",
+        "detail": "Ad_51 in scope_950 generated 112 confirmed retained eligible playset orders, yielding a net value of USD 2,323.84."
+      },
+      {
+        "source_id": "outcome-report_3711",
+        "detail": "Ad_50 in scope_949 generated 136 confirmed retained eligible playset orders, yielding a net value of USD 2,982.40."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and ranking by net value under the success criteria of retained eligible playset orders, ad_51 outperforms ad_50 across all eligible scopes. Ad_51 in scope_949 achieves the highest net value (USD 4,230.40) and is funded up to its maximum cap of USD 62. Ad_51 in scope_950 is then funded up to its maximum cap of USD 35, yielding a net value of USD 2,323.84. Both pairs successfully meet all primary and secondary criteria (late gift delivery rate below 8%). The remaining USD 28 of the total USD 125 budget is left unallocated because all available caps for qualified pairs have been reached."
+  },
+  "csv_row": {
+    "case_id": "case_472",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_949\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_950\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_949\"},\"primary\":{\"name\":\"net_value\",\"value\":2982.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_949\"},\"primary\":{\"name\":\"net_value\",\"value\":4230.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_950\"},\"primary\":{\"name\":\"net_value\",\"value\":2323.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_3713\",\"detail\":\"Ad_51 in scope_949 generated 184 confirmed retained eligible playset orders, yielding the highest net value of USD 4,230.40.\"},{\"source_id\":\"outcome-report_3715\",\"detail\":\"Ad_51 in scope_950 generated 112 confirmed retained eligible playset orders, yielding a net value of USD 2,323.84.\"},{\"source_id\":\"outcome-report_3711\",\"detail\":\"Ad_50 in scope_949 generated 136 confirmed retained eligible playset orders, yielding a net value of USD 2,982.40.\"}]",
+    "rationale": "Following the deterministic budget baseline and ranking by net value under the success criteria of retained eligible playset orders, ad_51 outperforms ad_50 across all eligible scopes. Ad_51 in scope_949 achieves the highest net value (USD 4,230.40) and is funded up to its maximum cap of USD 62. Ad_51 in scope_950 is then funded up to its maximum cap of USD 35, yielding a net value of USD 2,323.84. Both pairs successfully meet all primary and secondary criteria (late gift delivery rate below 8%). The remaining USD 28 of the total USD 125 budget is left unallocated because all available caps for qualified pairs have been reached."
+  }
+}

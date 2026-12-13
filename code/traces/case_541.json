@@ -1,0 +1,287 @@
+{
+  "case_id": "case_541",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "timestamp_utc": "2026-12-13T08:18:50.967580+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Loaded brief github.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_541",
+        "as_of": "2026-11-14"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_541",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "automate-release-notes-1123269653856922.mp4",
+        "campaign_30",
+        "case_541",
+        "delivery_711",
+        "delivery_712",
+        "delivery_713",
+        "delivery_714",
+        "github",
+        "github.md",
+        "media/github/automate-release-notes-1123269653856922.mp4",
+        "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "one-patch-every-repo-1029248403561261.mp4",
+        "outcome-report_1477",
+        "outcome-report_1478",
+        "outcome-report_1479",
+        "outcome-report_1480",
+        "outcome-report_1481",
+        "outcome-report_1482",
+        "outcome-report_1483",
+        "outcome-report_1484",
+        "scope_250",
+        "scope_251",
+        "scope_252",
+        "secondary-report_809",
+        "secondary-report_810",
+        "secondary-report_811",
+        "secondary-report_812"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:18:50.964960+00:00",
+        "case_id": "case_541",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12871,
+        "output_tokens": 2044,
+        "thinking_tokens": 0,
+        "total_tokens": 14915,
+        "estimated_cost_usd": 0.008971,
+        "latency_sec": 4.97,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_250\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_250\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.55,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"workflow_verification_failure_rate\",\n        \"value\": 10.87,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_251"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_252"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "selected": false,
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_187",
+        "element": "Opening-line experiment / caption",
+        "reference": "ab-test_541",
+        "proposed_change": "Refine the caption addition ('Verify the assigned workflow result before finishing the exercise.') to be tested against a clearer control cohort without unlinked roster confounding.",
+        "reason": "The A/B test comparing ad_139 (control) and ad_187 (treatment) used an unlinked roster of returning practice workspaces where replay accounts do not share the first-install eligibility check, rendering the test results inconclusive for the Northeast cohort.",
+        "source_id": "ab-test_541"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_541",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption adds 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence"
+        ],
+        "held_fixed": [
+          "Design controls and observed settings",
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates"
+        ],
+        "finding": "Arm 01 (ad_139 in scope_250) recorded USD 425.85 spend, 32,123 impressions, 1,000 clicks, 65 confirmed outcomes ($6.55 per outcome), and a 10.87% verification failure rate (meeting the <=12% limit). Arm 02 (ad_187 across scope_250 and scope_252) recorded USD 425.85 spend, 32,123 impressions, 1,680 clicks, 120 confirmed outcomes ($3.55 per outcome), and a 10.48% verification failure rate (meeting the <=12% limit). However, the retry invitation used an unlinked roster of returning practice workspaces whose replay accounts do not share the first-install eligibility check, making the comparison inconclusive for verifying the opening-line experiment."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_139 (Control)",
+          "ad_187 (Treatment with explicit verification opening line)"
+        ],
+        "varied": [
+          "Opening sentence / caption regarding result verification"
+        ],
+        "held_fixed": [
+          "Targeting cohort",
+          "Media asset",
+          "CTA",
+          "Budget and delivery schedule"
+        ],
+        "decision_rule": "Switch spend to the treatment ad if verified completion rate improves and cost per outcome is lower within a properly tracked first-install cohort.",
+        "estimated_cost_usd": 130,
+        "available_for_test_usd": 260,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_809",
+        "detail": "ad_139 in scope_250 achieved a workflow verification failure rate of 10.87% (numerator 30, denominator 276), meeting the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_810",
+        "detail": "ad_187 in scope_250 achieved a workflow verification failure rate of 11.11% (numerator 30, denominator 270), meeting the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_811",
+        "detail": "ad_187 in scope_252 achieved a workflow verification failure rate of 9.80% (numerator 25, denominator 255), meeting the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_812",
+        "detail": "ad_140 in scope_251 achieved a workflow verification failure rate of 11.30% (numerator 52, denominator 460), meeting the <=12% limit."
+      },
+      {
+        "source_id": "ab-test_541",
+        "detail": "The opening-line experiment (ab-test_541) used unlinked rosters of returning practice workspaces, confounding first-install eligibility and rendering the test inconclusive."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and campaign guidelines, the entire budget of USD 130 is allocated to ad_139 within scope_250 (eligible Northeast GitHub cohort). Although an opening-line experiment (ad_187 vs. ad_139) was conducted, assignment method notes reveal that the retry invitation used an unlinked roster of returning practice workspaces whose accounts do not share the first-install eligibility check, making the test inconclusive. Therefore, allocation follows the baseline control ad_139 which passes all eligibility and secondary limits (verification failure rate 10.87% <= 12%). Other scopes (scope_251, scope_252) are ineligible (eligible = 0). All remaining budget is fully allocated, leaving USD 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_541",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_251\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":11.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_250\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":11.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_252\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"selected\":false,\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_187\",\"element\":\"Opening-line experiment / caption\",\"reference\":\"ab-test_541\",\"proposed_change\":\"Refine the caption addition ('Verify the assigned workflow result before finishing the exercise.') to be tested against a clearer control cohort without unlinked roster confounding.\",\"reason\":\"The A/B test comparing ad_139 (control) and ad_187 (treatment) used an unlinked roster of returning practice workspaces where replay accounts do not share the first-install eligibility check, rendering the test results inconclusive for the Northeast cohort.\",\"source_id\":\"ab-test_541\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_541\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Caption adds 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence\"],\"held_fixed\":[\"Design controls and observed settings\",\"offer and CTA\",\"same media and original body copy\",\"same market, channel and delivery dates\"],\"finding\":\"Arm 01 (ad_139 in scope_250) recorded USD 425.85 spend, 32,123 impressions, 1,000 clicks, 65 confirmed outcomes ($6.55 per outcome), and a 10.87% verification failure rate (meeting the <=12% limit). Arm 02 (ad_187 across scope_250 and scope_252) recorded USD 425.85 spend, 32,123 impressions, 1,680 clicks, 120 confirmed outcomes ($3.55 per outcome), and a 10.48% verification failure rate (meeting the <=12% limit). However, the retry invitation used an unlinked roster of returning practice workspaces whose replay accounts do not share the first-install eligibility check, making the comparison inconclusive for verifying the opening-line experiment.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 (Control)\",\"ad_187 (Treatment with explicit verification opening line)\"],\"varied\":[\"Opening sentence / caption regarding result verification\"],\"held_fixed\":[\"Targeting cohort\",\"Media asset\",\"CTA\",\"Budget and delivery schedule\"],\"decision_rule\":\"Switch spend to the treatment ad if verified completion rate improves and cost per outcome is lower within a properly tracked first-install cohort.\",\"estimated_cost_usd\":130,\"available_for_test_usd\":260,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_809\",\"detail\":\"ad_139 in scope_250 achieved a workflow verification failure rate of 10.87% (numerator 30, denominator 276), meeting the <=12% limit.\"},{\"source_id\":\"secondary-report_810\",\"detail\":\"ad_187 in scope_250 achieved a workflow verification failure rate of 11.11% (numerator 30, denominator 270), meeting the <=12% limit.\"},{\"source_id\":\"secondary-report_811\",\"detail\":\"ad_187 in scope_252 achieved a workflow verification failure rate of 9.80% (numerator 25, denominator 255), meeting the <=12% limit.\"},{\"source_id\":\"secondary-report_812\",\"detail\":\"ad_140 in scope_251 achieved a workflow verification failure rate of 11.30% (numerator 52, denominator 460), meeting the <=12% limit.\"},{\"source_id\":\"ab-test_541\",\"detail\":\"The opening-line experiment (ab-test_541) used unlinked rosters of returning practice workspaces, confounding first-install eligibility and rendering the test inconclusive.\"}]",
+    "rationale": "Following the deterministic budget baseline and campaign guidelines, the entire budget of USD 130 is allocated to ad_139 within scope_250 (eligible Northeast GitHub cohort). Although an opening-line experiment (ad_187 vs. ad_139) was conducted, assignment method notes reveal that the retry invitation used an unlinked roster of returning practice workspaces whose accounts do not share the first-install eligibility check, making the test inconclusive. Therefore, allocation follows the baseline control ad_139 which passes all eligibility and secondary limits (verification failure rate 10.87% <= 12%). Other scopes (scope_251, scope_252) are ineligible (eligible = 0). All remaining budget is fully allocated, leaving USD 0 unallocated."
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "case_id": "case_127",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "timestamp_utc": "2026-12-13T07:46:48.918137+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Loaded brief att.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_127",
+        "as_of": "2026-03-13"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_127",
+        "ad-limit_791",
+        "ad-limit_793",
+        "ad-limit_795",
+        "ad-limit_796",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "att",
+        "att.md",
+        "bring-your-phone-still-1448495016928983.jpg",
+        "bring-your-phone-video-1001434886017838.mp4",
+        "campaign_06",
+        "case_127",
+        "delivery_2018",
+        "delivery_2019",
+        "delivery_2020",
+        "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "outcome-report_4239",
+        "outcome-report_4240",
+        "outcome-report_4241",
+        "outcome-report_4242",
+        "outcome-report_4243",
+        "outcome-report_4244",
+        "outcome-report_5226",
+        "outcome-report_5227",
+        "scope_1122",
+        "scope_1123",
+        "secondary-report_2080",
+        "secondary-report_2081",
+        "secondary-report_2082",
+        "video-segment_531",
+        "video-segment_532",
+        "video-segment_533",
+        "video-segment_534",
+        "video-segment_535",
+        "video-segment_536"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:46:48.916849+00:00",
+        "case_id": "case_127",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12961,
+        "output_tokens": 1806,
+        "thinking_tokens": 0,
+        "total_tokens": 14767,
+        "estimated_cost_usd": 0.008403,
+        "latency_sec": 4.53,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_197\",\n      \"scope\": {\n        \"scope_id\": \"scope_1122\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_196\",\n      \"scope\": {\n        \"scope_id\": \"scope_1122\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 31.57,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 7.35,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_1123"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "opening hook / CTA timing",
+        "reference": "00:00–00:03 timestamp range (video-segment_534 and segment_535)",
+        "proposed_change": "Introduce a human-present hook or bring the CTA forward from 00:07 to 00:03 to increase engagement during the initial playback drop-off.",
+        "reason": "Segment playback metrics indicate a significant drop from 12,526 starts to 9,895 playbacks by 00:08, and media analysis notes that the opening hook relies solely on plain text without immediate human presence.",
+        "source_id": "video-segment_534"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_127",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad variant (ad_196 vs ad_197)",
+          "Call-to-Action ('Learn More' vs 'Shop Now')"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_196 with 'Learn More' CTA) delivered $599.76 spend with 19 confirmed outcomes at a cost per outcome of $31.57 and a transfer failure rate of 7.35% (numerator 25, denominator 340), passing the secondary limit of <=10%. Arm 02 (ad_197 with 'Shop Now' CTA) delivered $599.76 spend with 26 confirmed outcomes at a cost per outcome of $23.07 and a transfer failure rate of 6.45% (numerator 24, denominator 372), also passing the secondary limit. Both arms successfully settled with confirmed outcome reports."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_197 with current 'Shop Now' CTA",
+          "Arm B: ad_197 modified with early CTA / human visual hook"
+        ],
+        "varied": [
+          "opening visual hook / early CTA placement"
+        ],
+        "held_fixed": [
+          "scope_1122",
+          "ad_197 base asset",
+          "offer and destination",
+          "budget allocation"
+        ],
+        "decision_rule": "Switch rollout entirely to the winning arm if it achieves a lower cost per outcome while maintaining a number transfer failure rate <= 10% once both arms settle.",
+        "estimated_cost_usd": 145,
+        "available_for_test_usd": 350,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2019",
+        "detail": "ad_197 in scope_1122 achieved 26 confirmed outcomes with a cost per outcome of $23.07, outperforming ad_196."
+      },
+      {
+        "source_id": "delivery_2018",
+        "detail": "ad_196 in scope_1122 achieved 19 confirmed outcomes with a cost per outcome of $31.57."
+      },
+      {
+        "source_id": "secondary-report_2081",
+        "detail": "ad_197 recorded a number transfer failure rate of 6.45% (24 failures out of 372), successfully meeting the <=10% limit."
+      },
+      {
+        "source_id": "ad-limit_796",
+        "detail": "Signed trafficking handoff permits allocation of up to $145.00 for ad_197 in scope_1122."
+      }
+    ],
+    "rationale": "Based on the completed A/B test (ab-test_127) and deterministic budget baseline, ad_197 in scope_1122 significantly outperformed ad_196, delivering 26 confirmed outcomes at a lower cost per outcome of $23.07 compared to ad_196's $31.57. Both ads met the secondary constraint with transfer failure rates below the 10% limit. Under the cost_per_outcome objective, ad_197 is ranked first and is fully qualified under scope_1122 (eligible=true, confirmed status, and valid ad limit). Accordingly, the full request budget of $145.00 is allocated to ad_197 in scope_1122, leaving $0 unallocated. Scope_1123 was excluded because its eligibility is set to 0."
+  },
+  "csv_row": {
+    "case_id": "case_127",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1122\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_196\",\"scope\":{\"scope_id\":\"scope_1122\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":31.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1122\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":23.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_1123\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_197\",\"element\":\"opening hook / CTA timing\",\"reference\":\"00:00–00:03 timestamp range (video-segment_534 and segment_535)\",\"proposed_change\":\"Introduce a human-present hook or bring the CTA forward from 00:07 to 00:03 to increase engagement during the initial playback drop-off.\",\"reason\":\"Segment playback metrics indicate a significant drop from 12,526 starts to 9,895 playbacks by 00:08, and media analysis notes that the opening hook relies solely on plain text without immediate human presence.\",\"source_id\":\"video-segment_534\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_127\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad variant (ad_196 vs ad_197)\",\"Call-to-Action ('Learn More' vs 'Shop Now')\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Arm 01 (ad_196 with 'Learn More' CTA) delivered $599.76 spend with 19 confirmed outcomes at a cost per outcome of $31.57 and a transfer failure rate of 7.35% (numerator 25, denominator 340), passing the secondary limit of <=10%. Arm 02 (ad_197 with 'Shop Now' CTA) delivered $599.76 spend with 26 confirmed outcomes at a cost per outcome of $23.07 and a transfer failure rate of 6.45% (numerator 24, denominator 372), also passing the secondary limit. Both arms successfully settled with confirmed outcome reports.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Arm A: ad_197 with current 'Shop Now' CTA\",\"Arm B: ad_197 modified with early CTA / human visual hook\"],\"varied\":[\"opening visual hook / early CTA placement\"],\"held_fixed\":[\"scope_1122\",\"ad_197 base asset\",\"offer and destination\",\"budget allocation\"],\"decision_rule\":\"Switch rollout entirely to the winning arm if it achieves a lower cost per outcome while maintaining a number transfer failure rate <= 10% once both arms settle.\",\"estimated_cost_usd\":145,\"available_for_test_usd\":350,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2019\",\"detail\":\"ad_197 in scope_1122 achieved 26 confirmed outcomes with a cost per outcome of $23.07, outperforming ad_196.\"},{\"source_id\":\"delivery_2018\",\"detail\":\"ad_196 in scope_1122 achieved 19 confirmed outcomes with a cost per outcome of $31.57.\"},{\"source_id\":\"secondary-report_2081\",\"detail\":\"ad_197 recorded a number transfer failure rate of 6.45% (24 failures out of 372), successfully meeting the <=10% limit.\"},{\"source_id\":\"ad-limit_796\",\"detail\":\"Signed trafficking handoff permits allocation of up to $145.00 for ad_197 in scope_1122.\"}]",
+    "rationale": "Based on the completed A/B test (ab-test_127) and deterministic budget baseline, ad_197 in scope_1122 significantly outperformed ad_196, delivering 26 confirmed outcomes at a lower cost per outcome of $23.07 compared to ad_196's $31.57. Both ads met the secondary constraint with transfer failure rates below the 10% limit. Under the cost_per_outcome objective, ad_197 is ranked first and is fully qualified under scope_1122 (eligible=true, confirmed status, and valid ad limit). Accordingly, the full request budget of $145.00 is allocated to ad_197 in scope_1122, leaving $0 unallocated. Scope_1123 was excluded because its eligibility is set to 0."
+  }
+}

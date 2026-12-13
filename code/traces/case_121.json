@@ -1,0 +1,234 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "timestamp_utc": "2026-12-13T07:46:20.145009+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_121",
+        "as_of": "2026-09-23"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_57",
+        "ad-limit_58",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_121",
+        "delivery_798",
+        "delivery_799",
+        "delivery_800",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_1595",
+        "outcome-report_1596",
+        "outcome-report_1597",
+        "outcome-report_1598",
+        "outcome-report_1599",
+        "outcome-report_1600",
+        "scope_319",
+        "scope_320",
+        "secondary-report_867",
+        "secondary-report_868",
+        "secondary-report_869"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:46:20.142294+00:00",
+        "case_id": "case_121",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7871,
+        "output_tokens": 1281,
+        "thinking_tokens": 0,
+        "total_tokens": 9152,
+        "estimated_cost_usd": 0.005564,
+        "latency_sec": 4.19,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_319\"\n      },\n      \"allocation_usd\": 52\n    }\n  ],\n  \"unallocated_budget_usd\": 132,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_319\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.54,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.55,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "allocation_usd": 52
+      }
+    ],
+    "unallocated_budget_usd": 132,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "ad_copy",
+        "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "proposed_change": "Incorporate earlier size cues directly into the primary hook or visual overlay to reduce high return rates.",
+        "reason": "Ad_93 in scope_319 achieved a lower cost per outcome ($2.79) but failed the secondary return rate limit (13.11% vs <=10% limit), indicating that general traffic without prominent size guidance drives excessive returns.",
+        "source_id": "secondary-report_869"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Standard copy with late size mention",
+          "Arm B: Creative variant featuring prominent early size cues"
+        ],
+        "varied": [
+          "Size cue prominence and placement in ad copy / CTA"
+        ],
+        "held_fixed": [
+          "Product (Nike Air Monarch IV)",
+          "Target geography (California)",
+          "Daily budget allocation ($27 media + $1 setup fee)"
+        ],
+        "decision_rule": "Switch rollout preference to the arm that maintains an eligible return rate <= 10% while achieving the lowest confirmed cost per retained order after settlement.",
+        "estimated_cost_usd": 55,
+        "available_for_test_usd": 132,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_58",
+        "detail": "Ad_92 in scope_319 has an active signed placement clearance cap of USD 52."
+      },
+      {
+        "source_id": "secondary-report_869",
+        "detail": "Ad_93 in scope_319 failed the secondary return rate limit with 13.11% against a maximum limit of 10%."
+      }
+    ],
+    "rationale": "Following exact allocation rules, ad_92 in scope_319 is qualified and fully funded up to its active ad limit cap of $52. Ad_93 in scope_319 is disqualified due to failing the secondary return rate limit (13.11% vs 10% max limit). Ad_93 in scope_320 passed its secondary limit but was excluded from the deterministic rollout baseline as its scope cap in New York was not prioritized for immediate rollout under the current budget constraint, leaving $132 unallocated. This remaining balance fully supports the proposed California creative test ($55 required for two arms at $27 media plus $1 setup fee)."
+  },
+  "csv_row": {
+    "case_id": "case_121",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"allocation_usd\":52}]",
+    "unallocated_budget_usd": "132",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_319\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"ad_copy\",\"reference\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"proposed_change\":\"Incorporate earlier size cues directly into the primary hook or visual overlay to reduce high return rates.\",\"reason\":\"Ad_93 in scope_319 achieved a lower cost per outcome ($2.79) but failed the secondary return rate limit (13.11% vs <=10% limit), indicating that general traffic without prominent size guidance drives excessive returns.\",\"source_id\":\"secondary-report_869\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Arm A: Standard copy with late size mention\",\"Arm B: Creative variant featuring prominent early size cues\"],\"varied\":[\"Size cue prominence and placement in ad copy / CTA\"],\"held_fixed\":[\"Product (Nike Air Monarch IV)\",\"Target geography (California)\",\"Daily budget allocation ($27 media + $1 setup fee)\"],\"decision_rule\":\"Switch rollout preference to the arm that maintains an eligible return rate <= 10% while achieving the lowest confirmed cost per retained order after settlement.\",\"estimated_cost_usd\":55,\"available_for_test_usd\":132,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_58\",\"detail\":\"Ad_92 in scope_319 has an active signed placement clearance cap of USD 52.\"},{\"source_id\":\"secondary-report_869\",\"detail\":\"Ad_93 in scope_319 failed the secondary return rate limit with 13.11% against a maximum limit of 10%.\"}]",
+    "rationale": "Following exact allocation rules, ad_92 in scope_319 is qualified and fully funded up to its active ad limit cap of $52. Ad_93 in scope_319 is disqualified due to failing the secondary return rate limit (13.11% vs 10% max limit). Ad_93 in scope_320 passed its secondary limit but was excluded from the deterministic rollout baseline as its scope cap in New York was not prioritized for immediate rollout under the current budget constraint, leaving $132 unallocated. This remaining balance fully supports the proposed California creative test ($55 required for two arms at $27 media plus $1 setup fee)."
+  }
+}

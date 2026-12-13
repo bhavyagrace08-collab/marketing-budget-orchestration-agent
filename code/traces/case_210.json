@@ -1,0 +1,210 @@
+{
+  "case_id": "case_210",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "timestamp_utc": "2026-12-13T07:52:52.319440+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Loaded brief cursor.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_210",
+        "as_of": "2026-10-06"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_90",
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_210",
+        "cursor",
+        "cursor.md",
+        "delivery_964",
+        "delivery_965",
+        "delivery_966",
+        "demo-first-review-1533986461599660.mp4",
+        "media/cursor/demo-first-review-1533986461599660.mp4",
+        "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "outcome-report_1972",
+        "outcome-report_1973",
+        "outcome-report_1974",
+        "outcome-report_1975",
+        "outcome-report_1977",
+        "outcome-report_1978",
+        "outcome-report_1979",
+        "review-agent-work-faster-1594766782215046.mp4",
+        "scope_427",
+        "scope_428",
+        "secondary-report_1033",
+        "secondary-report_1034",
+        "secondary-report_1035"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:52:52.316817+00:00",
+        "case_id": "case_210",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11465,
+        "output_tokens": 1026,
+        "thinking_tokens": 0,
+        "total_tokens": 12491,
+        "estimated_cost_usd": 0.006004,
+        "latency_sec": 3.25,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_136\",\n      \"scope\": {\n        \"scope_id\": \"scope_427\"\n      },\n      \"allocation_usd\": 62\n    }\n  ],\n  \"unallocated_budget_usd\": 63,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_427\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"first_exercise_test_failure_rate\",\n        \"value\": 10.16,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_428"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 29.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "ad_copy",
+        "reference": "ad_135 ad_copy",
+        "proposed_change": "Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero.",
+        "reason": "Account note instruction for ad_135 based on settled cohort outcome status.",
+        "source_id": "outcome-report_1975"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1034",
+        "detail": "Ad ad_136 in scope scope_427 achieved confirmed cost per outcome of $12.69 and passed secondary limit."
+      },
+      {
+        "source_id": "secondary-report_1033",
+        "detail": "Ad ad_135 in scope scope_427 has pending primary outcome status as settles_on is 2026-10-10."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and exact allocation rules, ad_136 in scope_427 is fully qualified with a confirmed primary cost per outcome of $12.69 and meets the secondary failure rate limit. It is allocated its full ad limit cap of USD 62. Ad_135 in scope_427 is excluded from rollout allocation due to pending primary outcome status (settles_on 2026-10-10). Scope_428 is ineligible (eligible = 0). The remaining USD 63 of the USD 125 budget is left unallocated because all qualified pairs have been filled to their caps."
+  },
+  "csv_row": {
+    "case_id": "case_210",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_427\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_427\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_428\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":29.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_427\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"ad_copy\",\"reference\":\"ad_135 ad_copy\",\"proposed_change\":\"Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero.\",\"reason\":\"Account note instruction for ad_135 based on settled cohort outcome status.\",\"source_id\":\"outcome-report_1975\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1034\",\"detail\":\"Ad ad_136 in scope scope_427 achieved confirmed cost per outcome of $12.69 and passed secondary limit.\"},{\"source_id\":\"secondary-report_1033\",\"detail\":\"Ad ad_135 in scope scope_427 has pending primary outcome status as settles_on is 2026-10-10.\"}]",
+    "rationale": "Following the deterministic budget baseline and exact allocation rules, ad_136 in scope_427 is fully qualified with a confirmed primary cost per outcome of $12.69 and meets the secondary failure rate limit. It is allocated its full ad limit cap of USD 62. Ad_135 in scope_427 is excluded from rollout allocation due to pending primary outcome status (settles_on 2026-10-10). Scope_428 is ineligible (eligible = 0). The remaining USD 63 of the USD 125 budget is left unallocated because all qualified pairs have been filled to their caps."
+  }
+}

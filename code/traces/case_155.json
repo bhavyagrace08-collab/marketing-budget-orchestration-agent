@@ -1,0 +1,197 @@
+{
+  "case_id": "case_155",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "timestamp_utc": "2026-12-13T07:48:42.780631+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_155",
+        "as_of": "2026-06-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_155",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_920",
+        "delivery_921",
+        "delivery_922",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_1871",
+        "outcome-report_1872",
+        "outcome-report_1873",
+        "outcome-report_1874",
+        "outcome-report_1876",
+        "outcome-report_1877",
+        "scope_398",
+        "scope_399",
+        "secondary-report_989",
+        "secondary-report_990",
+        "secondary-report_991"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:48:42.777940+00:00",
+        "case_id": "case_155",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7617,
+        "output_tokens": 993,
+        "thinking_tokens": 0,
+        "total_tokens": 8610,
+        "estimated_cost_usd": 0.004768,
+        "latency_sec": 2.52,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_398\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_398\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 5863.12,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 5.74,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_398"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_398"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5863.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_399"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 7543.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_398"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3847.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1871",
+        "detail": "Initial funnel orders placed for delivery_920 (ad_123 in scope_398) totaled 488 units."
+      },
+      {
+        "source_id": "outcome-report_1872",
+        "detail": "Final retained and eligible Coastal Collection orders for delivery_920 settled at 160 units after accounting for returns."
+      },
+      {
+        "source_id": "secondary-report_989",
+        "detail": "Return rate for delivery_920 was confirmed at 5.74% (28 returns out of 488 orders), meeting the <= 8% limit."
+      }
+    ],
+    "rationale": "The client question asks why featured Coastal Collection orders placed and the final result disagree: initial funnel orders placed (488 units) differ from the final retained and eligible orders (160 units) due to returns and fulfillment filtering. For the next $155 budget allocation, scope_398 is eligible, while scope_399 is ineligible (eligible = 0). Among the qualified ad variants in scope_398, ad_123 achieved a higher net value (USD 5,863.12) and lower cost per outcome than ad_124 (USD 3,847.12). Both met the secondary return rate limit of <= 8%. Therefore, the full $155 budget is allocated to ad_123 in scope_398, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_155",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"primary\":{\"name\":\"net_value\",\"value\":5863.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_399\"},\"primary\":{\"name\":\"net_value\",\"value\":7543.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_398\"},\"primary\":{\"name\":\"net_value\",\"value\":3847.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1871\",\"detail\":\"Initial funnel orders placed for delivery_920 (ad_123 in scope_398) totaled 488 units.\"},{\"source_id\":\"outcome-report_1872\",\"detail\":\"Final retained and eligible Coastal Collection orders for delivery_920 settled at 160 units after accounting for returns.\"},{\"source_id\":\"secondary-report_989\",\"detail\":\"Return rate for delivery_920 was confirmed at 5.74% (28 returns out of 488 orders), meeting the <= 8% limit.\"}]",
+    "rationale": "The client question asks why featured Coastal Collection orders placed and the final result disagree: initial funnel orders placed (488 units) differ from the final retained and eligible orders (160 units) due to returns and fulfillment filtering. For the next $155 budget allocation, scope_398 is eligible, while scope_399 is ineligible (eligible = 0). Among the qualified ad variants in scope_398, ad_123 achieved a higher net value (USD 5,863.12) and lower cost per outcome than ad_124 (USD 3,847.12). Both met the secondary return rate limit of <= 8%. Therefore, the full $155 budget is allocated to ad_123 in scope_398, leaving $0 unallocated."
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "case_id": "case_389",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "timestamp_utc": "2026-12-13T08:06:36.750244+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Loaded brief ramp.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_389",
+        "as_of": "2026-01-15"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=5, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "ai-cost-ownership-2699190287187759.jpg",
+        "ai-spend-visibility-29895819873336825.jpg",
+        "campaign_12",
+        "case_389",
+        "delivery_1116",
+        "delivery_1117",
+        "delivery_1118",
+        "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "outcome-report_2323",
+        "outcome-report_2324",
+        "outcome-report_2325",
+        "outcome-report_2326",
+        "outcome-report_2327",
+        "outcome-report_2328",
+        "outcome-report_2329",
+        "ramp",
+        "ramp.md",
+        "scope_527",
+        "scope_528",
+        "secondary-report_1185",
+        "secondary-report_1186",
+        "secondary-report_1187",
+        "secondary-report_2509",
+        "secondary-report_2510"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:06:36.748254+00:00",
+        "case_id": "case_389",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8131,
+        "output_tokens": 974,
+        "thinking_tokens": 0,
+        "total_tokens": 9105,
+        "estimated_cost_usd": 0.004874,
+        "latency_sec": 2.97,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_527\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_527\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.17,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"target_company_share_of_booked_demos\",\n        \"value\": 75.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 75.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_528"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 72.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2509",
+        "detail": "Target company share of booked demos for ad_54 in scope_527 is 75.0% (numerator 60, denominator 80), meeting the 75% limit."
+      },
+      {
+        "source_id": "secondary-report_2510",
+        "detail": "Target company share of booked demos for ad_55 in scope_527 is 72.0% (numerator 72, denominator 100), failing the 75% limit."
+      },
+      {
+        "source_id": "outcome-report_2327",
+        "detail": "Confirmed outcomes for ad_54 in scope_527 settled at 45 attended qualified demos with a cost per outcome of $4.17."
+      }
+    ],
+    "rationale": "Allocated the full budget of USD 130 to ad_54 in scope_527. This pair is fully qualified because its scope is eligible, primary status is confirmed, and secondary metric (target company share of booked demos) is confirmed at 75.0%, meeting the >= 75% limit. Ad_55 in scope_527 is excluded because its secondary metric is 72.0%, failing the limit. Scope_528 is excluded because its eligibility is set to 0 and secondary metric data is unavailable. All budget is allocated, leaving USD 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_389",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":75.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_528\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_527\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":72.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2509\",\"detail\":\"Target company share of booked demos for ad_54 in scope_527 is 75.0% (numerator 60, denominator 80), meeting the 75% limit.\"},{\"source_id\":\"secondary-report_2510\",\"detail\":\"Target company share of booked demos for ad_55 in scope_527 is 72.0% (numerator 72, denominator 100), failing the 75% limit.\"},{\"source_id\":\"outcome-report_2327\",\"detail\":\"Confirmed outcomes for ad_54 in scope_527 settled at 45 attended qualified demos with a cost per outcome of $4.17.\"}]",
+    "rationale": "Allocated the full budget of USD 130 to ad_54 in scope_527. This pair is fully qualified because its scope is eligible, primary status is confirmed, and secondary metric (target company share of booked demos) is confirmed at 75.0%, meeting the >= 75% limit. Ad_55 in scope_527 is excluded because its secondary metric is 72.0%, failing the limit. Scope_528 is excluded because its eligibility is set to 0 and secondary metric data is unavailable. All budget is allocated, leaving USD 0 unallocated."
+  }
+}

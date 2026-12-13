@@ -1,0 +1,581 @@
+{
+  "case_id": "case_25",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-15",
+  "timestamp_utc": "2026-12-12T18:43:06.424718+00:00",
+  "final_status": "passed",
+  "attempts_used": 2,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Loaded brief lovable.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_25",
+        "as_of": "2026-02-15"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=32",
+      "record_ids": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_25",
+        "delivery_405",
+        "delivery_406",
+        "delivery_407",
+        "delivery_408",
+        "delivery_409",
+        "delivery_410",
+        "delivery_411",
+        "delivery_412",
+        "delivery_413",
+        "delivery_414",
+        "delivery_415",
+        "delivery_416",
+        "delivery_417",
+        "delivery_418",
+        "delivery_419",
+        "delivery_420",
+        "lovable",
+        "lovable.md",
+        "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "outcome-report_809",
+        "outcome-report_810",
+        "outcome-report_811",
+        "outcome-report_812",
+        "outcome-report_813",
+        "outcome-report_814",
+        "outcome-report_815",
+        "outcome-report_816",
+        "outcome-report_817",
+        "outcome-report_818",
+        "outcome-report_819",
+        "outcome-report_820",
+        "outcome-report_821",
+        "outcome-report_822",
+        "outcome-report_823",
+        "outcome-report_824",
+        "outcome-report_825",
+        "outcome-report_826",
+        "outcome-report_827",
+        "outcome-report_828",
+        "outcome-report_829",
+        "outcome-report_830",
+        "outcome-report_831",
+        "outcome-report_832",
+        "outcome-report_833",
+        "outcome-report_834",
+        "outcome-report_835",
+        "outcome-report_836",
+        "outcome-report_837",
+        "outcome-report_838",
+        "outcome-report_839",
+        "outcome-report_840",
+        "scope_15",
+        "scope_53",
+        "scope_85",
+        "scope_94",
+        "secondary-report_452",
+        "secondary-report_453",
+        "secondary-report_454",
+        "secondary-report_456",
+        "secondary-report_457",
+        "secondary-report_458",
+        "secondary-report_459",
+        "secondary-report_460",
+        "secondary-report_461",
+        "secondary-report_462",
+        "secondary-report_463",
+        "secondary-report_465",
+        "secondary-report_466",
+        "secondary-report_467",
+        "secondary-report_468",
+        "secondary-report_469",
+        "tools-that-fit-15s-2671352843267916.mp4",
+        "tools-that-fit-35s-1553684446562893.mp4",
+        "video-segment_267",
+        "video-segment_268",
+        "video-segment_269",
+        "video-segment_270",
+        "video-segment_271",
+        "video-segment_272",
+        "video-segment_273",
+        "video-segment_274",
+        "video-segment_275",
+        "video-segment_276",
+        "video-segment_277",
+        "video-segment_278",
+        "video-segment_279",
+        "video-segment_280",
+        "video-segment_281",
+        "video-segment_282",
+        "video-segment_283",
+        "video-segment_284",
+        "video-segment_285",
+        "video-segment_286",
+        "video-segment_287",
+        "video-segment_288",
+        "video-segment_289",
+        "video-segment_290",
+        "video-segment_291",
+        "video-segment_292",
+        "video-segment_293",
+        "video-segment_294",
+        "video-segment_295",
+        "video-segment_296",
+        "video-segment_297",
+        "video-segment_298"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:43:01.001680+00:00",
+        "case_id": "case_25",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 25498,
+        "output_tokens": 3093,
+        "thinking_tokens": 0,
+        "total_tokens": 28591,
+        "estimated_cost_usd": 0.015382,
+        "latency_sec": 6.73,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [
+        "Invalid JSON output: Expecting ',' delimiter: line 319 column 54 (char 7336)"
+      ],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_94\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 106.0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_15\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 2.27,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"published_workflow_verification_rate\",\n        \"value\": 95.65,\n        \"unit\": \"percent\",\n        \"status\": \"con"
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:43:06.421627+00:00",
+        "case_id": "case_25",
+        "stage": "agent_attempt_2",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 28652,
+        "output_tokens": 3090,
+        "thinking_tokens": 0,
+        "total_tokens": 31742,
+        "estimated_cost_usd": 0.016321,
+        "latency_sec": 5.41,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_94\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 106.0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_15\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 2.27,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"published_workflow_verification_rate\",\n        \"value\": 95.65,\n        \"unit\": \"percent\",\n        \"status\": \"con"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_94"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 106,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_15"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 95.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_53"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 82.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_85"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 81.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_94"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 94.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_15"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 80.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_53"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 90.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_85"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 96.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_94"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_115",
+        "scope": {
+          "scope_id": "scope_15"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 94.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_115",
+        "scope": {
+          "scope_id": "scope_53"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 93.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_115",
+        "scope": {
+          "scope_id": "scope_85"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 95.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_115",
+        "scope": {
+          "scope_id": "scope_94"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 80.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_116",
+        "scope": {
+          "scope_id": "scope_15"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 96.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_116",
+        "scope": {
+          "scope_id": "scope_53"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_116",
+        "scope": {
+          "scope_id": "scope_85"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 95.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_116",
+        "scope": {
+          "scope_id": "scope_94"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "published_workflow_verification_rate",
+          "value": 90.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_462",
+        "detail": "ad_113 in scope_94 achieved a confirmed published workflow verification rate of 94.0% (47/50), meeting the 94% quality floor."
+      },
+      {
+        "source_id": "secondary-report_463",
+        "detail": "ad_114 in scope_94 has a pending verification rate status as of 2026-02-15 with settles_on 2026-02-16."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_113 in scope_94 is fully qualified with a confirmed primary cost per outcome of $3.33 and a confirmed secondary verification rate of exactly 94.0% (meeting the >= 94% limit). It is allocated its maximum spend cap of $65. Other scopes are either ineligible (scope_15, scope_85) or have a max spend of $0 (scope_53), while other ad-scope pairs either fail the secondary limit or are pending settlement. Consequently, the remaining budget of $106.0 is left unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_25",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_94\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "106",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_15\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":95.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_53\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":82.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_85\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":81.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_94\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":94.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_15\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":80.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_53\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":90.91,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_85\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":96.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_94\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_115\",\"scope\":{\"scope_id\":\"scope_15\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":94.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_115\",\"scope\":{\"scope_id\":\"scope_53\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":93.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_115\",\"scope\":{\"scope_id\":\"scope_85\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":95.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_115\",\"scope\":{\"scope_id\":\"scope_94\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":80.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_116\",\"scope\":{\"scope_id\":\"scope_15\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":96.15,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_116\",\"scope\":{\"scope_id\":\"scope_53\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_116\",\"scope\":{\"scope_id\":\"scope_85\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":95.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_116\",\"scope\":{\"scope_id\":\"scope_94\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"published_workflow_verification_rate\",\"value\":90.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_462\",\"detail\":\"ad_113 in scope_94 achieved a confirmed published workflow verification rate of 94.0% (47/50), meeting the 94% quality floor.\"},{\"source_id\":\"secondary-report_463\",\"detail\":\"ad_114 in scope_94 has a pending verification rate status as of 2026-02-15 with settles_on 2026-02-16.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_113 in scope_94 is fully qualified with a confirmed primary cost per outcome of $3.33 and a confirmed secondary verification rate of exactly 94.0% (meeting the >= 94% limit). It is allocated its maximum spend cap of $65. Other scopes are either ineligible (scope_15, scope_85) or have a max spend of $0 (scope_53), while other ad-scope pairs either fail the secondary limit or are pending settlement. Consequently, the remaining budget of $106.0 is left unallocated."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "timestamp_utc": "2026-12-13T07:50:38.514128+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_180",
+        "as_of": "2026-12-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_180",
+        "delivery_940",
+        "delivery_941",
+        "delivery_942",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_1918",
+        "outcome-report_1919",
+        "outcome-report_1920",
+        "outcome-report_1921",
+        "outcome-report_1922",
+        "outcome-report_1923",
+        "scope_411",
+        "scope_412",
+        "secondary-report_1009",
+        "secondary-report_1010",
+        "secondary-report_1011"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:50:38.511396+00:00",
+        "case_id": "case_180",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10203,
+        "output_tokens": 864,
+        "thinking_tokens": 0,
+        "total_tokens": 11067,
+        "estimated_cost_usd": 0.005221,
+        "latency_sec": 3.33,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_411\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_411\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 4385.92,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_delivery_rate\",\n        \"value\": 8.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"oper"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4385.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2955.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_412"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5839.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1009",
+        "detail": "Ad ad_50 in scope_411 achieved an 8.0% late gift delivery rate, meeting the <=8% limit."
+      },
+      {
+        "source_id": "secondary-report_1010",
+        "detail": "Ad ad_51 in scope_411 achieved a 6.0% late gift delivery rate, meeting the <=8% limit."
+      }
+    ],
+    "rationale": "Allocated the full USD 125 budget to ad_50 in scope_411 because it satisfies all eligibility and secondary limit requirements (late gift delivery rate of 8.0% is within the <=8% limit) and ranks highest among qualified pairs for net value contribution (USD 4,385.92 vs. USD 2,955.92 for ad_51). Scope_412 is ineligible (eligible = 0), so no budget was allocated there. All funds are fully allocated with zero remaining unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_180",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"primary\":{\"name\":\"net_value\",\"value\":4385.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_411\"},\"primary\":{\"name\":\"net_value\",\"value\":2955.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_412\"},\"primary\":{\"name\":\"net_value\",\"value\":5839.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1009\",\"detail\":\"Ad ad_50 in scope_411 achieved an 8.0% late gift delivery rate, meeting the <=8% limit.\"},{\"source_id\":\"secondary-report_1010\",\"detail\":\"Ad ad_51 in scope_411 achieved a 6.0% late gift delivery rate, meeting the <=8% limit.\"}]",
+    "rationale": "Allocated the full USD 125 budget to ad_50 in scope_411 because it satisfies all eligibility and secondary limit requirements (late gift delivery rate of 8.0% is within the <=8% limit) and ranks highest among qualified pairs for net value contribution (USD 4,385.92 vs. USD 2,955.92 for ad_51). Scope_412 is ineligible (eligible = 0), so no budget was allocated there. All funds are fully allocated with zero remaining unallocated budget."
+  }
+}

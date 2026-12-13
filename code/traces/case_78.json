@@ -1,0 +1,252 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "timestamp_utc": "2026-12-13T07:43:33.875269+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_78",
+        "as_of": "2026-09-25"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_78",
+        "ad-limit_923",
+        "ad-limit_925",
+        "ad-limit_927",
+        "ad-limit_928",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_78",
+        "delivery_1992",
+        "delivery_1993",
+        "delivery_1994",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_4185",
+        "outcome-report_4186",
+        "outcome-report_4187",
+        "outcome-report_4188",
+        "outcome-report_4189",
+        "outcome-report_4190",
+        "outcome-report_5270",
+        "outcome-report_5271",
+        "scope_1104",
+        "scope_1105",
+        "secondary-report_2056",
+        "secondary-report_2057",
+        "secondary-report_2058"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:43:33.873319+00:00",
+        "case_id": "case_78",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9647,
+        "output_tokens": 1545,
+        "thinking_tokens": 0,
+        "total_tokens": 11192,
+        "estimated_cost_usd": 0.006757,
+        "latency_sec": 4.54,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_173', 'scope_1105')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_219\",\n      \"scope\": {\n        \"scope_id\": \"scope_1104\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_219\",\n      \"scope\": {\n        \"scope_id\": \"scope_1104\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.57,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.02,\n        \"unit\": \"percent\",\n        \"status\": \"conf"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_173', 'scope_1105')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "ad_copy",
+        "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "proposed_change": "Refine the copy to highlight lightweight everyday versatility while preserving the approved white and navy blue SKU visual presentation.",
+        "reason": "To maintain optimal conversion performance while testing a minor copy variation on the winning rollout-ready creative.",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad presentation / SKU variation"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_219, white/navy SKU) achieved 93 confirmed outcomes with a total spend of $518.14, resulting in a superior cost per outcome of $5.57 and a return rate of 7.02% (meeting the <=10% limit). Arm 01 (ad_218, all-black SKU) achieved 69 confirmed outcomes with a total spend of $518.14, resulting in a cost per outcome of $7.51 and a return rate of 7.14% (meeting the <=10% limit). Both arms met secondary limits, but ad_219 outperformed ad_218 on cost per outcome."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Rollout-ready control (ad_219 with standard copy)",
+          "Variant test (ad_219 with refined copy)"
+        ],
+        "varied": [
+          "ad_copy text"
+        ],
+        "held_fixed": [
+          "white and navy blue SKU visual asset (media/nike/air-monarch-on-and-off-field-1362780035846833.jpg)",
+          "scope_1104",
+          "audience",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Switch budget to the variant if it achieves a lower cost per retained order while keeping the return rate at or below 10% after both arms settle.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 270.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5270",
+        "detail": "ad_219 generated 93 confirmed retained outcomes under scope_1104."
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "ad_219 achieved an eligible return rate of 7.02% (28/399), meeting the <=10% limit."
+      },
+      {
+        "source_id": "outcome-report_5271",
+        "detail": "ad_218 generated 69 confirmed retained outcomes under scope_1104."
+      },
+      {
+        "source_id": "secondary-report_2057",
+        "detail": "ad_218 achieved an eligible return rate of 7.14% (23/322), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "The completed A/B test (ab-test_78) evaluated ad_218 (all-black SKU) and ad_219 (white and navy blue SKU) in California (scope_1104). Both ads met the secondary return rate limit of <=10%, but ad_219 demonstrated superior efficiency with a cost per retained outcome of $5.57 compared to $7.51 for ad_218. Following the objective of minimizing cost per outcome, ad_219 is ranked first. The full budget of $125 is allocated to ad_219 in scope_1104 up to its ad limit and scope cap. No budget remains unallocated. A follow-up A/B test is proposed on the winning creative to test minor copy variations while keeping the approved white SKU presentation fixed."
+  },
+  "csv_row": {
+    "case_id": "case_78",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1104\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"ad_copy\",\"reference\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"proposed_change\":\"Refine the copy to highlight lightweight everyday versatility while preserving the approved white and navy blue SKU visual presentation.\",\"reason\":\"To maintain optimal conversion performance while testing a minor copy variation on the winning rollout-ready creative.\",\"source_id\":\"ad_219\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_78\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad presentation / SKU variation\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Arm 02 (ad_219, white/navy SKU) achieved 93 confirmed outcomes with a total spend of $518.14, resulting in a superior cost per outcome of $5.57 and a return rate of 7.02% (meeting the <=10% limit). Arm 01 (ad_218, all-black SKU) achieved 69 confirmed outcomes with a total spend of $518.14, resulting in a cost per outcome of $7.51 and a return rate of 7.14% (meeting the <=10% limit). Both arms met secondary limits, but ad_219 outperformed ad_218 on cost per outcome.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Rollout-ready control (ad_219 with standard copy)\",\"Variant test (ad_219 with refined copy)\"],\"varied\":[\"ad_copy text\"],\"held_fixed\":[\"white and navy blue SKU visual asset (media/nike/air-monarch-on-and-off-field-1362780035846833.jpg)\",\"scope_1104\",\"audience\",\"placement\",\"CTA\"],\"decision_rule\":\"Switch budget to the variant if it achieves a lower cost per retained order while keeping the return rate at or below 10% after both arms settle.\",\"estimated_cost_usd\":125.0,\"available_for_test_usd\":270.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5270\",\"detail\":\"ad_219 generated 93 confirmed retained outcomes under scope_1104.\"},{\"source_id\":\"secondary-report_2056\",\"detail\":\"ad_219 achieved an eligible return rate of 7.02% (28/399), meeting the <=10% limit.\"},{\"source_id\":\"outcome-report_5271\",\"detail\":\"ad_218 generated 69 confirmed retained outcomes under scope_1104.\"},{\"source_id\":\"secondary-report_2057\",\"detail\":\"ad_218 achieved an eligible return rate of 7.14% (23/322), meeting the <=10% limit.\"}]",
+    "rationale": "The completed A/B test (ab-test_78) evaluated ad_218 (all-black SKU) and ad_219 (white and navy blue SKU) in California (scope_1104). Both ads met the secondary return rate limit of <=10%, but ad_219 demonstrated superior efficiency with a cost per retained outcome of $5.57 compared to $7.51 for ad_218. Following the objective of minimizing cost per outcome, ad_219 is ranked first. The full budget of $125 is allocated to ad_219 in scope_1104 up to its ad limit and scope cap. No budget remains unallocated. A follow-up A/B test is proposed on the winning creative to test minor copy variations while keeping the approved white SKU presentation fixed."
+  }
+}

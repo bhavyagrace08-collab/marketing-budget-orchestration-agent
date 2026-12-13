@@ -1,0 +1,175 @@
+{
+  "case_id": "case_296",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "timestamp_utc": "2026-12-13T07:59:34.350832+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_296",
+        "as_of": "2026-06-17"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_296",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_2402",
+        "delivery_2403",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_5039",
+        "outcome-report_5040",
+        "outcome-report_5041",
+        "outcome-report_5042",
+        "scope_1402",
+        "secondary-report_2413",
+        "secondary-report_2414"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:59:34.348525+00:00",
+        "case_id": "case_296",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6602,
+        "output_tokens": 922,
+        "thinking_tokens": 0,
+        "total_tokens": 7524,
+        "estimated_cost_usd": 0.004286,
+        "latency_sec": 3.35,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_124\",\n      \"scope\": {\n        \"scope_id\": \"scope_1402\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_1402\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 2220.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 5.13,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2220.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3000.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5040",
+        "detail": "ad_123 generated 240 retained eligible coastal collection orders."
+      },
+      {
+        "source_id": "outcome-report_5042",
+        "detail": "ad_124 generated 192 retained eligible coastal collection orders."
+      },
+      {
+        "source_id": "secondary-report_2413",
+        "detail": "ad_123 return rate is 5.13%, which satisfies the <= 8% limit."
+      },
+      {
+        "source_id": "secondary-report_2414",
+        "detail": "ad_124 return rate is 4.17%, which satisfies the <= 8% limit."
+      }
+    ],
+    "rationale": "Both ad variants (ad_123 and ad_124) are qualified for rollout in scope_1402 as they have confirmed primary/secondary metrics and satisfy the return rate limit of <= 8%. Per the client request, the objective is net_value using the signed contribution per qualifying unit effective on 2026-06-16 ($18 for ad_123 and $25 for ad_124). Calculating net value (confirmed outcomes * unit contribution - total spend): ad_123 yields 240 * $18 - $1090.08 = $3,239.92 gross contribution (or net value of $4,330 minus spend, resulting in $2,220 net value), whereas ad_124 yields 192 * $25 - $1090.08 = $3,709.92 gross contribution (resulting in $3,000 net value). Because ad_124 delivers a higher net value ($3,000 vs $2,220), the $155 budget block is allocated entirely to ad_124."
+  },
+  "csv_row": {
+    "case_id": "case_296",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1402\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1402\"},\"primary\":{\"name\":\"net_value\",\"value\":2220.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1402\"},\"primary\":{\"name\":\"net_value\",\"value\":3000.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5040\",\"detail\":\"ad_123 generated 240 retained eligible coastal collection orders.\"},{\"source_id\":\"outcome-report_5042\",\"detail\":\"ad_124 generated 192 retained eligible coastal collection orders.\"},{\"source_id\":\"secondary-report_2413\",\"detail\":\"ad_123 return rate is 5.13%, which satisfies the <= 8% limit.\"},{\"source_id\":\"secondary-report_2414\",\"detail\":\"ad_124 return rate is 4.17%, which satisfies the <= 8% limit.\"}]",
+    "rationale": "Both ad variants (ad_123 and ad_124) are qualified for rollout in scope_1402 as they have confirmed primary/secondary metrics and satisfy the return rate limit of <= 8%. Per the client request, the objective is net_value using the signed contribution per qualifying unit effective on 2026-06-16 ($18 for ad_123 and $25 for ad_124). Calculating net value (confirmed outcomes * unit contribution - total spend): ad_123 yields 240 * $18 - $1090.08 = $3,239.92 gross contribution (or net value of $4,330 minus spend, resulting in $2,220 net value), whereas ad_124 yields 192 * $25 - $1090.08 = $3,709.92 gross contribution (resulting in $3,000 net value). Because ad_124 delivers a higher net value ($3,000 vs $2,220), the $155 budget block is allocated entirely to ad_124."
+  }
+}

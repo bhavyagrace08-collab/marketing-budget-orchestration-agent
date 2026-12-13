@@ -1,0 +1,223 @@
+{
+  "case_id": "case_244",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "timestamp_utc": "2026-12-13T07:55:52.786909+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Loaded brief postman.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_244",
+        "as_of": "2026-02-21"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_244",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "api-platform-finserv-guide-4126846444292440.jpg",
+        "api-platform-guide-908447204974668.jpg",
+        "campaign_05",
+        "case_244",
+        "delivery_552",
+        "delivery_553",
+        "delivery_554",
+        "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "media/postman/api-platform-guide-908447204974668.jpg",
+        "outcome-report_1159",
+        "outcome-report_1160",
+        "outcome-report_1161",
+        "outcome-report_1162",
+        "outcome-report_1163",
+        "outcome-report_1164",
+        "postman",
+        "postman.md",
+        "scope_146",
+        "scope_147",
+        "secondary-report_642",
+        "secondary-report_643",
+        "secondary-report_644"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:55:52.785447+00:00",
+        "case_id": "case_244",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9060,
+        "output_tokens": 1194,
+        "thinking_tokens": 0,
+        "total_tokens": 10254,
+        "estimated_cost_usd": 0.005703,
+        "latency_sec": 3.44,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_150\",\n      \"scope\": {\n        \"scope_id\": \"scope_146\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_150\",\n      \"scope\": {\n        \"scope_id\": \"scope_146\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.1,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 6.84,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_147"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_244",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening caption text",
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Arm 01 (ad_24, control) spent USD 484.32, achieved 35,401 impressions, 1,233 clicks, and 72 confirmed outcomes at a cost per outcome of USD 6.73, with a failed guide delivery rate of 7.45% (28/376), which meets the limit. Arm 02 (ad_150, treatment) spent USD 484.32, achieved 35,401 impressions, 1,560 clicks, and 156 confirmed outcomes at a cost per outcome of USD 3.10, with a failed guide delivery rate of 6.84% (40/585), which meets the limit. The creative edit significantly improved unique confirmed guide downloads and lowered cost per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_244",
+        "detail": "A/B test ab-test_244 compares ad_24 and ad_150, showing superior performance for ad_150 with a cost per outcome of USD 3.10 versus USD 6.73."
+      },
+      {
+        "source_id": "scope_146",
+        "detail": "Scope scope_146 is eligible for US deployment with a max spend of USD 140.0."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and campaign objectives, the rollout budget of USD 140 is allocated entirely to ad_150 in scope_146, which is qualified and ranked best by cost per outcome (USD 3.10) after successfully passing the A/B test against control ad_24. Other scopes like scope_147 are ineligible (eligible = 0), and ad_24 is ranked second. All available budget is fully utilized with zero unallocated funds."
+  },
+  "csv_row": {
+    "case_id": "case_244",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_146\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_147\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_244\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening caption text\",\"CTA button text\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Original body copy\",\"Total arm spend\"],\"finding\":\"Arm 01 (ad_24, control) spent USD 484.32, achieved 35,401 impressions, 1,233 clicks, and 72 confirmed outcomes at a cost per outcome of USD 6.73, with a failed guide delivery rate of 7.45% (28/376), which meets the limit. Arm 02 (ad_150, treatment) spent USD 484.32, achieved 35,401 impressions, 1,560 clicks, and 156 confirmed outcomes at a cost per outcome of USD 3.10, with a failed guide delivery rate of 6.84% (40/585), which meets the limit. The creative edit significantly improved unique confirmed guide downloads and lowered cost per outcome.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_244\",\"detail\":\"A/B test ab-test_244 compares ad_24 and ad_150, showing superior performance for ad_150 with a cost per outcome of USD 3.10 versus USD 6.73.\"},{\"source_id\":\"scope_146\",\"detail\":\"Scope scope_146 is eligible for US deployment with a max spend of USD 140.0.\"}]",
+    "rationale": "Following the deterministic budget baseline and campaign objectives, the rollout budget of USD 140 is allocated entirely to ad_150 in scope_146, which is qualified and ranked best by cost per outcome (USD 3.10) after successfully passing the A/B test against control ad_24. Other scopes like scope_147 are ineligible (eligible = 0), and ad_24 is ranked second. All available budget is fully utilized with zero unallocated funds."
+  }
+}

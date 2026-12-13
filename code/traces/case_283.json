@@ -1,0 +1,194 @@
+{
+  "case_id": "case_283",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "timestamp_utc": "2026-12-13T07:58:39.367427+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Loaded brief samsung.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_283",
+        "as_of": "2026-03-28"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_283",
+        "delivery_2140",
+        "delivery_2141",
+        "delivery_2142",
+        "fold8-keep-group-chats-1127073049896464.mp4",
+        "fold8-quick-share-2640137879781161.mp4",
+        "hilight-messaging-feature-preview-1961730711459941.jpg",
+        "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "outcome-report_4493",
+        "outcome-report_4494",
+        "outcome-report_4495",
+        "outcome-report_4496",
+        "outcome-report_4497",
+        "outcome-report_4498",
+        "outcome-report_4499",
+        "samsung",
+        "samsung.md",
+        "scope_1210",
+        "scope_1211",
+        "secondary-report_2185",
+        "secondary-report_2186",
+        "secondary-report_2187"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:58:39.365162+00:00",
+        "case_id": "case_283",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12669,
+        "output_tokens": 803,
+        "thinking_tokens": 0,
+        "total_tokens": 13472,
+        "estimated_cost_usd": 0.005808,
+        "latency_sec": 2.79,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_42', 'scope_1211')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_1210\"\n      },\n      \"allocation_usd\": 160\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_1210\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.92,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 7.69,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_42', 'scope_1211')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "ad_copy",
+        "reference": "ad_44",
+        "proposed_change": "Incorporate interactive messaging notification highlights or direct chat preview hooks inspired by the peer Google Pixel ad format to strengthen engagement targets.",
+        "reason": "Peer ad_44 successfully showcases direct chat overlay elements which can improve initial engagement metrics for future creative testing.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2185",
+        "detail": "ad_41 achieved a confirmed eligible Fold8 return rate of 7.69% (39 returns out of 507 orders), meeting the <=10% limit."
+      },
+      {
+        "source_id": "outcome-report_4494",
+        "detail": "ad_41 delivered 195 confirmed retained eligible Fold8 switcher orders in scope_1210."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_41 in scope_1210 is qualified with a confirmed lower cost per outcome ($6.92) compared to ad_42 ($9.44) and meets the secondary return rate limit of 7.69% versus the 10% ceiling. The entire budget of USD 160 is allocated to ad_41 up to its cap, leaving USD 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_283",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1210\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"element\":\"ad_copy\",\"reference\":\"ad_44\",\"proposed_change\":\"Incorporate interactive messaging notification highlights or direct chat preview hooks inspired by the peer Google Pixel ad format to strengthen engagement targets.\",\"reason\":\"Peer ad_44 successfully showcases direct chat overlay elements which can improve initial engagement metrics for future creative testing.\",\"source_id\":\"ad_44\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2185\",\"detail\":\"ad_41 achieved a confirmed eligible Fold8 return rate of 7.69% (39 returns out of 507 orders), meeting the <=10% limit.\"},{\"source_id\":\"outcome-report_4494\",\"detail\":\"ad_41 delivered 195 confirmed retained eligible Fold8 switcher orders in scope_1210.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_41 in scope_1210 is qualified with a confirmed lower cost per outcome ($6.92) compared to ad_42 ($9.44) and meets the secondary return rate limit of 7.69% versus the 10% ceiling. The entire budget of USD 160 is allocated to ad_41 up to its cap, leaving USD 0 unallocated."
+  }
+}

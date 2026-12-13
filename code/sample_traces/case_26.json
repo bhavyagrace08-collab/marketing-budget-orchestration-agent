@@ -1,0 +1,355 @@
+{
+  "case_id": "case_26",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-23",
+  "timestamp_utc": "2026-12-12T18:43:14.011303+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Loaded brief jbl.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_26",
+        "as_of": "2026-07-23"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=1, ab_tests=0, video_segments=32",
+      "record_ids": [
+        "ad-limit_06",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "campaign_25",
+        "case_26",
+        "delivery_421",
+        "delivery_422",
+        "delivery_423",
+        "delivery_424",
+        "delivery_425",
+        "delivery_426",
+        "delivery_427",
+        "delivery_428",
+        "delivery_429",
+        "delivery_430",
+        "delivery_431",
+        "delivery_432",
+        "delivery_433",
+        "delivery_434",
+        "delivery_435",
+        "delivery_436",
+        "jbl",
+        "jbl.md",
+        "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "outcome-report_841",
+        "outcome-report_842",
+        "outcome-report_843",
+        "outcome-report_844",
+        "outcome-report_845",
+        "outcome-report_846",
+        "outcome-report_847",
+        "outcome-report_848",
+        "outcome-report_849",
+        "outcome-report_850",
+        "outcome-report_851",
+        "outcome-report_852",
+        "outcome-report_853",
+        "outcome-report_854",
+        "outcome-report_855",
+        "outcome-report_856",
+        "outcome-report_857",
+        "outcome-report_858",
+        "outcome-report_859",
+        "outcome-report_860",
+        "outcome-report_861",
+        "outcome-report_862",
+        "outcome-report_863",
+        "outcome-report_864",
+        "outcome-report_865",
+        "outcome-report_866",
+        "outcome-report_867",
+        "outcome-report_868",
+        "outcome-report_869",
+        "outcome-report_870",
+        "outcome-report_871",
+        "outcome-report_872",
+        "scope_107",
+        "scope_113",
+        "scope_56",
+        "scope_70",
+        "secondary-report_470",
+        "secondary-report_471",
+        "secondary-report_472",
+        "secondary-report_474",
+        "secondary-report_475",
+        "secondary-report_476",
+        "secondary-report_477",
+        "secondary-report_478",
+        "secondary-report_479",
+        "secondary-report_480",
+        "secondary-report_481",
+        "secondary-report_483",
+        "secondary-report_484",
+        "secondary-report_485",
+        "secondary-report_486",
+        "secondary-report_487",
+        "soundgear-sisters-getaway-1148597707925628.mp4",
+        "soundgear-sisters-training-1022795287549995.mp4",
+        "video-segment_299",
+        "video-segment_300",
+        "video-segment_301",
+        "video-segment_302",
+        "video-segment_303",
+        "video-segment_304",
+        "video-segment_305",
+        "video-segment_306",
+        "video-segment_307",
+        "video-segment_308",
+        "video-segment_309",
+        "video-segment_310",
+        "video-segment_311",
+        "video-segment_312",
+        "video-segment_313",
+        "video-segment_314",
+        "video-segment_315",
+        "video-segment_316",
+        "video-segment_317",
+        "video-segment_318",
+        "video-segment_319",
+        "video-segment_320",
+        "video-segment_321",
+        "video-segment_322",
+        "video-segment_323",
+        "video-segment_324",
+        "video-segment_325",
+        "video-segment_326",
+        "video-segment_327",
+        "video-segment_328",
+        "video-segment_329",
+        "video-segment_330"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:43:14.007788+00:00",
+        "case_id": "case_26",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 29625,
+        "output_tokens": 1124,
+        "thinking_tokens": 0,
+        "total_tokens": 30749,
+        "estimated_cost_usd": 0.011697,
+        "latency_sec": 3.55,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_117', 'scope_107').",
+        "decision_metrics omitted ran pair ('ad_117', 'scope_113').",
+        "decision_metrics omitted ran pair ('ad_117', 'scope_56').",
+        "decision_metrics omitted ran pair ('ad_118', 'scope_107').",
+        "decision_metrics omitted ran pair ('ad_118', 'scope_56').",
+        "decision_metrics omitted ran pair ('ad_118', 'scope_70').",
+        "decision_metrics omitted ran pair ('ad_120', 'scope_107').",
+        "decision_metrics omitted ran pair ('ad_120', 'scope_56').",
+        "decision_metrics omitted ran pair ('ad_121', 'scope_107').",
+        "decision_metrics omitted ran pair ('ad_121', 'scope_113').",
+        "decision_metrics omitted ran pair ('ad_121', 'scope_56').",
+        "decision_metrics omitted ran pair ('ad_121', 'scope_70').",
+        "evidence_refs[1]: source_id 'scopes' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_120\",\n      \"scope\": {\n        \"scope_id\": \"scope_70\"\n      },\n      \"allocation_usd\": 25\n    },\n    {\n      \"ad_variant_id\": \"ad_120\",\n      \"scope\": {\n        \"scope_id\": \"scope_113\"\n      },\n      \"allocation_usd\": 87\n    },\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_70\"\n      },\n      \"allocation_usd\": 50\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_120\",\n      \"scope\": {\n        \"scope_id\": \"scope_70\"\n      },\n      \"primary\": {\n        \"name\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_117', 'scope_107').",
+    "decision_metrics omitted ran pair ('ad_117', 'scope_113').",
+    "decision_metrics omitted ran pair ('ad_117', 'scope_56').",
+    "decision_metrics omitted ran pair ('ad_118', 'scope_107').",
+    "decision_metrics omitted ran pair ('ad_118', 'scope_56').",
+    "decision_metrics omitted ran pair ('ad_118', 'scope_70').",
+    "decision_metrics omitted ran pair ('ad_120', 'scope_107').",
+    "decision_metrics omitted ran pair ('ad_120', 'scope_56').",
+    "decision_metrics omitted ran pair ('ad_121', 'scope_107').",
+    "decision_metrics omitted ran pair ('ad_121', 'scope_113').",
+    "decision_metrics omitted ran pair ('ad_121', 'scope_56').",
+    "decision_metrics omitted ran pair ('ad_121', 'scope_70').",
+    "evidence_refs[1]: source_id 'scopes' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "allocation_usd": 25
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "allocation_usd": 87
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_06",
+        "detail": "Florida stock note limits ad_120 in scope_70 to a maximum spend of $25."
+      },
+      {
+        "source_id": "scopes",
+        "detail": "California (scope_113) and Florida (scope_70) are the eligible US scopes for campaign_25."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and client request instructions, the budget of $162.00 is allocated starting with the Florida ad cap for ad_120 in scope_70 ($25.00), filling the best California slot for ad_120 in scope_113 ($87.00), and using the remaining balance of $50.00 on the next best qualified delivery in Florida (ad_117 in scope_70, capped by scope limit). All allocations satisfy primary and secondary constraints."
+  },
+  "csv_row": {
+    "case_id": "case_26",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_70\"},\"allocation_usd\":25},{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_113\"},\"allocation_usd\":87},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_70\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_70\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_113\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_70\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_113\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_06\",\"detail\":\"Florida stock note limits ad_120 in scope_70 to a maximum spend of $25.\"},{\"source_id\":\"scopes\",\"detail\":\"California (scope_113) and Florida (scope_70) are the eligible US scopes for campaign_25.\"}]",
+    "rationale": "Following the deterministic baseline and client request instructions, the budget of $162.00 is allocated starting with the Florida ad cap for ad_120 in scope_70 ($25.00), filling the best California slot for ad_120 in scope_113 ($87.00), and using the remaining balance of $50.00 on the next best qualified delivery in Florida (ad_117 in scope_70, capped by scope limit). All allocations satisfy primary and secondary constraints."
+  }
+}

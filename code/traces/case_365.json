@@ -1,0 +1,176 @@
+{
+  "case_id": "case_365",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "timestamp_utc": "2026-12-13T08:04:50.255141+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Loaded brief hersheys.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_365",
+        "as_of": "2026-05-06"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_296",
+        "ad-limit_297",
+        "ad-limit_298",
+        "ad-limit_299",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_365",
+        "creme-bars-15s-1419606686685883.mp4",
+        "creme-bars-6s-1071196952278470.mp4",
+        "delivery_1662",
+        "delivery_1663",
+        "hersheys",
+        "hersheys.md",
+        "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "outcome-report_3494",
+        "outcome-report_3495",
+        "outcome-report_3496",
+        "outcome-report_3497",
+        "scope_877",
+        "scope_878",
+        "secondary-report_1731",
+        "secondary-report_1732"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:04:50.253295+00:00",
+        "case_id": "case_365",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9695,
+        "output_tokens": 764,
+        "thinking_tokens": 0,
+        "total_tokens": 10459,
+        "estimated_cost_usd": 0.004818,
+        "latency_sec": 2.54,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_877\"\n      },\n      \"allocation_usd\": 160\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_877\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.79,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 6.38,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\","
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_878"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1731",
+        "detail": "Ad ad_127 in scope_877 achieved a confirmed substitution rate of 6.38% (numerator 42, denominator 658), meeting the secondary limit of <= 10%."
+      },
+      {
+        "source_id": "secondary-report_1732",
+        "detail": "Ad ad_128 in scope_878 achieved a confirmed substitution rate of 7.59% (numerator 110, denominator 1450), meeting the secondary limit of <= 10%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, the full request budget of USD 160 is allocated to ad_127 in scope_877, which is fully qualified with a confirmed cost per outcome of USD 4.79 and a substitution rate of 6.38% satisfying the secondary limit of <= 10%. Ad_128 in scope_878 also met all qualification criteria with a cost per outcome of USD 6.39 and substitution rate of 7.59%, but due to the USD 160 budget constraint, all funds were exhausted on the better-ranking pair in scope_877. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_365",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_877\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_877\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_878\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1731\",\"detail\":\"Ad ad_127 in scope_877 achieved a confirmed substitution rate of 6.38% (numerator 42, denominator 658), meeting the secondary limit of <= 10%.\"},{\"source_id\":\"secondary-report_1732\",\"detail\":\"Ad ad_128 in scope_878 achieved a confirmed substitution rate of 7.59% (numerator 110, denominator 1450), meeting the secondary limit of <= 10%.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, the full request budget of USD 160 is allocated to ad_127 in scope_877, which is fully qualified with a confirmed cost per outcome of USD 4.79 and a substitution rate of 6.38% satisfying the secondary limit of <= 10%. Ad_128 in scope_878 also met all qualification criteria with a cost per outcome of USD 6.39 and substitution rate of 7.59%, but due to the USD 160 budget constraint, all funds were exhausted on the better-ranking pair in scope_877. No budget remains unallocated."
+  }
+}

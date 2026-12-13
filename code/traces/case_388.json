@@ -1,0 +1,273 @@
+{
+  "case_id": "case_388",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "timestamp_utc": "2026-12-13T08:06:31.769220+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Loaded brief flipkart.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_388",
+        "as_of": "2026-11-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_388",
+        "ad-limit_911",
+        "ad-limit_913",
+        "ad-limit_915",
+        "ad-limit_916",
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "apparel-first-order-2747340085716616.jpg",
+        "campaign_19",
+        "case_388",
+        "delivery_2226",
+        "delivery_2227",
+        "delivery_2228",
+        "first-order-offer-953573607005202.jpg",
+        "flipkart",
+        "flipkart.md",
+        "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "media/meesho/first-order-offer-953573607005202.jpg",
+        "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "outcome-report_4678",
+        "outcome-report_4679",
+        "outcome-report_4680",
+        "outcome-report_4681",
+        "outcome-report_4682",
+        "outcome-report_4683",
+        "outcome-report_5266",
+        "outcome-report_5267",
+        "pet-accessory-first-order-4829636330599991.jpg",
+        "returning-shopper-offer-1452758810354364.jpg",
+        "scope_1273",
+        "scope_1274",
+        "secondary-report_2254",
+        "secondary-report_2255",
+        "secondary-report_2256"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Attached cached VLM analysis for 13/13 ads",
+      "ads_with_media_analysis": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:06:31.767585+00:00",
+        "case_id": "case_388",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10989,
+        "output_tokens": 1536,
+        "thinking_tokens": 0,
+        "total_tokens": 12525,
+        "estimated_cost_usd": 0.007137,
+        "latency_sec": 4.35,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_216\",\n      \"scope\": {\n        \"scope_id\": \"scope_1273\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_216\",\n      \"scope\": {\n        \"scope_id\": \"scope_1273\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.47,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 7.46,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_1274"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "ad_copy",
+        "reference": "ad_limit_915",
+        "proposed_change": "Maintain the signed trafficking handoff English body copy for the Hyderabad placement: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'",
+        "reason": "The placement partner signed off only on the English body copy for this booking, superseding preliminary Telugu body copy requirements.",
+        "source_id": "ad-limit_915"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_388",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy language (Telugu vs English)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination",
+          "media asset"
+        ],
+        "finding": "Arm 02 (ad_216, English copy) achieved 93 confirmed outcomes with a total spend of $509.04 and a cost per outcome of $5.47, with a delivery failure rate of 7.46% (35/469, meeting the <=10% limit). Arm 01 (ad_217, Telugu copy) achieved 69 confirmed outcomes with a total spend of $509.04 and a cost per outcome of $7.38, with a delivery failure rate of 7.81% (35/448, meeting the <=10% limit). Arm 02 outperformed Arm 01 with a lower cost per outcome under the signed English placement handoff."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Short arm A: ad_216 with Shop Now CTA",
+          "Short arm B: ad_216 with Learn More CTA (ad_172)"
+        ],
+        "varied": [
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "media asset",
+          "audience",
+          "placement"
+        ],
+        "decision_rule": "Switch rollout to the CTA arm achieving a lower cost per confirmed first-order outcome while keeping delivery failure rate <= 10% after both arms settle.",
+        "estimated_cost_usd": 120.0,
+        "available_for_test_usd": 330.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_388",
+        "detail": "Ad_216 (English copy) delivered $5.47 cost per outcome vs ad_217 (Telugu copy) at $7.38 in scope_1273."
+      },
+      {
+        "source_id": "ad-limit_915",
+        "detail": "Signed trafficking handoff for scope_1273 approved English body copy for the booking."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and objective of minimizing cost per outcome, ad_216 in scope_1273 is qualified and ranked best with a confirmed cost per outcome of $5.47 and a compliant secondary delivery failure rate of 7.46%. The entire $120 budget is allocated to ad_216 up to its ad and scope caps. Ad_217 delivered a higher cost per outcome ($7.38). Scope_1274 is ineligible (eligible = 0). No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_388",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1273\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1273\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1273\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_1274\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.37,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_216\",\"element\":\"ad_copy\",\"reference\":\"ad_limit_915\",\"proposed_change\":\"Maintain the signed trafficking handoff English body copy for the Hyderabad placement: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'\",\"reason\":\"The placement partner signed off only on the English body copy for this booking, superseding preliminary Telugu body copy requirements.\",\"source_id\":\"ad-limit_915\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_388\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy language (Telugu vs English)\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\",\"media asset\"],\"finding\":\"Arm 02 (ad_216, English copy) achieved 93 confirmed outcomes with a total spend of $509.04 and a cost per outcome of $5.47, with a delivery failure rate of 7.46% (35/469, meeting the <=10% limit). Arm 01 (ad_217, Telugu copy) achieved 69 confirmed outcomes with a total spend of $509.04 and a cost per outcome of $7.38, with a delivery failure rate of 7.81% (35/448, meeting the <=10% limit). Arm 02 outperformed Arm 01 with a lower cost per outcome under the signed English placement handoff.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Short arm A: ad_216 with Shop Now CTA\",\"Short arm B: ad_216 with Learn More CTA (ad_172)\"],\"varied\":[\"CTA button text\"],\"held_fixed\":[\"ad copy\",\"media asset\",\"audience\",\"placement\"],\"decision_rule\":\"Switch rollout to the CTA arm achieving a lower cost per confirmed first-order outcome while keeping delivery failure rate <= 10% after both arms settle.\",\"estimated_cost_usd\":120.0,\"available_for_test_usd\":330.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_388\",\"detail\":\"Ad_216 (English copy) delivered $5.47 cost per outcome vs ad_217 (Telugu copy) at $7.38 in scope_1273.\"},{\"source_id\":\"ad-limit_915\",\"detail\":\"Signed trafficking handoff for scope_1273 approved English body copy for the booking.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and objective of minimizing cost per outcome, ad_216 in scope_1273 is qualified and ranked best with a confirmed cost per outcome of $5.47 and a compliant secondary delivery failure rate of 7.46%. The entire $120 budget is allocated to ad_216 up to its ad and scope caps. Ad_217 delivered a higher cost per outcome ($7.38). Scope_1274 is ineligible (eligible = 0). No budget remains unallocated."
+  }
+}

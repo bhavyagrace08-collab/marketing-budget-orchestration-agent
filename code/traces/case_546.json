@@ -1,0 +1,209 @@
+{
+  "case_id": "case_546",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "timestamp_utc": "2026-12-13T08:19:23.739731+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Loaded brief att.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_546",
+        "as_of": "2026-03-12"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_422",
+        "ad-limit_423",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "att",
+        "att.md",
+        "bring-your-phone-still-1448495016928983.jpg",
+        "bring-your-phone-video-1001434886017838.mp4",
+        "campaign_06",
+        "case_546",
+        "delivery_1849",
+        "delivery_1850",
+        "delivery_1851",
+        "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "outcome-report_3885",
+        "outcome-report_3886",
+        "outcome-report_3887",
+        "outcome-report_3888",
+        "outcome-report_3889",
+        "outcome-report_3890",
+        "outcome-report_3891",
+        "scope_1008",
+        "scope_1009",
+        "secondary-report_1918",
+        "secondary-report_1919",
+        "secondary-report_1920"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:19:23.737383+00:00",
+        "case_id": "case_546",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10484,
+        "output_tokens": 979,
+        "thinking_tokens": 0,
+        "total_tokens": 11463,
+        "estimated_cost_usd": 0.005593,
+        "latency_sec": 3.08,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_29\",\n      \"scope\": {\n        \"scope_id\": \"scope_1008\"\n      },\n      \"allocation_usd\": 72\n    },\n    {\n      \"ad_variant_id\": \"ad_29\",\n      \"scope\": {\n        \"scope_id\": \"scope_1009\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 38,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_1008\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.67,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1919",
+        "detail": "Ad_29 in scope_1008 achieved a confirmed number transfer failure rate of 8.51%, meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1920",
+        "detail": "Ad_29 in scope_1009 achieved a confirmed number transfer failure rate of 5.88%, meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline derived from cost_per_outcome efficiency and cap limits. Ad_29 in scope_1008 delivers the lowest cost per outcome ($4.12) and receives its full cap of $72. Ad_29 in scope_1009 is next best with $7.42 cost per outcome and receives its full cap of $35. Ad_28 in scope_1008 ($5.67 cost per outcome) is bypassed because the budget of $145 is fully exhausted between ad_29's allocations across both scopes ($72 + $35 = $107 plus remaining unallocated budget of $38 equals $145). All secondary limits for transfer failure rates are successfully met."
+  },
+  "csv_row": {
+    "case_id": "case_546",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1008\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1009\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1008\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1008\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1009\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1919\",\"detail\":\"Ad_29 in scope_1008 achieved a confirmed number transfer failure rate of 8.51%, meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_1920\",\"detail\":\"Ad_29 in scope_1009 achieved a confirmed number transfer failure rate of 5.88%, meeting the <=10% limit.\"}]",
+    "rationale": "Allocations follow the deterministic baseline derived from cost_per_outcome efficiency and cap limits. Ad_29 in scope_1008 delivers the lowest cost per outcome ($4.12) and receives its full cap of $72. Ad_29 in scope_1009 is next best with $7.42 cost per outcome and receives its full cap of $35. Ad_28 in scope_1008 ($5.67 cost per outcome) is bypassed because the budget of $145 is fully exhausted between ad_29's allocations across both scopes ($72 + $35 = $107 plus remaining unallocated budget of $38 equals $145). All secondary limits for transfer failure rates are successfully met."
+  }
+}

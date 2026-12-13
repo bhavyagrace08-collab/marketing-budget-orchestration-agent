@@ -1,0 +1,219 @@
+{
+  "case_id": "case_113",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "timestamp_utc": "2026-12-13T07:45:43.201240+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Loaded brief fanout.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_113",
+        "as_of": "2026-04-07"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_45",
+        "ad-limit_46",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_113",
+        "delivery_786",
+        "delivery_787",
+        "delivery_788",
+        "fanout",
+        "fanout.md",
+        "outcome-report_1571",
+        "outcome-report_1572",
+        "outcome-report_1573",
+        "outcome-report_1574",
+        "outcome-report_1575",
+        "outcome-report_1576",
+        "scope_311",
+        "scope_312",
+        "secondary-report_855",
+        "secondary-report_856",
+        "secondary-report_857"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Attached cached VLM analysis for 0/7 ads",
+      "ads_with_media_analysis": []
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:45:43.198576+00:00",
+        "case_id": "case_113",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6059,
+        "output_tokens": 1235,
+        "thinking_tokens": 0,
+        "total_tokens": 7294,
+        "estimated_cost_usd": 0.004905,
+        "latency_sec": 3.33,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_58\",\n      \"scope\": {\n        \"scope_id\": \"scope_311\"\n      },\n      \"allocation_usd\": 45\n    },\n    {\n      \"ad_variant_id\": \"ad_61\",\n      \"scope\": {\n        \"scope_id\": \"scope_312\"\n      },\n      \"allocation_usd\": 64\n    }\n  ],\n  \"unallocated_budget_usd\": 65,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_58\",\n      \"scope\": {\n        \"scope_id\": \"scope_311\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.19,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "allocation_usd": 45
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_162",
+          "ad_163"
+        ],
+        "varied": [
+          "Call to action (Schedule a test post vs. Learn More)"
+        ],
+        "held_fixed": [
+          "Text-only workspace prompt copy",
+          "Targeting scope (US Eastern)"
+        ],
+        "decision_rule": "Switch rollout to the arm achieving lower cost per confirmed two-channel cross-post while meeting the <= 12% failure rate limit once both arms settle with at least $24 spent per arm.",
+        "estimated_cost_usd": 48,
+        "available_for_test_usd": 65,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_46",
+        "detail": "Ad ad_58 in scope_311 has a signed max spend cap of USD 45 effective by cutoff."
+      },
+      {
+        "source_id": "secondary-report_856",
+        "detail": "Ad ad_61 in scope_312 achieved a confirmed 10.0% failure rate, meeting the <= 12% limit."
+      },
+      {
+        "source_id": "secondary-report_857",
+        "detail": "Ad ad_61 in scope_311 failed the secondary limit with a 14.75% failure rate against a 12% limit."
+      }
+    ],
+    "rationale": "In accordance with the deterministic baseline and rollout rules, ad_58 in scope_311 is allocated its full cap of $45 (meeting both primary and secondary constraints). Ad_61 in scope_311 failed the secondary publication failure rate limit (14.75% vs 12% limit) and is excluded. Ad_61 in scope_312 meets all criteria and is allocated its maximum scope cap of $64. This leaves $65 unallocated from the total $174 budget. The request asks to assess a separate test slot in US Eastern using the balance after rollout allocations ($65 available vs $48 minimum required for a two-arm test at $24 per arm), which fits both budget and the April 10 deadline."
+  },
+  "csv_row": {
+    "case_id": "case_113",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_311\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_312\"},\"allocation_usd\":64}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_311\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_311\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":14.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_312\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_162\",\"ad_163\"],\"varied\":[\"Call to action (Schedule a test post vs. Learn More)\"],\"held_fixed\":[\"Text-only workspace prompt copy\",\"Targeting scope (US Eastern)\"],\"decision_rule\":\"Switch rollout to the arm achieving lower cost per confirmed two-channel cross-post while meeting the <= 12% failure rate limit once both arms settle with at least $24 spent per arm.\",\"estimated_cost_usd\":48,\"available_for_test_usd\":65,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_46\",\"detail\":\"Ad ad_58 in scope_311 has a signed max spend cap of USD 45 effective by cutoff.\"},{\"source_id\":\"secondary-report_856\",\"detail\":\"Ad ad_61 in scope_312 achieved a confirmed 10.0% failure rate, meeting the <= 12% limit.\"},{\"source_id\":\"secondary-report_857\",\"detail\":\"Ad ad_61 in scope_311 failed the secondary limit with a 14.75% failure rate against a 12% limit.\"}]",
+    "rationale": "In accordance with the deterministic baseline and rollout rules, ad_58 in scope_311 is allocated its full cap of $45 (meeting both primary and secondary constraints). Ad_61 in scope_311 failed the secondary publication failure rate limit (14.75% vs 12% limit) and is excluded. Ad_61 in scope_312 meets all criteria and is allocated its maximum scope cap of $64. This leaves $65 unallocated from the total $174 budget. The request asks to assess a separate test slot in US Eastern using the balance after rollout allocations ($65 available vs $48 minimum required for a two-arm test at $24 per arm), which fits both budget and the April 10 deadline."
+  }
+}

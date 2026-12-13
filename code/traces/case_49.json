@@ -1,0 +1,222 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp_utc": "2026-12-13T05:30:39.261676+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Loaded brief amul.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_49",
+        "as_of": "2026-05-22"
+      },
+      "result_summary": "scopes=4, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "amul",
+        "amul.md",
+        "campaign_16",
+        "case_49",
+        "delivery_1335",
+        "delivery_1336",
+        "delivery_1337",
+        "delivery_1338",
+        "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "nashik-scooping-parlour-1931441694681199.jpg",
+        "outcome-report_2810",
+        "outcome-report_2811",
+        "outcome-report_2812",
+        "outcome-report_2813",
+        "outcome-report_2814",
+        "outcome-report_2815",
+        "outcome-report_2816",
+        "outcome-report_2817",
+        "parbhani-parlour-1705825387657865.jpg",
+        "scope_666",
+        "scope_667",
+        "scope_668",
+        "scope_669",
+        "secondary-report_1404",
+        "secondary-report_1405",
+        "secondary-report_1406",
+        "secondary-report_1407"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:30:39.258681+00:00",
+        "case_id": "case_49",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9166,
+        "output_tokens": 1050,
+        "thinking_tokens": 0,
+        "total_tokens": 10216,
+        "estimated_cost_usd": 0.005375,
+        "latency_sec": 4.06,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_72\",\n      \"scope\": {\n        \"scope_id\": \"scope_666\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_72\",\n      \"scope\": {\n        \"scope_id\": \"scope_666\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.98,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_campaign_code_rate\",\n        \"value\": 7.59,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_667"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_668"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_669"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1404",
+        "detail": "Ad ad_72 in scope_666 achieved a confirmed invalid campaign code rate of 7.59%, meeting the <=10% secondary limit."
+      },
+      {
+        "source_id": "outcome-report_2811",
+        "detail": "Ad ad_72 in scope_666 generated 64 confirmed verified eligible in-store purchases at a cost per outcome of USD 5.98."
+      }
+    ],
+    "rationale": "Following the objective of minimizing cost per outcome (verified eligible in-store purchases), ad_72 in scope_666 (Parbhani mobile iOS) ranks best among all qualified pairs with a cost per outcome of USD 5.98 and a confirmed invalid campaign code rate of 7.59% (meeting the <=10% limit). The full remaining budget of USD 150 is allocated to this top-performing pair up to its cap, leaving USD 0 unallocated. Other scopes such as scope_667 and scope_669 are ineligible or ranked lower."
+  },
+  "csv_row": {
+    "case_id": "case_49",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_667\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_668\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":6.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_669\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1404\",\"detail\":\"Ad ad_72 in scope_666 achieved a confirmed invalid campaign code rate of 7.59%, meeting the <=10% secondary limit.\"},{\"source_id\":\"outcome-report_2811\",\"detail\":\"Ad ad_72 in scope_666 generated 64 confirmed verified eligible in-store purchases at a cost per outcome of USD 5.98.\"}]",
+    "rationale": "Following the objective of minimizing cost per outcome (verified eligible in-store purchases), ad_72 in scope_666 (Parbhani mobile iOS) ranks best among all qualified pairs with a cost per outcome of USD 5.98 and a confirmed invalid campaign code rate of 7.59% (meeting the <=10% limit). The full remaining budget of USD 150 is allocated to this top-performing pair up to its cap, leaving USD 0 unallocated. Other scopes such as scope_667 and scope_669 are ineligible or ranked lower."
+  }
+}

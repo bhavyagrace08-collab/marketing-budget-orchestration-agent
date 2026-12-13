@@ -1,0 +1,215 @@
+{
+  "case_id": "case_529",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "timestamp_utc": "2026-12-13T08:17:55.460441+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_529",
+        "as_of": "2026-09-24"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_412",
+        "ad-limit_413",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_529",
+        "delivery_1826",
+        "delivery_1827",
+        "delivery_1828",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_3836",
+        "outcome-report_3837",
+        "outcome-report_3838",
+        "outcome-report_3839",
+        "outcome-report_3840",
+        "outcome-report_3841",
+        "outcome-report_3842",
+        "scope_994",
+        "scope_995",
+        "secondary-report_1895",
+        "secondary-report_1896",
+        "secondary-report_1897"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:17:55.458294+00:00",
+        "case_id": "case_529",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8096,
+        "output_tokens": 1124,
+        "thinking_tokens": 0,
+        "total_tokens": 9220,
+        "estimated_cost_usd": 0.005239,
+        "latency_sec": 3.12,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_994\"\n      },\n      \"allocation_usd\": 62\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_995\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 28,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_994\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.55,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_994"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_995"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_994"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_994"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_995"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1895",
+        "detail": "Eligible return rate for delivery_1826 (ad_92 in scope_994) is 6.67% (30/450), meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1896",
+        "detail": "Eligible return rate for delivery_1827 (ad_93 in scope_994) is 7.50% (69/920), meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1897",
+        "detail": "Eligible return rate for delivery_1828 (ad_93 in scope_995) is 4.76% (10/210), meeting the <= 10% limit."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline and ranking rules for cost_per_outcome optimization. Ad_93 in scope_994 is ranked first due to its superior cost per outcome of $3.19 (meeting the return rate limit at 7.5%), and is funded to its full ad and scope cap of $62. Ad_93 in scope_995 is ranked next with a cost per outcome of $6.15 (meeting the return rate limit at 4.76%) and is funded to its full scope/ad cap of $35. Ad_92 in scope_994 is qualified with a cost per outcome of $4.55 but receives $0 as the budget is fully exhausted across the higher-ranked ad limit allocations for ad_93. Remaining unallocated budget of $28 is correctly placed in unallocated_budget_usd to match the exact $125 request budget."
+  },
+  "csv_row": {
+    "case_id": "case_529",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_994\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_995\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_994\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_994\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_995\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1895\",\"detail\":\"Eligible return rate for delivery_1826 (ad_92 in scope_994) is 6.67% (30/450), meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_1896\",\"detail\":\"Eligible return rate for delivery_1827 (ad_93 in scope_994) is 7.50% (69/920), meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_1897\",\"detail\":\"Eligible return rate for delivery_1828 (ad_93 in scope_995) is 4.76% (10/210), meeting the <= 10% limit.\"}]",
+    "rationale": "Allocations follow the deterministic baseline and ranking rules for cost_per_outcome optimization. Ad_93 in scope_994 is ranked first due to its superior cost per outcome of $3.19 (meeting the return rate limit at 7.5%), and is funded to its full ad and scope cap of $62. Ad_93 in scope_995 is ranked next with a cost per outcome of $6.15 (meeting the return rate limit at 4.76%) and is funded to its full scope/ad cap of $35. Ad_92 in scope_994 is qualified with a cost per outcome of $4.55 but receives $0 as the budget is fully exhausted across the higher-ranked ad limit allocations for ad_93. Remaining unallocated budget of $28 is correctly placed in unallocated_budget_usd to match the exact $125 request budget."
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "timestamp_utc": "2026-12-13T08:10:20.875733+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "result_summary": "Loaded brief amazon.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_435",
+        "ad-limit_941",
+        "ad-limit_943",
+        "ad-limit_945",
+        "ad-limit_946",
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "amazon",
+        "amazon.md",
+        "campaign_18",
+        "case_435",
+        "delivery_2249",
+        "delivery_2250",
+        "delivery_2251",
+        "grocery-feeding-a-household-1075967455322605.mp4",
+        "grocery-fiber-staples-1651592216504856.mp4",
+        "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "outcome-report_4726",
+        "outcome-report_4727",
+        "outcome-report_4728",
+        "outcome-report_4729",
+        "outcome-report_4730",
+        "outcome-report_4731",
+        "outcome-report_5276",
+        "outcome-report_5277",
+        "scope_1289",
+        "scope_1290",
+        "secondary-report_2275",
+        "secondary-report_2276",
+        "secondary-report_2277",
+        "video-segment_621",
+        "video-segment_622",
+        "video-segment_623",
+        "video-segment_624",
+        "video-segment_625",
+        "video-segment_626"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:10:20.874029+00:00",
+        "case_id": "case_435",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 13585,
+        "output_tokens": 1284,
+        "thinking_tokens": 0,
+        "total_tokens": 14869,
+        "estimated_cost_usd": 0.007286,
+        "latency_sec": 4.18,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_83', 'scope_1290')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_220\",\n      \"scope\": {\n        \"scope_id\": \"scope_1289\"\n      },\n      \"allocation_usd\": 160\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_220\",\n      \"scope\": {\n        \"scope_id\": \"scope_1289\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.04,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"substitution_rate\",\n        \"value\": 7.41,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"o"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_83', 'scope_1290')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "cta",
+        "reference": "00:11–00:15",
+        "proposed_change": "Introduce a clearer digital call-to-action prompt or CTA overlay pointing directly to delivery slot availability.",
+        "reason": "While ad_220 outperformed ad_221 in cost per outcome, enhancing the direct response mechanics can further optimize conversion efficiency.",
+        "source_id": "outcome-report_5277"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "creative variant (ad_221 vs ad_220)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_221) delivered 48,383 impressions, $664.08 spend, 82 confirmed outcomes, and an $8.10 cost per outcome with a 6.38% substitution rate. Arm 02 (ad_220) delivered 47,400 impressions, $664.08 spend, 110 confirmed outcomes, and a $6.04 cost per outcome with a 7.41% substitution rate. Both arms met the substitution rate limit of <= 10%, making ad_220 the superior performer."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_220 baseline",
+          "ad_220 with optimized end-card CTA"
+        ],
+        "varied": [
+          "end-card CTA element"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "core video narrative"
+        ],
+        "decision_rule": "Switch rollout allocation to the optimized CTA variant if it achieves a lower cost per outcome while maintaining substitution rate <= 10% after both arms settle.",
+        "estimated_cost_usd": 160.0,
+        "available_for_test_usd": 160.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5277",
+        "detail": "Ad_220 generated 110 confirmed fulfilled first grocery orders at $6.04 cost per outcome."
+      },
+      {
+        "source_id": "secondary-report_2276",
+        "detail": "Ad_220 achieved a 7.41% substitution rate, meeting the 10% limit."
+      }
+    ],
+    "rationale": "The Atlanta grocery placement trial compared ad_221 (Arm 01) and ad_220 (Arm 02). Ad_220 achieved a superior cost per outcome of $6.04 compared to ad_221's $8.10, while both met the substitution rate threshold of <= 10%. Following the deterministic budget baseline and objective to minimize cost per outcome, the entire $160 rollout budget is allocated to ad_220 in scope_1289. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_435",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1289\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"element\":\"cta\",\"reference\":\"00:11–00:15\",\"proposed_change\":\"Introduce a clearer digital call-to-action prompt or CTA overlay pointing directly to delivery slot availability.\",\"reason\":\"While ad_220 outperformed ad_221 in cost per outcome, enhancing the direct response mechanics can further optimize conversion efficiency.\",\"source_id\":\"outcome-report_5277\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_435\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"creative variant (ad_221 vs ad_220)\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"offer\",\"destination\"],\"finding\":\"Arm 01 (ad_221) delivered 48,383 impressions, $664.08 spend, 82 confirmed outcomes, and an $8.10 cost per outcome with a 6.38% substitution rate. Arm 02 (ad_220) delivered 47,400 impressions, $664.08 spend, 110 confirmed outcomes, and a $6.04 cost per outcome with a 7.41% substitution rate. Both arms met the substitution rate limit of <= 10%, making ad_220 the superior performer.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_220 baseline\",\"ad_220 with optimized end-card CTA\"],\"varied\":[\"end-card CTA element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"core video narrative\"],\"decision_rule\":\"Switch rollout allocation to the optimized CTA variant if it achieves a lower cost per outcome while maintaining substitution rate <= 10% after both arms settle.\",\"estimated_cost_usd\":160.0,\"available_for_test_usd\":160.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5277\",\"detail\":\"Ad_220 generated 110 confirmed fulfilled first grocery orders at $6.04 cost per outcome.\"},{\"source_id\":\"secondary-report_2276\",\"detail\":\"Ad_220 achieved a 7.41% substitution rate, meeting the 10% limit.\"}]",
+    "rationale": "The Atlanta grocery placement trial compared ad_221 (Arm 01) and ad_220 (Arm 02). Ad_220 achieved a superior cost per outcome of $6.04 compared to ad_221's $8.10, while both met the substitution rate threshold of <= 10%. Following the deterministic budget baseline and objective to minimize cost per outcome, the entire $160 rollout budget is allocated to ad_220 in scope_1289. No budget remains unallocated."
+  }
+}

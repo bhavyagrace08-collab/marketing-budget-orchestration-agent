@@ -1,0 +1,204 @@
+{
+  "case_id": "case_257",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "timestamp_utc": "2026-12-13T07:56:57.611699+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Loaded brief draftkings.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "battle-royale-app-1697032385453118.jpg",
+        "campaign_14",
+        "case_257",
+        "delivery_2116",
+        "delivery_2117",
+        "delivery_2118",
+        "draftkings",
+        "draftkings.md",
+        "football-season-app-1321092556798997.jpg",
+        "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "media/draftkings/football-season-app-1321092556798997.jpg",
+        "outcome-report_4444",
+        "outcome-report_4445",
+        "outcome-report_4446",
+        "outcome-report_4447",
+        "outcome-report_4448",
+        "outcome-report_4449",
+        "scope_1192",
+        "scope_1193",
+        "secondary-report_2164",
+        "secondary-report_2165",
+        "secondary-report_2166"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:56:57.609664+00:00",
+        "case_id": "case_257",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8642,
+        "output_tokens": 984,
+        "thinking_tokens": 0,
+        "total_tokens": 9626,
+        "estimated_cost_usd": 0.005053,
+        "latency_sec": 2.82,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_63\",\n      \"scope\": {\n        \"scope_id\": \"scope_1192\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_63\",\n      \"scope\": {\n        \"scope_id\": \"scope_1192\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.75,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"install_eligibility_rejection_rate\",\n        \"value\": 1.67,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1193"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "ad_copy",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "proposed_change": "Ensure all shipped creatives explicitly feature the Battle Royale first-session explainer copy as required by placement review guidelines.",
+        "reason": "Placement approval requires the shipped creative to use the Battle Royale first-session explainer to clearly show users what to expect during their first app session.",
+        "source_id": "delivery_2116"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2165",
+        "detail": "Ad ad_64 in scope_1192 met the secondary limit with an install eligibility rejection rate of 2.27%."
+      },
+      {
+        "source_id": "secondary-report_2164",
+        "detail": "Ad ad_63 in scope_1192 met the secondary limit with an install eligibility rejection rate of 1.67%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and campaign guidelines, scope_1192 is the eligible scope for this review. Ad ad_63 is fully qualified with confirmed primary and secondary metrics meeting all limits, and it appropriately incorporates the Battle Royale format explainer required by placement guidelines. The full budget of USD 140 is allocated to ad_63 in scope_1192, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_257",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1192\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_1193\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.24,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_63\",\"element\":\"ad_copy\",\"reference\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"proposed_change\":\"Ensure all shipped creatives explicitly feature the Battle Royale first-session explainer copy as required by placement review guidelines.\",\"reason\":\"Placement approval requires the shipped creative to use the Battle Royale first-session explainer to clearly show users what to expect during their first app session.\",\"source_id\":\"delivery_2116\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2165\",\"detail\":\"Ad ad_64 in scope_1192 met the secondary limit with an install eligibility rejection rate of 2.27%.\"},{\"source_id\":\"secondary-report_2164\",\"detail\":\"Ad ad_63 in scope_1192 met the secondary limit with an install eligibility rejection rate of 1.67%.\"}]",
+    "rationale": "Following the deterministic budget baseline and campaign guidelines, scope_1192 is the eligible scope for this review. Ad ad_63 is fully qualified with confirmed primary and secondary metrics meeting all limits, and it appropriately incorporates the Battle Royale format explainer required by placement guidelines. The full budget of USD 140 is allocated to ad_63 in scope_1192, leaving $0 unallocated."
+  }
+}

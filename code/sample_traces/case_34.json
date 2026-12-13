@@ -1,0 +1,181 @@
+{
+  "case_id": "case_34",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-15",
+  "timestamp_utc": "2026-12-12T18:44:26.251782+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_34",
+        "as_of": "2026-06-15"
+      },
+      "result_summary": "scopes=1, deliveries=1, outcomes=2, secondary=1, ad_limits=0, ab_tests=0, video_segments=4",
+      "record_ids": [
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_34",
+        "delivery_520",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_1039",
+        "outcome-report_1040",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_125",
+        "secondary-report_581",
+        "starbucks",
+        "starbucks.md",
+        "video-segment_443",
+        "video-segment_444",
+        "video-segment_473",
+        "video-segment_474"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:44:26.249277+00:00",
+        "case_id": "case_34",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8788,
+        "output_tokens": 1089,
+        "thinking_tokens": 0,
+        "total_tokens": 9877,
+        "estimated_cost_usd": 0.005359,
+        "latency_sec": 3.41,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_125\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 7.14,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations\": [\n    {\n      \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_125"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "opening hook / visual sequence",
+        "reference": "00:00–00:03 (start of opening) vs 00:04–00:07 (pickup-time selector)",
+        "proposed_change": "Move the pickup-time selector screen and its corresponding on-screen text ('Pick the time that works for you') earlier in the video, starting at 00:00 or immediately following the initial hook, rather than starting with the general coffee break greeting.",
+        "reason": "Video segment metrics indicate that CTA clicks per playback are higher during the later pickup-time selector segment (00:04–00:07 has 29 CTA clicks starting from 549 playbacks, compared to 7 clicks from 980 playbacks at the 00:00–00:03 opening). Bringing the pickup-time selector forward capitalizes on the higher engagement driver.",
+        "source_id": "video-segment_443"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Original ad_13 video starting with the general coffee break opening (00:00–00:03)",
+          "Arm B: Edited ad_13 variant leading directly with the pickup-time selector (00:04–00:07 moved to start)"
+        ],
+        "varied": [],
+        "held_fixed": [
+          "target audience",
+          "geographic scope (Seattle, scope_125)",
+          "platform",
+          "ad copy and CTA"
+        ],
+        "decision_rule": "Evaluate and switch to the winning arm if Arm B achieves a lower cost per first fulfilled in-app order while keeping the seven-day uninstall rate at or below 10%, once attributed orders and uninstalls have fully settled past their attribution/measurement windows."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "video-segment_443",
+        "detail": "At the start of the opening (00:00–00:03), playbacks drop from 980 to 598 with 7 CTA clicks."
+      },
+      {
+        "source_id": "video-segment_473",
+        "detail": "During the later pickup-time selector segment (00:04–00:07), playbacks go from 549 to 301 and generate 29 CTA clicks."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_13 in scope_125 achieved a confirmed cost per outcome of USD 6.00 and a 7-day uninstall rate of 7.14%, meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Seattle spend has already been assigned with a request budget of USD 0, so no rollout allocations are assigned. Comparison of CTA clicks between the start of the current opening (00:00–00:03, yielding 7 CTA clicks from 980 starting playbacks) and the later pickup-time selector (00:04–00:07, yielding 29 CTA clicks from 549 starting playbacks) shows significantly higher engagement during the pickup-time selector. A single opening edit moving the pickup-time selector earlier is recommended for a future test. Evaluation of the test result should be judged on first paid fulfilled orders from new customers who installed within 24 hours and ordered within 48 hours, while ensuring the 7-day uninstall rate remains under 10% once fully settled."
+  },
+  "csv_row": {
+    "case_id": "case_34",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_125\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening hook / visual sequence\",\"reference\":\"00:00–00:03 (start of opening) vs 00:04–00:07 (pickup-time selector)\",\"proposed_change\":\"Move the pickup-time selector screen and its corresponding on-screen text ('Pick the time that works for you') earlier in the video, starting at 00:00 or immediately following the initial hook, rather than starting with the general coffee break greeting.\",\"reason\":\"Video segment metrics indicate that CTA clicks per playback are higher during the later pickup-time selector segment (00:04–00:07 has 29 CTA clicks starting from 549 playbacks, compared to 7 clicks from 980 playbacks at the 00:00–00:03 opening). Bringing the pickup-time selector forward capitalizes on the higher engagement driver.\",\"source_id\":\"video-segment_443\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Arm A: Original ad_13 video starting with the general coffee break opening (00:00–00:03)\",\"Arm B: Edited ad_13 variant leading directly with the pickup-time selector (00:04–00:07 moved to start)\"],\"varied\":[],\"held_fixed\":[\"target audience\",\"geographic scope (Seattle, scope_125)\",\"platform\",\"ad copy and CTA\"],\"decision_rule\":\"Evaluate and switch to the winning arm if Arm B achieves a lower cost per first fulfilled in-app order while keeping the seven-day uninstall rate at or below 10%, once attributed orders and uninstalls have fully settled past their attribution/measurement windows.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"video-segment_443\",\"detail\":\"At the start of the opening (00:00–00:03), playbacks drop from 980 to 598 with 7 CTA clicks.\"},{\"source_id\":\"video-segment_473\",\"detail\":\"During the later pickup-time selector segment (00:04–00:07), playbacks go from 549 to 301 and generate 29 CTA clicks.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_13 in scope_125 achieved a confirmed cost per outcome of USD 6.00 and a 7-day uninstall rate of 7.14%, meeting the <=10% limit.\"}]",
+    "rationale": "Seattle spend has already been assigned with a request budget of USD 0, so no rollout allocations are assigned. Comparison of CTA clicks between the start of the current opening (00:00–00:03, yielding 7 CTA clicks from 980 starting playbacks) and the later pickup-time selector (00:04–00:07, yielding 29 CTA clicks from 549 starting playbacks) shows significantly higher engagement during the pickup-time selector. A single opening edit moving the pickup-time selector earlier is recommended for a future test. Evaluation of the test result should be judged on first paid fulfilled orders from new customers who installed within 24 hours and ordered within 48 hours, while ensuring the 7-day uninstall rate remains under 10% once fully settled."
+  }
+}

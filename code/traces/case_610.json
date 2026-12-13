@@ -1,0 +1,223 @@
+{
+  "case_id": "case_610",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "timestamp_utc": "2026-12-13T08:24:12.923527+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_610",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_2357",
+        "delivery_2358",
+        "delivery_2359",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_4949",
+        "outcome-report_4950",
+        "outcome-report_4951",
+        "outcome-report_4952",
+        "outcome-report_4953",
+        "outcome-report_4954",
+        "scope_1369",
+        "scope_1370",
+        "secondary-report_2368",
+        "secondary-report_2369",
+        "secondary-report_2370"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:24:12.921241+00:00",
+        "case_id": "case_610",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7677,
+        "output_tokens": 1215,
+        "thinking_tokens": 0,
+        "total_tokens": 8892,
+        "estimated_cost_usd": 0.005341,
+        "latency_sec": 3.0,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_1369\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_1369\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 4185.28,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 5.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_126",
+        "scope": {
+          "scope_id": "scope_1370"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6160.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "ad_copy",
+        "reference": "ad_182 copy text",
+        "proposed_change": "Put actual SKU availability before the collection message in the ad copy, matching ad_182 structure.",
+        "reason": "Placing actual SKU availability before the collection message clarifies stock levels early for users checking delivery for limited-edition items.",
+        "source_id": "ad_182"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_123",
+          "ad_182"
+        ],
+        "varied": [
+          "ad_copy ordering of SKU availability versus collection message"
+        ],
+        "held_fixed": [
+          "scope_1369",
+          "media asset coastal-sport-open-earbuds"
+        ],
+        "decision_rule": "Switch rollout allocation to ad_182 if net value and return rate outperform ad_123 after both arms settle.",
+        "estimated_cost_usd": 155,
+        "available_for_test_usd": 340,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2368",
+        "detail": "Ad ad_123 in scope_1369 achieved a confirmed coastal_collection_return_rate of 5.0%, meeting the <= 8% limit."
+      },
+      {
+        "source_id": "outcome-report_4950",
+        "detail": "Ad ad_123 in scope_1369 generated 112 confirmed retained eligible Coastal Collection orders."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline, the full budget of USD 155 is allocated to ad_123 under scope_1369 because its primary net value is confirmed at USD 4185.28 and its secondary return rate (5.0%) successfully meets the limit of <= 8%. Scope_1370 is ineligible (eligible = 0), and ad_124 ties in net value but ad_123 is selected per the deterministic baseline recommendation. Putting actual SKU availability before the collection message is recommended for future creatives, and a test proposal comparing ad_123 and ad_182 fits within the testing allowance and budget."
+  },
+  "csv_row": {
+    "case_id": "case_610",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1369\"},\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_126\",\"scope\":{\"scope_id\":\"scope_1370\"},\"primary\":{\"name\":\"net_value\",\"value\":6160.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"element\":\"ad_copy\",\"reference\":\"ad_182 copy text\",\"proposed_change\":\"Put actual SKU availability before the collection message in the ad copy, matching ad_182 structure.\",\"reason\":\"Placing actual SKU availability before the collection message clarifies stock levels early for users checking delivery for limited-edition items.\",\"source_id\":\"ad_182\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_123\",\"ad_182\"],\"varied\":[\"ad_copy ordering of SKU availability versus collection message\"],\"held_fixed\":[\"scope_1369\",\"media asset coastal-sport-open-earbuds\"],\"decision_rule\":\"Switch rollout allocation to ad_182 if net value and return rate outperform ad_123 after both arms settle.\",\"estimated_cost_usd\":155,\"available_for_test_usd\":340,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2368\",\"detail\":\"Ad ad_123 in scope_1369 achieved a confirmed coastal_collection_return_rate of 5.0%, meeting the <= 8% limit.\"},{\"source_id\":\"outcome-report_4950\",\"detail\":\"Ad ad_123 in scope_1369 generated 112 confirmed retained eligible Coastal Collection orders.\"}]",
+    "rationale": "Following the deterministic budget baseline, the full budget of USD 155 is allocated to ad_123 under scope_1369 because its primary net value is confirmed at USD 4185.28 and its secondary return rate (5.0%) successfully meets the limit of <= 8%. Scope_1370 is ineligible (eligible = 0), and ad_124 ties in net value but ad_123 is selected per the deterministic baseline recommendation. Putting actual SKU availability before the collection message is recommended for future creatives, and a test proposal comparing ad_123 and ad_182 fits within the testing allowance and budget."
+  }
+}

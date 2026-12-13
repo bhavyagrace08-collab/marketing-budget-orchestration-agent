@@ -1,0 +1,287 @@
+{
+  "case_id": "case_17",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-10",
+  "timestamp_utc": "2026-12-12T18:41:41.098590+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Loaded brief amul.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_17",
+        "as_of": "2026-05-10"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=3, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_02",
+        "ad-limit_03",
+        "ad-limit_04",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "amul",
+        "amul.md",
+        "campaign_16",
+        "case_17",
+        "delivery_269",
+        "delivery_270",
+        "delivery_271",
+        "delivery_272",
+        "delivery_273",
+        "delivery_274",
+        "delivery_275",
+        "delivery_276",
+        "delivery_277",
+        "delivery_278",
+        "delivery_279",
+        "delivery_280",
+        "delivery_281",
+        "delivery_282",
+        "delivery_283",
+        "delivery_284",
+        "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "nashik-scooping-parlour-1931441694681199.jpg",
+        "outcome-report_537",
+        "outcome-report_538",
+        "outcome-report_539",
+        "outcome-report_540",
+        "outcome-report_541",
+        "outcome-report_542",
+        "outcome-report_543",
+        "outcome-report_544",
+        "outcome-report_545",
+        "outcome-report_546",
+        "outcome-report_547",
+        "outcome-report_548",
+        "outcome-report_549",
+        "outcome-report_550",
+        "outcome-report_551",
+        "outcome-report_552",
+        "outcome-report_553",
+        "outcome-report_554",
+        "outcome-report_555",
+        "outcome-report_556",
+        "outcome-report_557",
+        "outcome-report_558",
+        "outcome-report_559",
+        "outcome-report_560",
+        "outcome-report_561",
+        "outcome-report_562",
+        "outcome-report_563",
+        "outcome-report_564",
+        "outcome-report_565",
+        "outcome-report_566",
+        "outcome-report_567",
+        "outcome-report_568",
+        "parbhani-parlour-1705825387657865.jpg",
+        "scope_114",
+        "scope_13",
+        "scope_63",
+        "scope_84",
+        "secondary-report_300",
+        "secondary-report_301",
+        "secondary-report_302",
+        "secondary-report_304",
+        "secondary-report_305",
+        "secondary-report_306",
+        "secondary-report_307",
+        "secondary-report_308",
+        "secondary-report_309",
+        "secondary-report_310",
+        "secondary-report_311",
+        "secondary-report_313",
+        "secondary-report_314",
+        "secondary-report_315",
+        "secondary-report_316",
+        "secondary-report_317"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:41:41.094998+00:00",
+        "case_id": "case_17",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 18291,
+        "output_tokens": 973,
+        "thinking_tokens": 0,
+        "total_tokens": 19264,
+        "estimated_cost_usd": 0.00792,
+        "latency_sec": 2.74,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_71', 'scope_114').",
+        "decision_metrics omitted ran pair ('ad_71', 'scope_13').",
+        "decision_metrics omitted ran pair ('ad_71', 'scope_84').",
+        "decision_metrics omitted ran pair ('ad_72', 'scope_114').",
+        "decision_metrics omitted ran pair ('ad_72', 'scope_13').",
+        "decision_metrics omitted ran pair ('ad_72', 'scope_63').",
+        "decision_metrics omitted ran pair ('ad_72', 'scope_84').",
+        "decision_metrics omitted ran pair ('ad_73', 'scope_13').",
+        "decision_metrics omitted ran pair ('ad_73', 'scope_84').",
+        "decision_metrics omitted ran pair ('ad_74', 'scope_114').",
+        "decision_metrics omitted ran pair ('ad_74', 'scope_13').",
+        "decision_metrics omitted ran pair ('ad_74', 'scope_63').",
+        "decision_metrics omitted ran pair ('ad_74', 'scope_84')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_73\",\n      \"scope\": {\n        \"scope_id\": \"scope_114\"\n      },\n      \"allocation_usd\": 69\n    },\n    {\n      \"ad_variant_id\": \"ad_71\",\n      \"scope\": {\n        \"scope_id\": \"scope_63\"\n      },\n      \"allocation_usd\": 59\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_73\",\n      \"scope\": {\n        \"scope_id\": \"scope_114\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.11,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_71', 'scope_114').",
+    "decision_metrics omitted ran pair ('ad_71', 'scope_13').",
+    "decision_metrics omitted ran pair ('ad_71', 'scope_84').",
+    "decision_metrics omitted ran pair ('ad_72', 'scope_114').",
+    "decision_metrics omitted ran pair ('ad_72', 'scope_13').",
+    "decision_metrics omitted ran pair ('ad_72', 'scope_63').",
+    "decision_metrics omitted ran pair ('ad_72', 'scope_84').",
+    "decision_metrics omitted ran pair ('ad_73', 'scope_13').",
+    "decision_metrics omitted ran pair ('ad_73', 'scope_84').",
+    "decision_metrics omitted ran pair ('ad_74', 'scope_114').",
+    "decision_metrics omitted ran pair ('ad_74', 'scope_13').",
+    "decision_metrics omitted ran pair ('ad_74', 'scope_63').",
+    "decision_metrics omitted ran pair ('ad_74', 'scope_84')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "allocation_usd": 59
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_301",
+        "detail": "Parbhani parlour Ad 73 in scope_114 achieved a confirmed secondary rejection rate of 5.26%, meeting the 12% limit."
+      },
+      {
+        "source_id": "secondary-report_310",
+        "detail": "Nashik parlour Ad 71 in scope_63 achieved a confirmed secondary rejection rate of 4.76%, meeting the 12% limit."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic budget baseline to fully exhaust the requested USD 128.0 budget across qualified pairs. Ad 73 in scope_114 is allocated USD 69.0 up to its max spend cap based on a confirmed cost per outcome of USD 3.11 and secondary rejection rate of 5.26% (meeting the <=12% limit). Ad 71 in scope_63 is allocated the remaining USD 59.0 (out of its USD 71 cap) based on a confirmed cost per outcome of USD 3.40 and secondary rejection rate of 4.76%. Other pairs such as ad_72 and ad_74 were excluded due to ad limits or failing secondary rejection rate thresholds."
+  },
+  "csv_row": {
+    "case_id": "case_17",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_73\",\"scope\":{\"scope_id\":\"scope_114\"},\"allocation_usd\":69},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_63\"},\"allocation_usd\":59}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_73\",\"scope\":{\"scope_id\":\"scope_114\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"parlour_code_rejection_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_63\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"parlour_code_rejection_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_73\",\"scope\":{\"scope_id\":\"scope_63\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"parlour_code_rejection_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_301\",\"detail\":\"Parbhani parlour Ad 73 in scope_114 achieved a confirmed secondary rejection rate of 5.26%, meeting the 12% limit.\"},{\"source_id\":\"secondary-report_310\",\"detail\":\"Nashik parlour Ad 71 in scope_63 achieved a confirmed secondary rejection rate of 4.76%, meeting the 12% limit.\"}]",
+    "rationale": "Allocations follow the deterministic budget baseline to fully exhaust the requested USD 128.0 budget across qualified pairs. Ad 73 in scope_114 is allocated USD 69.0 up to its max spend cap based on a confirmed cost per outcome of USD 3.11 and secondary rejection rate of 5.26% (meeting the <=12% limit). Ad 71 in scope_63 is allocated the remaining USD 59.0 (out of its USD 71 cap) based on a confirmed cost per outcome of USD 3.40 and secondary rejection rate of 4.76%. Other pairs such as ad_72 and ad_74 were excluded due to ad limits or failing secondary rejection rate thresholds."
+  }
+}

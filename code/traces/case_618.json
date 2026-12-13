@@ -1,0 +1,234 @@
+{
+  "case_id": "case_618",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "timestamp_utc": "2026-12-13T08:24:45.228479+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Loaded brief samsung.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_618",
+        "as_of": "2026-03-24"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_613",
+        "ad-limit_614",
+        "ad-limit_615",
+        "ad-limit_616",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_618",
+        "delivery_2459",
+        "delivery_2460",
+        "delivery_2461",
+        "fold8-keep-group-chats-1127073049896464.mp4",
+        "fold8-quick-share-2640137879781161.mp4",
+        "hilight-messaging-feature-preview-1961730711459941.jpg",
+        "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "outcome-report_5153",
+        "outcome-report_5154",
+        "outcome-report_5155",
+        "outcome-report_5156",
+        "outcome-report_5157",
+        "outcome-report_5158",
+        "samsung",
+        "samsung.md",
+        "scope_1447",
+        "scope_1448",
+        "secondary-report_2470",
+        "secondary-report_2471",
+        "secondary-report_2472"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:24:45.226096+00:00",
+        "case_id": "case_618",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 13166,
+        "output_tokens": 1136,
+        "thinking_tokens": 0,
+        "total_tokens": 14302,
+        "estimated_cost_usd": 0.00679,
+        "latency_sec": 3.21,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_1447\"\n      },\n      \"allocation_usd\": 95\n    },\n    {\n      \"ad_variant_id\": \"ad_42\",\n      \"scope\": {\n        \"scope_id\": \"scope_1448\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_1447\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.43,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1448"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1448"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Standard workflow ad",
+          "Ad showing workflow earlier"
+        ],
+        "varied": [
+          "Timing of the workflow demonstration in creative"
+        ],
+        "held_fixed": [
+          "Targeting audience",
+          "Platform",
+          "Channel"
+        ],
+        "decision_rule": "Switch rollout allocation to the creative variant that achieves a lower cost per retained Fold8 switcher order while meeting the return rate limit of <= 10% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2470",
+        "detail": "Ad ad_41 in scope_1447 met the eligible fold8 return rate limit with 5.56%."
+      },
+      {
+        "source_id": "secondary-report_2471",
+        "detail": "Ad ad_42 in scope_1448 met the eligible fold8 return rate limit with 6.67%."
+      },
+      {
+        "source_id": "secondary-report_2472",
+        "detail": "Ad ad_45 in scope_1447 failed the secondary return rate limit with 15.0%."
+      }
+    ],
+    "rationale": "We allocate the $160 budget across the two approved and qualified placements based on cost_per_outcome ranking and active ad limits. Ad ad_41 in scope_1447 receives $95 (fully utilizing its ad limit of $95), and ad_42 in scope_1448 receives the remaining $65 (out of its $90 limit). Ad ad_45 is excluded from rollout allocation because its secondary return rate of 15.0% exceeds the limit of 10%. The proposed creative comparison is currently awaiting approval and should not affect today's spend until formally tested and settled."
+  },
+  "csv_row": {
+    "case_id": "case_618",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1447\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1448\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1447\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1448\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_45\",\"scope\":{\"scope_id\":\"scope_1447\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Standard workflow ad\",\"Ad showing workflow earlier\"],\"varied\":[\"Timing of the workflow demonstration in creative\"],\"held_fixed\":[\"Targeting audience\",\"Platform\",\"Channel\"],\"decision_rule\":\"Switch rollout allocation to the creative variant that achieves a lower cost per retained Fold8 switcher order while meeting the return rate limit of <= 10% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2470\",\"detail\":\"Ad ad_41 in scope_1447 met the eligible fold8 return rate limit with 5.56%.\"},{\"source_id\":\"secondary-report_2471\",\"detail\":\"Ad ad_42 in scope_1448 met the eligible fold8 return rate limit with 6.67%.\"},{\"source_id\":\"secondary-report_2472\",\"detail\":\"Ad ad_45 in scope_1447 failed the secondary return rate limit with 15.0%.\"}]",
+    "rationale": "We allocate the $160 budget across the two approved and qualified placements based on cost_per_outcome ranking and active ad limits. Ad ad_41 in scope_1447 receives $95 (fully utilizing its ad limit of $95), and ad_42 in scope_1448 receives the remaining $65 (out of its $90 limit). Ad ad_45 is excluded from rollout allocation because its secondary return rate of 15.0% exceeds the limit of 10%. The proposed creative comparison is currently awaiting approval and should not affect today's spend until formally tested and settled."
+  }
+}

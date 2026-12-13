@@ -1,0 +1,230 @@
+{
+  "case_id": "case_334",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "timestamp_utc": "2026-12-13T08:02:42.901785+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded brief cadbury.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_334",
+        "as_of": "2026-12-10"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_280",
+        "ad-limit_281",
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "cadbury",
+        "cadbury.md",
+        "campaign_04",
+        "case_334",
+        "christmas-gifts-delivered-1155160400293009.jpg",
+        "delivery_1616",
+        "delivery_1617",
+        "delivery_1618",
+        "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "outcome-report_3398",
+        "outcome-report_3399",
+        "outcome-report_3400",
+        "outcome-report_3401",
+        "outcome-report_3402",
+        "outcome-report_3403",
+        "outcome-report_3404",
+        "scope_850",
+        "scope_851",
+        "secondary-report_1685",
+        "secondary-report_1686",
+        "secondary-report_1687",
+        "secret-santa-jeff-15s-1869056634436699.mp4",
+        "secret-santa-jeff-6s-1654608049659933.mp4",
+        "secret-santa-shushing-santa-10s-4489686971290814.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:02:42.899670+00:00",
+        "case_id": "case_334",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11229,
+        "output_tokens": 1293,
+        "thinking_tokens": 0,
+        "total_tokens": 12522,
+        "estimated_cost_usd": 0.006601,
+        "latency_sec": 3.37,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_850\"\n      },\n      \"allocation_usd\": 67\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_851\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 33,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_850\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 10.76,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "allocation_usd": 67
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 33,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "disclaimers_or_fine_print",
+        "reference": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "proposed_change": "Update the promotional end date in the disclaimer from 20/12/2020 to 20/12/2026.",
+        "reason": "The creative disclaimer references an expired year (20/12/2020), which is inconsistent with the active 2026 campaign timeline.",
+        "source_id": "ad_23"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1617",
+        "detail": "ad_23 in scope_850 achieved 182 confirmed outcomes at a cost of $6.15 per outcome."
+      },
+      {
+        "source_id": "delivery_1618",
+        "detail": "ad_23 in scope_851 achieved 65 confirmed outcomes at a cost of $18.30 per outcome."
+      },
+      {
+        "source_id": "delivery_1616",
+        "detail": "ad_21 in scope_850 achieved 104 confirmed outcomes at a cost of $10.76 per outcome."
+      },
+      {
+        "source_id": "secondary-report_1686",
+        "detail": "ad_23 in scope_850 met the secondary limit with a rejected claim rate of 5.26% against an 8.0% limit."
+      }
+    ],
+    "rationale": "Budget is allocated starting with the best-performing qualified pair by cost_per_outcome: ad_23 in scope_850 ($6.15 per outcome), receiving its full ad and scope cap of USD 67. Next, ad_23 in scope_851 ($18.30 per outcome) is fully funded up to its cap of USD 35. After fully funding these qualified pairs to their respective caps, USD 33 remains unallocated from the total USD 135 budget as additional capacity is constrained by approved ad and scope limits. ad_21 in scope_850 ($10.76 per outcome) meets all criteria but ranks behind ad_23 and is omitted once the budget is exhausted. Note that ad_23 media analysis shows an outdated year in the fine print (20/12/2020) that should be corrected for compliance."
+  },
+  "csv_row": {
+    "case_id": "case_334",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"allocation_usd\":67},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "33",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_850\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":18.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"disclaimers_or_fine_print\",\"reference\":\"media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\",\"proposed_change\":\"Update the promotional end date in the disclaimer from 20/12/2020 to 20/12/2026.\",\"reason\":\"The creative disclaimer references an expired year (20/12/2020), which is inconsistent with the active 2026 campaign timeline.\",\"source_id\":\"ad_23\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1617\",\"detail\":\"ad_23 in scope_850 achieved 182 confirmed outcomes at a cost of $6.15 per outcome.\"},{\"source_id\":\"delivery_1618\",\"detail\":\"ad_23 in scope_851 achieved 65 confirmed outcomes at a cost of $18.30 per outcome.\"},{\"source_id\":\"delivery_1616\",\"detail\":\"ad_21 in scope_850 achieved 104 confirmed outcomes at a cost of $10.76 per outcome.\"},{\"source_id\":\"secondary-report_1686\",\"detail\":\"ad_23 in scope_850 met the secondary limit with a rejected claim rate of 5.26% against an 8.0% limit.\"}]",
+    "rationale": "Budget is allocated starting with the best-performing qualified pair by cost_per_outcome: ad_23 in scope_850 ($6.15 per outcome), receiving its full ad and scope cap of USD 67. Next, ad_23 in scope_851 ($18.30 per outcome) is fully funded up to its cap of USD 35. After fully funding these qualified pairs to their respective caps, USD 33 remains unallocated from the total USD 135 budget as additional capacity is constrained by approved ad and scope limits. ad_21 in scope_850 ($10.76 per outcome) meets all criteria but ranks behind ad_23 and is omitted once the budget is exhausted. Note that ad_23 media analysis shows an outdated year in the fine print (20/12/2020) that should be corrected for compliance."
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "case_311",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "timestamp_utc": "2026-12-13T08:00:51.683152+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded brief linkedin.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_311",
+        "as_of": "2026-08-25"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_102",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_311",
+        "delivery_1054",
+        "delivery_1055",
+        "designed-to-work-1117316390974202.jpg",
+        "linkedin",
+        "linkedin.md",
+        "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "outcome-report_2180",
+        "outcome-report_2181",
+        "outcome-report_2182",
+        "outcome-report_2183",
+        "scope_486",
+        "secondary-report_1123",
+        "secondary-report_1124",
+        "views-without-conversions-1132163459198338.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:00:51.681032+00:00",
+        "case_id": "case_311",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 5947,
+        "output_tokens": 708,
+        "thinking_tokens": 0,
+        "total_tokens": 6655,
+        "estimated_cost_usd": 0.003554,
+        "latency_sec": 2.29,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_132\",\n      \"scope\": {\n        \"scope_id\": \"scope_486\"\n      },\n      \"allocation_usd\": 60\n    }\n  ],\n  \"unallocated_budget_usd\": 60,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_486\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": 7.28,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2182",
+        "detail": "Ad variant ad_132 generated 10 confirmed verified first sandbox campaigns published under scope_486."
+      },
+      {
+        "source_id": "outcome-report_2183",
+        "detail": "Ad variant ad_131 has pending outcome reports with settlement date 2026-08-29, exceeding the current reporting cutoff."
+      }
+    ],
+    "rationale": "Ad variant ad_132 is fully qualified with confirmed outcomes (10 published campaigns, surpassing the 8-outcome rule requested), a cost per outcome of $10.47, and a secondary failure rate of 8.14% meeting the <=10% limit. It receives the maximum allowable ad cap allocation of $60. Ad variant ad_131 is excluded from immediate rollout allocation because its primary outcome status is pending with settlement set after the as_of date. The remaining $60 of the $120 budget is left unallocated because all qualified capacity has been fully funded."
+  },
+  "csv_row": {
+    "case_id": "case_311",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_486\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.28,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2182\",\"detail\":\"Ad variant ad_132 generated 10 confirmed verified first sandbox campaigns published under scope_486.\"},{\"source_id\":\"outcome-report_2183\",\"detail\":\"Ad variant ad_131 has pending outcome reports with settlement date 2026-08-29, exceeding the current reporting cutoff.\"}]",
+    "rationale": "Ad variant ad_132 is fully qualified with confirmed outcomes (10 published campaigns, surpassing the 8-outcome rule requested), a cost per outcome of $10.47, and a secondary failure rate of 8.14% meeting the <=10% limit. It receives the maximum allowable ad cap allocation of $60. Ad variant ad_131 is excluded from immediate rollout allocation because its primary outcome status is pending with settlement set after the as_of date. The remaining $60 of the $120 budget is left unallocated because all qualified capacity has been fully funded."
+  }
+}

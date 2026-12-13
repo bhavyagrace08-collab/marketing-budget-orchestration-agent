@@ -1,0 +1,201 @@
+{
+  "case_id": "case_349",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "timestamp_utc": "2026-12-13T08:03:40.600448+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Loaded brief postman.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_349",
+        "as_of": "2026-02-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=5, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "api-platform-finserv-guide-4126846444292440.jpg",
+        "api-platform-guide-908447204974668.jpg",
+        "campaign_05",
+        "case_349",
+        "delivery_1086",
+        "delivery_1087",
+        "delivery_1088",
+        "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "media/postman/api-platform-guide-908447204974668.jpg",
+        "outcome-report_2255",
+        "outcome-report_2256",
+        "outcome-report_2257",
+        "outcome-report_2258",
+        "outcome-report_2260",
+        "outcome-report_2261",
+        "postman",
+        "postman.md",
+        "scope_507",
+        "scope_508",
+        "secondary-report_1155",
+        "secondary-report_1156",
+        "secondary-report_1157",
+        "secondary-report_2501",
+        "secondary-report_2502"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:03:40.597880+00:00",
+        "case_id": "case_349",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8189,
+        "output_tokens": 910,
+        "thinking_tokens": 0,
+        "total_tokens": 9099,
+        "estimated_cost_usd": 0.004732,
+        "latency_sec": 2.74,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_25\",\n      \"scope\": {\n        \"scope_id\": \"scope_507\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_507\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.01,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"intended_audience_share_of_delivered_guides\",\n        \"value\": 77.5,\n        \"unit\": \"percent\",\n        \"status\": \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_508"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 80.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2501",
+        "detail": "Ad variant ad_24 in scope scope_507 achieved an intended audience share of delivered guides of 77.5%, failing the 80.0% minimum limit."
+      },
+      {
+        "source_id": "secondary-report_2502",
+        "detail": "Ad variant ad_25 in scope scope_507 achieved an intended audience share of delivered guides of 80.0%, meeting the 80.0% minimum limit."
+      }
+    ],
+    "rationale": "Ad variant ad_25 in scope scope_507 is the only qualified pair because its primary and secondary metrics are both confirmed and its secondary metric (intended_audience_share_of_delivered_guides at 80.0%) successfully meets the required limit of >=80%. Ad variant ad_24 in scope scope_507 failed the secondary limit requirement with 77.5%, and ad_24 in scope_508 has an unavailable secondary metric status. Therefore, the full budget of USD 140 is allocated to ad_25 in scope scope_507 up to its scope and ad limit."
+  },
+  "csv_row": {
+    "case_id": "case_349",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_507\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":77.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_508\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":80.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2501\",\"detail\":\"Ad variant ad_24 in scope scope_507 achieved an intended audience share of delivered guides of 77.5%, failing the 80.0% minimum limit.\"},{\"source_id\":\"secondary-report_2502\",\"detail\":\"Ad variant ad_25 in scope scope_507 achieved an intended audience share of delivered guides of 80.0%, meeting the 80.0% minimum limit.\"}]",
+    "rationale": "Ad variant ad_25 in scope scope_507 is the only qualified pair because its primary and secondary metrics are both confirmed and its secondary metric (intended_audience_share_of_delivered_guides at 80.0%) successfully meets the required limit of >=80%. Ad variant ad_24 in scope scope_507 failed the secondary limit requirement with 77.5%, and ad_24 in scope_508 has an unavailable secondary metric status. Therefore, the full budget of USD 140 is allocated to ad_25 in scope scope_507 up to its scope and ad limit."
+  }
+}

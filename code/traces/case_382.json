@@ -1,0 +1,212 @@
+{
+  "case_id": "case_382",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "timestamp_utc": "2026-12-13T08:05:59.061658+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Loaded brief stripe.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_382",
+        "as_of": "2026-10-23"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=5, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_382",
+        "delivery_1113",
+        "delivery_1114",
+        "delivery_1115",
+        "get-paid-without-code-956203527035969.mp4",
+        "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "merchant-payment-setup-1430259711995845.jpg",
+        "outcome-report_2316",
+        "outcome-report_2317",
+        "outcome-report_2318",
+        "outcome-report_2319",
+        "outcome-report_2320",
+        "outcome-report_2321",
+        "outcome-report_2322",
+        "scope_525",
+        "scope_526",
+        "secondary-report_1182",
+        "secondary-report_1183",
+        "secondary-report_1184",
+        "secondary-report_2522",
+        "secondary-report_2523",
+        "share-a-payment-link-1683921193299585.mp4",
+        "stored-card-invoice-workflow-1035355455972728.jpg",
+        "stripe",
+        "stripe.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Attached cached VLM analysis for 11/11 ads",
+      "ads_with_media_analysis": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:05:59.060250+00:00",
+        "case_id": "case_382",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 14860,
+        "output_tokens": 909,
+        "thinking_tokens": 0,
+        "total_tokens": 15769,
+        "estimated_cost_usd": 0.006731,
+        "latency_sec": 2.57,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_525\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_525\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.95,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_attempt_assigned_test_link_share\",\n        \"value\": 95.0,\n        \"unit\": \"percent\",\n        \"status\": \"con"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_525"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_525"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": 95.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 95.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_526"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 95.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_525"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": 91.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 95.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2522",
+        "detail": "Ad ad_107 in scope_525 achieved a first-attempt assigned test link share of 95%, meeting the >= 95% requirement."
+      },
+      {
+        "source_id": "secondary-report_2523",
+        "detail": "Ad ad_108 in scope_525 achieved a first-attempt assigned test link share of 91%, failing the >= 95% requirement."
+      }
+    ],
+    "rationale": "The allocation of USD 140 is assigned fully to ad_107 in scope_525, which is the only qualified ad-scope pair meeting all eligibility criteria, confirmed primary cost per outcome of USD 6.95, and satisfying the secondary threshold of 95% first-attempt assigned test link share (secondary-report_2522). Scope_526 is ineligible (eligible = 0), and ad_108 in scope_525 is disqualified because its secondary metric is 91%, failing the 95% limit (secondary-report_2523). There is no unallocated budget remaining."
+  },
+  "csv_row": {
+    "case_id": "case_382",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_525\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_525\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_attempt_assigned_test_link_share\",\"value\":95.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":95.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_526\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_attempt_assigned_test_link_share\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\">=\",\"limit\":95.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_525\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_attempt_assigned_test_link_share\",\"value\":91.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":95.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2522\",\"detail\":\"Ad ad_107 in scope_525 achieved a first-attempt assigned test link share of 95%, meeting the >= 95% requirement.\"},{\"source_id\":\"secondary-report_2523\",\"detail\":\"Ad ad_108 in scope_525 achieved a first-attempt assigned test link share of 91%, failing the >= 95% requirement.\"}]",
+    "rationale": "The allocation of USD 140 is assigned fully to ad_107 in scope_525, which is the only qualified ad-scope pair meeting all eligibility criteria, confirmed primary cost per outcome of USD 6.95, and satisfying the secondary threshold of 95% first-attempt assigned test link share (secondary-report_2522). Scope_526 is ineligible (eligible = 0), and ad_108 in scope_525 is disqualified because its secondary metric is 91%, failing the 95% limit (secondary-report_2523). There is no unallocated budget remaining."
+  }
+}

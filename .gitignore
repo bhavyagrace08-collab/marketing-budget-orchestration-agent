@@ -1,0 +1,13 @@
+
+.env
+*.env
+__pycache__/
+*.pyc
+chat_transcripts/
+*.zip
+output_backup_500.csv
+.vscode/
+
+AGENTS.md
+SUBMISSION.md
+details.txt

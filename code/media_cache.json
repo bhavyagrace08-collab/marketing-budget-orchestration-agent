@@ -1,0 +1,3021 @@
+{
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "media_type": "video",
+    "summary": "Kathryn Hahn highlights how Amazon Grocery offers low prices every day to help feed hungry kids and their teammates without overspending.",
+    "opening_hook": "Kathryn Hahn walks out her front door to find Amazon Grocery delivery bags waiting on her porch.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "Kathryn Hahn opens her front door and walks outside where three Amazon Grocery paper bags sit on the porch.",
+        "on_screen_text": "amazon grocery",
+        "audio_or_voiceover": "With Amazon Grocery, you can finally spend less..."
+      },
+      {
+        "timestamp": "00:02–00:05",
+        "visual": "Close-up of a smartphone held in hand displaying the Amazon app interface with an Amazon Grocery graphic.",
+        "on_screen_text": "amazon Low prices, every day. amazon grocery",
+        "audio_or_voiceover": "...on all those vultures who eat your food."
+      },
+      {
+        "timestamp": "00:05–00:08",
+        "visual": "Kathryn stands behind a dining table piled with sandwiches, fruit, and snacks as kids in sports jerseys quickly grab food.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Like your kids and a bunch of other people's kids."
+      },
+      {
+        "timestamp": "00:08–00:10",
+        "visual": "A young girl eating asks Kathryn a question while other kids reach across the food spread.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Kid: 'No capicola?' Kathryn: 'Uh, no.'"
+      },
+      {
+        "timestamp": "00:10–00:14",
+        "visual": "Close-up of a filled Amazon Grocery bag with fresh tomatoes, carrots, dill, and bread on a table.",
+        "on_screen_text": "Spend less. Smile more. amazon grocery",
+        "audio_or_voiceover": "So spend less on your groceries with Amazon."
+      }
+    ],
+    "offer_or_claims": [
+      "Low prices, every day.",
+      "Spend less on your groceries with Amazon."
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Lacks a direct call to action directing viewers to download the app, visit the website, or place an order."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+  },
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+    "media_type": "video",
+    "summary": "Kathryn Hahn humorously promotes Amazon Grocery's everyday low prices by contrasting them with her husband's unappealing green juice health kick. The ad concludes with an Amazon grocery bag and the brand tagline 'Spend less. Smile more.'",
+    "opening_hook": "Kathryn Hahn walks out her front door to collect delivered Amazon Grocery bags while speaking directly to the camera.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "Kathryn Hahn steps outside onto her front porch next to three delivered paper bags labeled 'amazon grocery'.",
+        "on_screen_text": "amazon grocery",
+        "audio_or_voiceover": "With Amazon Grocery, you can"
+      },
+      {
+        "timestamp": "00:02–00:04",
+        "visual": "Close-up hand holding a smartphone showing the Amazon app interface with an Amazon Grocery promotion.",
+        "on_screen_text": "amazon\nLow prices, every day.\namazon grocery",
+        "audio_or_voiceover": "finally spend less on all the people you love."
+      },
+      {
+        "timestamp": "00:04–00:06",
+        "visual": "Kathryn Hahn sits at a kitchen counter holding a white mug, talking directly to the viewer.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Like your husband and his latest health kick."
+      },
+      {
+        "timestamp": "00:06–00:09",
+        "visual": "Her husband enters the kitchen carrying a tall glass of green juice, comments on his cleanse, and takes a drink.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Hey babe, this colon's not going to cleanse itself."
+      },
+      {
+        "timestamp": "00:09–00:11",
+        "visual": "Kathryn grimaces playfully at his comment, sips her beverage, and reacts.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "That's disgusting."
+      },
+      {
+        "timestamp": "00:11–00:15",
+        "visual": "An Amazon Grocery paper bag filled with fresh produce sits on a counter as the closing tagline appears.",
+        "on_screen_text": "Spend less.\nSmile more.\namazon grocery",
+        "audio_or_voiceover": "So spend less on your groceries with Amazon."
+      }
+    ],
+    "offer_or_claims": [
+      "Low prices, every day.",
+      "Spend less on your groceries with Amazon."
+    ],
+    "cta_text": "Spend less. Smile more.",
+    "cta_first_seen": "00:11",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Crude humor regarding colon cleansing may not resonate positively with all viewer demographics."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+  },
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "media_type": "image",
+    "summary": "An announcement poster for a new Amul Ice-cream Parlour store location in Waluj Mahanagar, Sambhajinagar, featuring a rendering of the parlor interior and the store's complete address.",
+    "visual_elements": [
+      "Amul logo at top-left and on the storefront facade",
+      "Storefront facade showing 'Amul' in English and Devanagari script",
+      "View of the parlor interior with modern yellow armchairs, small cafe tables, and branded wall murals",
+      "Ice cream graphic icons in colored circular badges (cup with scoop, popsicles)",
+      "Blue-themed graphic layout with cloud illustrations and green vegetarian logo"
+    ],
+    "on_screen_text": [
+      "Amul",
+      "Real Milk. Real Ice Cream.",
+      "अमूल",
+      "Ice-cream Parlour",
+      "The Taste of India",
+      "Real Milk Real Ice-cream",
+      "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+    ],
+    "offer_or_claims": [
+      "Real Milk. Real Ice Cream."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Interior shop graphics and text within the photograph are low-resolution and difficult to read.",
+      "Punctuation and spacing inconsistencies in the address text at the bottom."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+  },
+  "media/amul/parbhani-parlour-1705825387657865.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement announcing the opening of a new Amul Parlour store in Parbhani, Maharashtra, showcasing a branded red shopfront with staff inside and the Amul Girl mascot.",
+    "visual_elements": [
+      "Red Amul Parlour kiosk with store shelves filled with dairy and packaged products",
+      "Two store employees wearing matching red uniforms and caps",
+      "Amul Girl cartoon mascot atop the kiosk awning",
+      "Red map pin / location icon",
+      "Light blue sky background with subtle white/blue cloud graphics",
+      "Pattern of red polka dots along the bottom border"
+    ],
+    "on_screen_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amul Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "offer_or_claims": [
+      "ALL OF AMUL. ALL IN ONE PLACE.",
+      "AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Text and product packaging labels inside the shop are extremely small and blurry."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/amul/parbhani-parlour-1705825387657865.jpg"
+  },
+  "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+    "media_type": "image",
+    "summary": "A close-up shot shows a hand inserting a purple earbud embellished with sparkling jewelry into an ear, accompanied by the Anker logo.",
+    "visual_elements": [
+      "Close-up of a human ear",
+      "Hand/fingers inserting an earbud",
+      "Purple earbud decorated with crystal or floral jewelry elements",
+      "Anker logo in the upper left corner"
+    ],
+    "on_screen_text": [
+      "ANKER"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "The foreground subject, including the earbud and hand, is noticeably out of focus and blurry",
+      "Lack of context or text explaining the product features or availability"
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg"
+  },
+  "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+    "media_type": "image",
+    "summary": "A man holds up a small black clip-on earbud toward the camera, accompanied by a caption stating 'The Anker'.",
+    "visual_elements": [
+      "Man smiling in the background wearing a dark t-shirt",
+      "Hand holding a black clip-style open-ear earbud close to the lens",
+      "Shallow depth of field with blurred background and subject",
+      "Circular gold-framed mirror or art piece in the background",
+      "Cyan subtitle text with a black outline in the center"
+    ],
+    "on_screen_text": [
+      "The Anker"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "The product being showcased is slightly blurry and out of focus.",
+      "The on-screen text appears to be an incomplete phrase cut off from a video caption."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg"
+  },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "media_type": "image",
+    "summary": "The image features a studio product render displaying both the front and back of a black concept smartphone resembling an Apple iPhone against a plain white background.",
+    "visual_elements": [
+      "Rear view of a black smartphone with an Apple logo and an elongated camera island containing triple camera lenses, a flash, and a sensor",
+      "Front view of the smartphone featuring minimal bezels, a pill-shaped Dynamic Island cutout, and an abstract grey/monochrome curved wallpaper",
+      "Plain solid white background"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No product name, branding copy, or call to action included",
+      "Device design displays an unconventional or unofficial concept camera bump, which may be confusing or misleading if used as official brand marketing"
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/apple/android-trade-in-1059952120380116.jpg"
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "media_type": "image",
+    "summary": "The image displays a conceptual front and back view of a white smartphone featuring an Apple logo and a distinct multi-lens camera module on a plain white background.",
+    "visual_elements": [
+      "Rear view of a white smartphone with Apple logo and a redesigned horizontal camera island featuring three lenses, a flash, and a sensor",
+      "Front view of the smartphone display showing a pill-shaped dynamic island cutout and a minimalist abstract white wallpaper",
+      "Solid white background"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Appears to be an unofficial concept render or leak rather than a finished advertisement",
+      "Lacks product name, branding copy, value proposition, or call to action"
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/apple/iphone-trade-in-1446205074020714.jpg"
+  },
+  "media/att/bring-your-phone-still-1448495016928983.jpg": {
+    "media_type": "image",
+    "summary": "An AT&T advertisement promoting an unlimited mobile plan starting at $25 per month per line for four lines, illustrated with four hands holding colorful smartphones against a blue background.",
+    "visual_elements": [
+      "AT&T globe logo",
+      "Solid bright blue background",
+      "Four diverse hands holding different colorful smartphones (lime yellow, white, mint green, and orange)",
+      "Hands wearing accessories including rings and a metal watch"
+    ],
+    "on_screen_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo per line",
+      "for 4 lines",
+      "AT&T may temporarily slow data speeds if the network is busy.",
+      "Taxes & fees extra. Terms & rest's apply."
+    ],
+    "offer_or_claims": [
+      "AT&T unlimited starting at $25 mo per line for 4 lines"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [
+      "AT&T may temporarily slow data speeds if the network is busy.",
+      "Taxes & fees extra. Terms & rest's apply."
+    ],
+    "potential_issues": [
+      "The $25/month price is contingent on having four lines, which could be overlooked without reading the secondary copy.",
+      "Disclaimer and terms text is small and may be hard to read on smaller screens."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/att/bring-your-phone-still-1448495016928983.jpg"
+  },
+  "media/att/bring-your-phone-video-1001434886017838.mp4": {
+    "media_type": "video",
+    "summary": "The ad promotes switching to AT&T while keeping existing devices, highlighting an unlimited plan starting at $25 per month per line for four lines.",
+    "opening_hook": "Displays the AT&T logo followed by text stating 'Same phones. New plan.' on a solid blue background.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "AT&T globe icon transitions to bold headline text on a solid blue background.",
+        "on_screen_text": "Same phones. New plan.",
+        "audio_or_voiceover": "Upbeat electronic pop instrumental music"
+      },
+      {
+        "timestamp": "00:03–00:06",
+        "visual": "A hand holds three stacked smartphones in colorful cases across the frame.",
+        "on_screen_text": "Same phones. New plan.",
+        "audio_or_voiceover": "Upbeat electronic pop instrumental music"
+      },
+      {
+        "timestamp": "00:06–00:11",
+        "visual": "The AT&T logo appears with pricing details above hands holding up various smartphones together.",
+        "on_screen_text": "AT&T\nLearn how to get AT&T unlimited starting at $25 mo per line for 4 lines\nAT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply",
+        "audio_or_voiceover": "Upbeat electronic pop instrumental music"
+      }
+    ],
+    "offer_or_claims": [
+      "AT&T unlimited starting at $25 mo per line for 4 lines",
+      "Keep existing phones ('Same phones. New plan.')"
+    ],
+    "cta_text": "Learn how to get AT&T unlimited starting at $25 mo per line",
+    "cta_first_seen": "00:07",
+    "disclaimers_or_fine_print": [
+      "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply"
+    ],
+    "potential_issues": [
+      "Opening hook relies on plain text and logo without immediate action or human presence.",
+      "Lacks an explicit interactive next-step button or URL."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/att/bring-your-phone-video-1001434886017838.mp4"
+  },
+  "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+    "media_type": "video",
+    "summary": "This holiday-themed commercial showcases the Calico Critters Red Roof Country Home Gift Set, featuring critter figures celebrating Christmas together with music, gifts, and glowing lights.",
+    "opening_hook": "A festive red frame highlights the Calico Critters logo as a miniature dollhouse comes into focus and begins opening.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "The Calico Critters dollhouse focuses and swings open on a table.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "Calico Critters!"
+      },
+      {
+        "timestamp": "00:03–00:05",
+        "visual": "Interior view reveals various animal critter figurines inside furnished rooms.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "Come and see, it's holiday time!"
+      },
+      {
+        "timestamp": "00:05–00:07",
+        "visual": "A young girl adjusts and plays with the expanded multi-room dollhouse.",
+        "on_screen_text": "Calico Critters®\nEach set sold separately.",
+        "audio_or_voiceover": "Everyone is full of joy..."
+      },
+      {
+        "timestamp": "00:07–00:09",
+        "visual": "A baby critter pushes another in a yellow car; a hand turns on a functioning wall sconce lamp.",
+        "on_screen_text": "Calico Critters®\nBatteries not included.",
+        "audio_or_voiceover": "...waiting for the party to begin!"
+      },
+      {
+        "timestamp": "00:09–00:12",
+        "visual": "Rabbit critters greet guests, then critter figures hold wrapped presents outside in the snow.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "Families and friends are arriving..."
+      },
+      {
+        "timestamp": "00:12–00:16",
+        "visual": "Critters carry gifts inside by a decorated Christmas tree and baby grand piano.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "...singing and dancing, happy moments and love."
+      },
+      {
+        "timestamp": "00:16–00:20",
+        "visual": "A gathering of animal figures dances together around the tree in the living room.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "It's a magical night, sharing laughter, warmth..."
+      },
+      {
+        "timestamp": "00:20–00:23",
+        "visual": "Wide view of the lit dollhouse set against a snowy night backdrop.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "...and heartfelt moments together."
+      },
+      {
+        "timestamp": "00:23–00:25",
+        "visual": "Two bunny figures look through an attic window at a shooting star.",
+        "on_screen_text": "Calico Critters®\nDramatization used for advertising purpose.",
+        "audio_or_voiceover": "Best wishes from Red Roof Country Home..."
+      },
+      {
+        "timestamp": "00:25–00:29",
+        "visual": "The girl cuddles a critter figurine before the retail toy box packaging appears on screen.",
+        "on_screen_text": "Calico Critters®\nRed Roof Country Home Gift Set - Secret Attic Playroom - / Ensemble cadeau Maison de campagne au toit rouge - Salle de jeux secrète du grenier -\nEPOCH",
+        "audio_or_voiceover": "...Secret Attic Playroom."
+      }
+    ],
+    "offer_or_claims": [
+      "Red Roof Country Home Gift Set includes Secret Attic Playroom"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [
+      "Each set sold separately.",
+      "Batteries not included.",
+      "Dramatization used for advertising purpose."
+    ],
+    "potential_issues": [
+      "No direct call to action or purchase destination provided",
+      "Packaging text in French and English may be difficult to read quickly on mobile screens"
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+  },
+  "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+    "media_type": "video",
+    "summary": "A 15-second toy commercial showcasing the Calico Critters Red Roof Cozy Cottage Starter Home, featuring children playing with Freya the bunny figure and interior furniture accessories.",
+    "opening_hook": "A bright display of Calico Critters figures in front of the cottage followed by a boy opening the front door to reveal Freya.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "Calico Critters title card and animal figures in front of the cottage, transitioning to a young boy opening the cottage front door.",
+        "on_screen_text": "Calico Critters®",
+        "audio_or_voiceover": "Calico Critters! Hi, I'm Freya."
+      },
+      {
+        "timestamp": "00:02–00:04",
+        "visual": "Boy plays with the door, then a girl smiles as Freya waves from the second-story balcony.",
+        "on_screen_text": "※Actual product may differ in design and specifications.",
+        "audio_or_voiceover": "Red Roof Cozy Cottage is a lovely two-story dollhouse."
+      },
+      {
+        "timestamp": "00:04–00:06",
+        "visual": "Exterior view of the Red Roof Cozy Cottage with Freya standing on the front path.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "So many fun things to do..."
+      },
+      {
+        "timestamp": "00:06–00:08",
+        "visual": "Split screens showing Freya peeking through the door, sitting on a couch, sleeping in bed, and standing by a bathtub.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "...at the house!"
+      },
+      {
+        "timestamp": "00:08–00:11",
+        "visual": "Girl happily holds Freya next to her cheek while smiling.",
+        "on_screen_text": "※Actual product may differ in design and specifications.",
+        "audio_or_voiceover": "Enjoy playing with Freya and with your friends!"
+      },
+      {
+        "timestamp": "00:11–00:15",
+        "visual": "Product packaging box displayed beside the fully furnished two-story cottage set.",
+        "on_screen_text": "Calico Critters® / Red Roof Cozy Cottage Starter Home / Premier chalet douillet au toit rouge",
+        "audio_or_voiceover": "Calico Critters! Red Roof Cozy Cottage Starter Home."
+      }
+    ],
+    "offer_or_claims": [
+      "Red Roof Cozy Cottage is a lovely two-story dollhouse"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [
+      "※Actual product may differ in design and specifications."
+    ],
+    "potential_issues": [
+      "No direct call to action or retailer information provided.",
+      "Disclaimer text at the bottom is small and low-contrast."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+  },
+  "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+    "media_type": "image",
+    "summary": "Holiday-themed promotional ad featuring a Garmin Fēnix smartwatch resting on a yellow price tag shape against a blue festive background.",
+    "visual_elements": [
+      "Garmin Fēnix smartwatch with black silicone strap and detailed digital display",
+      "Yellow price tag graphic positioned behind the watch",
+      "Two yellow hanging holiday ornaments in the upper right corner",
+      "Patterned blue background with holiday-themed line art icons"
+    ],
+    "on_screen_text": [
+      "Save $250",
+      "FĒNIX",
+      "GARMIN",
+      "100%",
+      "10 10",
+      "SEC 38",
+      "AUG 01",
+      "3428",
+      "2.5k",
+      "1019",
+      "8081",
+      "52",
+      "62",
+      "S M T W T F S"
+    ],
+    "offer_or_claims": [
+      "Save $250"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No specific product model name or starting/ending prices are provided in the main copy.",
+      "No promotional terms, conditions, or expiration dates are listed."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg"
+  },
+  "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+    "media_type": "video",
+    "summary": "This video advertises Bose's Coastal Limited-Edition Collection, highlighting the QuietComfort Headphones (2nd Gen) through stylish visuals of a model dancing in denim against a blue background.",
+    "opening_hook": "A vibrant still display of the Coastal Limited-Edition audio collection quickly cuts to a model dancing in an all-denim outfit wearing the light blue headphones.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "Bose Coastal limited-edition headphones and earbuds displayed against a blue background.",
+        "on_screen_text": "BOSE\nCOASTAL\nLIMITED-EDITION COLLECTION",
+        "audio_or_voiceover": "Upbeat pop/electronic music begins."
+      },
+      {
+        "timestamp": "00:02–00:05",
+        "visual": "A young woman wearing a denim jacket and light blue Bose headphones dances against a blue backdrop.",
+        "on_screen_text": "BOSE\nSoak up epic sound",
+        "audio_or_voiceover": "Vocal pop music continues."
+      },
+      {
+        "timestamp": "00:05–00:07",
+        "visual": "Close-up shot of the woman wearing the light blue headphones, turning toward the camera.",
+        "on_screen_text": "BOSE\nQuietComfort Headphones (2nd Gen)",
+        "audio_or_voiceover": "Vocal pop music continues."
+      },
+      {
+        "timestamp": "00:07–00:08",
+        "visual": "The light blue headphones placed neatly around folded denim fabric on a pedestal.",
+        "on_screen_text": "BOSE",
+        "audio_or_voiceover": "Vocal pop music continues."
+      },
+      {
+        "timestamp": "00:08–00:12",
+        "visual": "Side profile of the woman smiling with wind in her hair, transitioning into a split-screen animation displaying the Bose logo.",
+        "on_screen_text": "BOSE",
+        "audio_or_voiceover": "Music finishes with a fading beat."
+      }
+    ],
+    "offer_or_claims": [
+      "COASTAL LIMITED-EDITION COLLECTION",
+      "QuietComfort Headphones (2nd Gen)"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No direct call-to-action (CTA) guiding viewers on where or how to purchase."
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+  },
+  "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+    "media_type": "image",
+    "summary": "The advertisement features a split-image layout of a young man wearing blue Bose Sport Open Earbuds, showing a medium upper-body shot above and a close-up shot of the earbud in the ear below.",
+    "visual_elements": [
+      "Young male model with dark wavy hair and an ear piercing",
+      "Blue Bose Sport Open Earbuds hooked over the ear",
+      "Navy blue hooded windbreaker jacket with white lining",
+      "Bright green t-shirt with orange collar trim",
+      "Split-frame composition with upper lifestyle shot and lower product close-up",
+      "Bose brand logo"
+    ],
+    "on_screen_text": [
+      "Flex a cool hue",
+      "BOSE",
+      "Sport Open Earbuds"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+  },
+  "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+    "media_type": "video",
+    "summary": "A Cadbury Secret Santa Postal Service worker invites viewers to send a free chocolate gift secretly to someone special by looking out for promotional posters in their area.",
+    "opening_hook": "A purple Cadbury Secret Santa booth shutter opens to reveal a friendly postal worker holding a promotional sign.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "A purple Cadbury Secret Santa Postal Service booth shutter rolls up, revealing a postal worker holding a purple sign.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service\nSend a free gift secretly",
+        "audio_or_voiceover": "Send a free gift..."
+      },
+      {
+        "timestamp": "00:02–00:05",
+        "visual": "The postal worker holds up the purple sign and winks to the camera.",
+        "on_screen_text": "Send a free gift secretly",
+        "audio_or_voiceover": "...secretly to someone special."
+      },
+      {
+        "timestamp": "00:05–00:08",
+        "visual": "The postal worker steps back to swap out the purple sign for a new one.",
+        "on_screen_text": null,
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:08–00:11",
+        "visual": "The postal worker presents a new sign reading 'Look out for posters where you live'.",
+        "on_screen_text": "Look out for posters where you live",
+        "audio_or_voiceover": "Look out for posters where you live."
+      },
+      {
+        "timestamp": "00:11–00:15",
+        "visual": "The postal worker waves goodbye and pulls down the purple Cadbury Secret Santa booth shutter.",
+        "on_screen_text": "Cadbury Secret Santa",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Send a free gift secretly",
+      "Daily redemption cap applies",
+      "Max 1 bar p/ mobile number"
+    ],
+    "cta_text": "Look out for posters where you live",
+    "cta_first_seen": "00:08",
+    "disclaimers_or_fine_print": [
+      "UK 18+. Ends 20/12/2024. Daily redemption cap applies. Scan QR code. Max 1 bar p/ mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "potential_issues": [
+      "Fine print disclaimer text along the bottom is extremely small and hard to read on mobile screens."
+    ],
+    "_model": "gemini-3.6-flash",
+    "_file": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+  },
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "media_type": "video",
+    "summary": "A Cadbury Secret Santa postal worker opens a service booth window to invite viewers to secretly send a free chocolate gift to someone special.",
+    "opening_hook": "A purple window shutter opens to reveal a Cadbury postal worker holding a promotional sign.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "A purple window blind rolls up to reveal a postman in a holiday booth holding a sign.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service\nSend a free gift secretly",
+        "audio_or_voiceover": "Send a free"
+      },
+      {
+        "timestamp": "00:02–00:04",
+        "visual": "Postal worker speaks to the camera while holding the purple sign.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service\nSend a free gift secretly",
+        "audio_or_voiceover": "gift secretly to someone special."
+      },
+      {
+        "timestamp": "00:04–00:05",
+        "visual": "Postal worker pulls down the purple shutter branded with the Cadbury Secret Santa logo.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service\nCadbury Secret Santa",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Send a free gift secretly",
+      "Max 1 bar p/ mobile number",
+      "Daily redemption cap applies",
+      "Ends 20/12/2024"
+    ],
+    "cta_text": "Send a free gift secretly",
+    "cta_first_seen": "00:01",
+    "disclaimers_or_fine_print": [
+      "UK 18+. Ends 20/12/2024. Daily redemption cap applies. Scan QR code. Max 1 bar p/ mobile number. Visit www.cadbury.co.uk terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "potential_issues": [
+      "Fine print instructs viewers to 'Scan QR code' but no QR code is visible in the video frame",
+      "Disclaimer text at the bottom is very small and fast-moving",
+      "Video ends abruptly at 5 seconds without clear instructions on where or how to send the gift"
+    ],
+    "_model": "gemini-3.8-flash",
+    "_file": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+  },
+  "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+    "media_type": "video",
+    "summary": "An animated festive ad for Cadbury Secret Santa showing Santa Claus making a shushing gesture while text prompts viewers to send a free chocolate gift secretly.",
+    "opening_hook": "A purple festive background displays falling snow and headline text offering a free secret gift before Santa peeks into the frame.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:01",
+        "visual": "A purple backdrop with falling snow displays headline text, the Cadbury Secret Santa logo, and fine print at the bottom.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:01–00:04",
+        "visual": "An animated Santa Claus peeks in from the right edge of the screen.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:04–00:09",
+        "visual": "Santa moves to the center of the screen and holds his index finger up to his lips in a shushing gesture.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa Search Cadbury Secret Santa",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Send a free gift secretly to someone special",
+      "Max 1 bar per mobile number",
+      "Ends 20/12/2020"
+    ],
+    "cta_text": "Search Cadbury Secret Santa",
+    "cta_first_seen": "00:00",
+    "disclaimers_or_fine_print": [
+      "UK 18+. Ends 20/12/2020. Daily redemption cap applies. Scan QR code. Max 1 bar p mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "potential_issues": [
+      "Disclaimers and fine print text at the bottom are extremely small and difficult to read on mobile devices.",
+      "Promotional end date is past (20/12/2020)."
+    ],
+    "_model": "gemini-3.6-flash",
+    "_file": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for CHAGEE's 'tea'ramisu Da Hong Pao Milk Tea with Cap' formatted with polaroid photos highlighting its ingredients and layers.",
+    "visual_elements": [
+      "CHAGEE brand logo",
+      "Polaroid photograph of the iced milk tea drink with a cocoa-dusted top layer",
+      "Polaroid inset illustrating the swirl pattern of Da Hong Pao tea",
+      "Handwritten labels with directional arrows pointing to specific drink features"
+    ],
+    "on_screen_text": [
+      "CHAGEE",
+      "layered, creamy, indulgent",
+      "silky cap & cocoa dusting",
+      "tiramisu Base",
+      "Da Hong Pao tea",
+      "tea'ramisu Da Hong Pao Milk Tea with Cap"
+    ],
+    "offer_or_claims": [
+      "Described as layered, creamy, indulgent",
+      "Features a tiramisu base, silky cap with cocoa dusting, and Da Hong Pao tea"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Cursive handwritten font style may reduce quick legibility"
+    ],
+    "_model": "gemini-3.6-flash",
+    "_file": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "media_type": "image",
+    "summary": "A promotional graphic for CHAGEE featuring two versions of their 'tea'ramisu Matcha Latte' drink displayed in a polaroid frame with layer annotations.",
+    "visual_elements": [
+      "CHAGEE logo featuring a red opera mask icon",
+      "Polaroid-style frame showcasing two iced beverages in clear cups",
+      "Left drink (1): Green matcha top layer with a creamy beige tiramisu base",
+      "Right drink (2): Dark cocoa cap top layer, creamy tiramisu middle layer, and green matcha tea base",
+      "Handwritten style arrows and labels pointing to beverage layers"
+    ],
+    "on_screen_text": [
+      "CHAGEE",
+      "① tea'ramisu Matcha Latte",
+      "(earthy, creamy, smooth)",
+      "1",
+      "2",
+      "tiramisu base",
+      "Matcha tea base",
+      "Silky cap",
+      "② tea'ramisu Matcha Latte with Cap",
+      "(layered, creamy, indulgent)"
+    ],
+    "offer_or_claims": [
+      "tea'ramisu Matcha Latte is described as earthy, creamy, smooth",
+      "tea'ramisu Matcha Latte with Cap is described as layered, creamy, indulgent"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Cursive/handwritten font style used for product titles and layer labels might be hard for some viewers to read easily.",
+      "No price, release date, or location availability information is included."
+    ],
+    "_model": "gemini-3.6-flash",
+    "_file": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for CHAGEE featuring their Tiramisu Da Hong Pao Milk Tea, presented in a polaroid-style frame with handwritten descriptive notes.",
+    "visual_elements": [
+      "CHAGEE logo at the top",
+      "Polaroid-style layered photo frame",
+      "A paper cup of Tiramisu Da Hong Pao Milk Tea with a black lid",
+      "Handwritten notes pointing to elements of the drink"
+    ],
+    "on_screen_text": [
+      "CHAGEE",
+      "velvety, full-bodied, smooth",
+      "tiramisu Base",
+      "Da Hong Pao tea",
+      "tearamisu Da Hong Pao Milk tea"
+    ],
+    "offer_or_claims": [
+      "velvety, full-bodied, smooth"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Handwritten text font might be slightly challenging to read for some users"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for CHAGEE featuring the 'tearamisu Da Hong Pao Milk tea with Cap', highlighted with Polaroid-style snapshots pointing out various ingredients and features.",
+    "visual_elements": [
+      "CHAGEE logo at the top",
+      "A large Polaroid-style image showing a cup of milk tea with a cocoa dusting on top",
+      "A smaller Polaroid-style image showing a swirl of Da Hong Pao tea",
+      "Handwritten notes with arrows pointing to different parts of the drink"
+    ],
+    "on_screen_text": [
+      "CHAGEE",
+      "layered, creamy, indulgent",
+      "silky cap & cocoa dusting",
+      "CHAGEE",
+      "tiramisu Base",
+      "Da Hong Pao tea",
+      "tearamisu Da Hong Pao Milk tea with Cap"
+    ],
+    "offer_or_claims": [
+      "layered, creamy, indulgent",
+      "silky cap & cocoa dusting",
+      "tiramisu Base",
+      "Da Hong Pao tea"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Cursive handwritten fonts used for product descriptions and name might be slightly difficult to read for some viewers."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg"
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for CHAGEE showcasing two versions of the tea'ramisu Matcha Latte: one standard version and one with a silky cap.",
+    "visual_elements": [
+      "CHAGEE logo",
+      "Polaroid-style photo frame",
+      "Drink 1: tea'ramisu Matcha Latte with Matcha tea base and tiramisu base",
+      "Drink 2: tea'ramisu Matcha Latte with Cap featuring a silky cap and layers"
+    ],
+    "on_screen_text": [
+      "CHAGEE",
+      "1 tea'ramisu Matcha Latte",
+      "(earthy, creamy, smooth)",
+      "tiramisu base",
+      "Matcha tea base",
+      "CHAGEE",
+      "CHAGEE",
+      "silky cap",
+      "2 tea'ramisu Matcha Latte with Cap",
+      "(layered, creamy, indulgent)"
+    ],
+    "offer_or_claims": [
+      "earthy, creamy, smooth",
+      "layered, creamy, indulgent"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Handwritten-style font may be slightly difficult to read quickly for some viewers"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg"
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for CHAGEE featuring their Tiramisu Da Hong Pao Milk Tea, presented in a polaroid-style mockup with handwritten flavor notes.",
+    "visual_elements": [
+      "CHAGEE logo at the top",
+      "Polaroid-style photo frame showing a CHAGEE branded paper cup",
+      "Brown background surface inside the photo",
+      "Handwritten annotations pointing to product components"
+    ],
+    "on_screen_text": [
+      "CHAGEE",
+      "velvety, full-bodied, smooth",
+      "tiramisu Base",
+      "Da Hong Pao tea",
+      "tearamisu Da Hong Pao Milk tea"
+    ],
+    "offer_or_claims": [
+      "velvety, full-bodied, smooth"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Handwritten cursive font may be slightly harder to read for some users"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+  },
+  "media/cursor/demo-first-review-1533986461599660.mp4": {
+    "media_type": "video",
+    "summary": "A software founder explains how Cursor enables multiple AI agents to collaborate on a single prompt, returning working prototypes and demos instead of excessive code.",
+    "opening_hook": "A man sits at a desk in front of a laptop talking about a key feature used internally.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A man seated at a wooden desk with a dark laptop, talking directly to the camera.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "One of the really cool things that that we've found and used a lot internally..."
+      },
+      {
+        "timestamp": "00:03–00:09",
+        "visual": "A tighter close-up shot of the man talking and gesturing.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "having multiple agents run on a single prompt. Where before, if you have a bunch of agents go work on a single prompt..."
+      },
+      {
+        "timestamp": "00:09–00:15",
+        "visual": "Cut back to the wider view with the laptop and background pictures.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "they'd come back with, you know, four times the code, and you just had to review a lot more code..."
+      },
+      {
+        "timestamp": "00:15–00:23",
+        "visual": "Close-up shot of the man explaining the benefits of working prototypes.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Now, they can come back with working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result."
+      },
+      {
+        "timestamp": "00:23–00:26",
+        "visual": "A black-and-white graphic logo animation on a white background.",
+        "on_screen_text": "CURSOR",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Having multiple agents run on a single prompt"
+    ],
+    "cta_text": "CURSOR",
+    "cta_first_seen": "00:23",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Late CTA"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/cursor/demo-first-review-1533986461599660.mp4"
+  },
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+    "media_type": "video",
+    "summary": "An expert explains how using AI and computers allows for firing tasks off and comparing multiple generated demos to find the closest match.",
+    "opening_hook": "A man speaks about how agents can use a computer and what changes, followed by a cut to another man answering.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "A man in a green sweater sits at a wooden table and speaks.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "So, agents can now use a computer. Uh, what changes?"
+      },
+      {
+        "timestamp": "00:02–00:07",
+        "visual": "A man in a dark blue sweater talks and gestures with his hands.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "You do a lot of uh firing tasks off. So, instead of planning uh the work that you're going to do in sort of smaller chunks,"
+      },
+      {
+        "timestamp": "00:07–00:10",
+        "visual": "The man types and looks at his laptop computer on the table.",
+        "on_screen_text": null,
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:10–00:16",
+        "visual": "The man speaks directly to the camera with hand gestures.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "you can just do more and you can fire these tasks off and we'll have like four of these running, we'll split it across different models,"
+      },
+      {
+        "timestamp": "00:16–00:24",
+        "visual": "The man looks sideways and continues speaking, then glances briefly at his laptop.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "and when they come back, they're coming back with a demo. So you can actually quickly scan through that those demos and see which one got the closest to the idea that you had in your head."
+      },
+      {
+        "timestamp": "00:24–00:27",
+        "visual": "A white screen displays a spinning black box logo transforming into the CURSOR logo.",
+        "on_screen_text": "CURSOR",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+  },
+  "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
+    "media_type": "video",
+    "summary": "An advertisement showcasing DailyObjects Stack Leatherette phone cases and accessories with multiple color options and modular add-ons.",
+    "opening_hook": "A 3D-rendered maroon phone case materializes from scattered dust particles against a dark background.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A maroon phone case forms from particles against a dark and then light background, revealing the DailyObjects logo.",
+        "on_screen_text": "DailyObjects",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:03–00:09",
+        "visual": "Close-up shots of camera cutouts, buttons, and texture details in maroon and navy blue.",
+        "on_screen_text": "DailyObjects",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:09–00:16",
+        "visual": "Side profiles and stacked arrangements of phone cases in various colors (maroon, beige, navy, black).",
+        "on_screen_text": null,
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:16–00:24",
+        "visual": "Side text branding 'DailyObjects' and multiple phones stacked with different colored cases.",
+        "on_screen_text": "DailyObjects",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:24–00:30",
+        "visual": "A phone placed on a patterned wireless charger, followed by a magnetic cardholder attachment.",
+        "on_screen_text": "DailyObjects",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:30–00:36",
+        "visual": "Demonstration of a kickstand attachment and a blue ring stand/grip attachment on the phone case.",
+        "on_screen_text": "DailyObjects",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:36–00:46",
+        "visual": "Lanyard attachment demo, followed by dynamic arrangements and rotations of all phone case colors.",
+        "on_screen_text": "DailyObjects",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:46–00:49",
+        "visual": "Final product name and brand logo on a clean white background.",
+        "on_screen_text": "Stack Leatherette",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No explicit call-to-action or website link provided at the end of the video"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement showcasing various colored leatherette phone cases arranged in a fan-like stack.",
+    "visual_elements": [
+      "Stacked phone cases in different colors (black, blue, red, tan/beige)",
+      "Dbrand logo at the top right",
+      "Close-up of camera cutouts on the phones"
+    ],
+    "on_screen_text": [
+      "Stack Leatherette",
+      "A Finer Way To Stack"
+    ],
+    "offer_or_claims": [
+      "Stack Leatherette",
+      "A Finer Way To Stack"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Some phone cases and text are partially cropped out of the frame"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement showcasing a dark blue leatherette phone case for a smartphone with a prominent camera module.",
+    "visual_elements": [
+      "Dark blue leatherette smartphone case",
+      "Smartphone with a light blue camera bump and three lenses",
+      "Company logo at the top right"
+    ],
+    "on_screen_text": [
+      "Simply Timeless",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "offer_or_claims": [
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+    "media_type": "image",
+    "summary": "A close-up shot of a woman holding a burgundy smartphone with a specialized case in her hands.",
+    "visual_elements": [
+      "woman wearing a black blazer and dark shirt",
+      "burgundy smartphone with a matching case featuring circular cutouts or accents on the back",
+      "silver ring on the woman's finger",
+      "brown leather watch on her wrist"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "branding or logo is small and potentially hard to read on the phone case"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement showcasing a beige phone case with a raised camera bezel for elevated protection around the phone's triple camera setup.",
+    "visual_elements": [
+      "Beige leather or faux-leather phone case",
+      "iPhone triple camera module with metallic rings",
+      "Logo in the top right corner"
+    ],
+    "on_screen_text": [
+      "Elevated Protection",
+      "Raised Camera Bezel For Everyday Protection."
+    ],
+    "offer_or_claims": [
+      "Elevated Protection",
+      "Raised Camera Bezel For Everyday Protection."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg": {
+    "media_type": "image",
+    "summary": "An exploded-view diagram showing the material layers of a camera control component for a phone case.",
+    "visual_elements": [
+      "Exploded view of 5 layers",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating",
+      "Phone case body in pink/rose color",
+      "Company logo at the top right"
+    ],
+    "on_screen_text": [
+      "Always In Control",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "offer_or_claims": [
+      "Always In Control",
+      "Intuitive Camera Control For Effortless Interaction."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg": {
+    "media_type": "image",
+    "summary": "A person in a suit and dark trousers sits while holding a black phone case with a visible camera module, wearing black boots.",
+    "visual_elements": [
+      "person sitting",
+      "olive green suit jacket",
+      "dark brown trousers",
+      "black Chelsea boots",
+      "black phone case with silver camera section",
+      "minimalist white studio background"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No brand name or text is clearly visible on the phone case for identification",
+      "Lacks any call to action or informative promotional text"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement showcasing modular smartphone cases and accessories in various colors, featuring a hanging strap, stands, and cardholders.",
+    "visual_elements": [
+      "Grey phone case with a blue camera module and blue kickstand",
+      "Red phone case with camera module",
+      "Beige phone case hanging from a green braided neck strap",
+      "Black phone case lying flat with a bright orange round magnetic grip/stand",
+      "Black phone case with a deployed wallet cardholder holding a credit card",
+      "Brand logo text 'DO' in the upper right"
+    ],
+    "on_screen_text": [
+      "Do More With Stack",
+      "Mix. Match. Make It Yours!",
+      "DÒ"
+    ],
+    "offer_or_claims": [
+      "Do More With Stack",
+      "Mix. Match. Make It Yours!"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement image displaying three different colored phone cases resting on a round red tabletop.",
+    "visual_elements": [
+      "round red table",
+      "dark blue phone case",
+      "red/burgundy phone case",
+      "black phone case",
+      "phone cases with distinct camera cutout designs and circular accents at the bottom"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "lack of branding visibility or explanatory text",
+      "no call to action or product name indicated"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+  },
+  "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+    "media_type": "image",
+    "summary": "DraftKings promotional advertisement introducing 'BATTLE ROYALE' against a dark scaly background.",
+    "visual_elements": [
+      "DraftKings crown logo",
+      "NFL logo",
+      "Orange banner at the top",
+      "Large bold white text 'BATTLE ROYALE' with orange framing accents",
+      "Dark scaled/armored background texture"
+    ],
+    "on_screen_text": [
+      "INTRODUCING",
+      "BATTLE ROYALE"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com."
+    ],
+    "potential_issues": [
+      "Small disclaimer text in the lower left may be difficult to read on mobile devices."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  },
+  "media/draftkings/football-season-app-1321092556798997.jpg": {
+    "media_type": "image",
+    "summary": "A promotional advertisement for DraftKings highlighting a $50,000 win from a $3 fantasy football lineup, featuring a winning lineup screen and disclaimers.",
+    "visual_elements": [
+      "DraftKings logo with crown",
+      "NFL official partner logo",
+      "Smartphone displaying a winning fantasy football lineup",
+      "Football field background graphic",
+      "Badge reading 'WINNING LINEUP!'"
+    ],
+    "on_screen_text": [
+      "DRAFT KINGS",
+      "Official Daily Fantasy Partner of the NFL",
+      "THIS PLAYER WON",
+      "$50,000",
+      "WITH ONE $3 LINEUP",
+      "Could your lineup be next?",
+      "Play for BIG weekly prizes.",
+      "Winning lineup for NFL Play-Action contest",
+      "NFL $700K Play-Action Contest",
+      "RANK 1",
+      "WINNING $50,000",
+      "PLAYER",
+      "FPTS",
+      "J. Winston | 4.3% $4,300",
+      "29.74",
+      "RB",
+      "A. Jones Sr. | 14.7% $6,500",
+      "22.70",
+      "RB",
+      "D. Swift | 28.5% $6,200",
+      "17.30",
+      "WR",
+      "C. Watson | 9.8% $6,400",
+      "35.30",
+      "WR",
+      "M. Nabers | 10.4% $6,300",
+      "32.10",
+      "WR",
+      "M. Golden | 0.1% $5,700",
+      "23.30",
+      "FANTASY POINTS 243.64"
+    ],
+    "offer_or_claims": [
+      "$50,000 won with one $3 lineup",
+      "Could your lineup be next?",
+      "Play for BIG weekly prizes"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "*Prize won in an NFL Classic contest on 10/11/26. As of 11/10/26, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results."
+    ],
+    "potential_issues": [
+      "Fine print and average net winnings statistic ($0.47) are rendered in very small text at the bottom, making it difficult to read quickly."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/draftkings/football-season-app-1321092556798997.jpg"
+  },
+  "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+    "media_type": "image",
+    "summary": "A man holds a Dunkin' breakfast sandwich in a wrapper and an iced coffee with a straw, preparing to eat while reviewing the meal deal.",
+    "visual_elements": [
+      "man with beard and dark hair",
+      "blue t-shirt",
+      "silver chain necklace",
+      "Dunkin' branded sandwich wrapper",
+      "Dunkin' breakfast sandwich in a croissant",
+      "Dunkin' iced coffee cup with straw",
+      "building background with doorway"
+    ],
+    "on_screen_text": [
+      "trying Dunkin's $6 Meal Deal"
+    ],
+    "offer_or_claims": [
+      "$6 Meal Deal"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "White text overlay 'trying Dunkin's $6 Meal Deal' is positioned directly over the man's face and beard, slightly reducing visual contrast depending on background tones."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+  },
+  "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+    "media_type": "image",
+    "summary": "A product image of a red twist waist disc fitness board designed for exercise and foot reflexology.",
+    "visual_elements": [
+      "red twist waist disc",
+      "textured foot contours",
+      "magnetic nodes",
+      "white base"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Isolated product shot against a plain white background with no accompanying context or scale indicator",
+      "Lacks textual information such as brand, pricing, or product benefits"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+  },
+  "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for the All-Electric Ford E-Transit Custom showing two people unloading goods from the back of an illuminated van at night.",
+    "visual_elements": [
+      "White electric van with open rear doors and illuminated cargo area",
+      "Two people standing by the rear of the van, handling goods",
+      "Urban street background at night",
+      "Blue heading text at the bottom left",
+      "Ford logo and branding at the bottom right"
+    ],
+    "on_screen_text": [
+      "CLOCK IN, FULLY CHARGED",
+      "Discover more today",
+      "ALL-ELECTRIC FORD E-TRANSIT CUSTOM",
+      "READY SET Ford"
+    ],
+    "offer_or_claims": [
+      "All-electric Ford E-Transit Custom"
+    ],
+    "cta_text": "Discover more today",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg"
+  },
+  "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+    "media_type": "image",
+    "summary": "Ford Pro UK advertisement showcasing the Ford Ranger Plug-In Hybrid in an outdoor landscape with a clear call-to-action to book a 72-hour test drive.",
+    "visual_elements": [
+      "Orange Ford Ranger Plug-In Hybrid pickup truck",
+      "Scenic mountainous landscape with low-hanging clouds/fog",
+      "Wet or reflective ground surface",
+      "Awards badges on the left side (What Car? Van of the Year Awards 2026, 2026 Ford Ranger PHEV)",
+      "Black bottom panel with blue promotional typography and Ford branding"
+    ],
+    "on_screen_text": [
+      "2026 Ford Ranger PHEV",
+      "WHAT CAR?",
+      "VAN OF THE YEAR AWARDS 2026",
+      "BEST PICK-UP TRUCK",
+      "FORD RANGER",
+      "DO MORE. BOOK",
+      "A 72HR TEST DRIVE.",
+      "FORD RANGER® PLUG-IN HYBRID",
+      "READY SET Ford™",
+      "Colour coded door handles not UK specification"
+    ],
+    "offer_or_claims": [
+      "Book a 72hr test drive",
+      "What Car? Van of the Year Awards 2026 Best Pick-Up Truck"
+    ],
+    "cta_text": "BOOK A 72HR TEST DRIVE",
+    "disclaimers_or_fine_print": [
+      "Colour coded door handles not UK specification"
+    ],
+    "potential_issues": [
+      "Disclaimer text in the bottom left corner is relatively small and might be hard to read on smaller screens."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+  },
+  "media/github/automate-release-notes-1123269653856922.mp4": {
+    "media_type": "video",
+    "summary": "An ad for the GitHub Copilot App showing how users can automate repetitive tasks by creating scheduled automations with natural language prompts.",
+    "opening_hook": "The video starts with an animated mouse cursor clicking on a 'New automation' button in the GitHub Copilot App interface.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A mouse cursor clicks the green 'New automation' button inside the desktop app window.",
+        "on_screen_text": "GITHUB COPILOT APP\nPut repetitive work on auto-repeat.\nNew automation",
+        "audio_or_voiceover": "Upbeat electronic music plays throughout."
+      },
+      {
+        "timestamp": "00:03–00:05",
+        "visual": "A modal dialog appears titled 'New automation', where the user configures the name, trigger schedule, model, and prompt.",
+        "on_screen_text": "New automation\nName: Changelog Draft\nTrigger: Weekly\nTime of day: 10:00 AM\nDay of week: Friday\nPrompt: Summarize key merged PRs this week into a release-note draft.",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:05–00:07",
+        "visual": "The created automation appears in the sidebar list ('Changelog draft'), showing the configured prompt and a button to run the automation.",
+        "on_screen_text": "Changelog draft (Weekly)\nSummarize key merged PRs this week into a release-note draft.\nRun automation",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:07–00:09",
+        "visual": "The automated agent executes step-by-step terminal commands and generates a structured changelog draft.",
+        "on_screen_text": "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.\nFetch this week's merged pull requests\nFetch extra weekly PR detail\nFetch concise PR summaries",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:09–00:11",
+        "visual": "The final formatted release notes document is displayed, organized by highlights with release dates.",
+        "on_screen_text": "Release notes draft - August 17-21, 2026\nHighlights\nMore capable pull request workflows...\nBetter session and project navigation...\nImproved canvas authoring...\nStronger Windows and WSL support...",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Put repetitive work on auto-repeat",
+      "Use agents to handle recurring work on a cadence you choose or triggered by events"
+    ],
+    "cta_text": "New automation",
+    "cta_first_seen": "00:01",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/github/automate-release-notes-1123269653856922.mp4"
+  },
+  "media/github/one-patch-every-repo-1029248403561261.mp4": {
+    "media_type": "video",
+    "summary": "This video advertisement for GitHub Copilot App demonstrates how a single prompt can scale changes across multiple repositories and software stacks.",
+    "opening_hook": "The video starts with the GitHub Copilot App title and the headline 'A single change, scaled across the stack.' while a mouse hovers over repository selection.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A clean interface showing GitHub Copilot prompt options, model selection, and repository selection dropdown.",
+        "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack.\nAsk anything, paste a URL, type / for commands, # for issues & for sessions...",
+        "audio_or_voiceover": "Upbeat electronic music plays throughout the video."
+      },
+      {
+        "timestamp": "00:03–00:07",
+        "visual": "The user selects multiple repositories (release-dashboard and release-api) and enters a prompt to add saved views to the release dashboard.",
+        "on_screen_text": "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land the updates in both repos.",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:07–00:11",
+        "visual": "The interface zooms out and shows the orchestrator progress, coordinating feature changes across both repositories simultaneously.",
+        "on_screen_text": "Saved dashboard views\nUncork state\nCoordinate the feature across both repositories and start a separate implementation session for each one.",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:11–00:15",
+        "visual": "Code changes and git diffs are displayed across saved views UI and saved views API files, ready for review and pull request creation.",
+        "on_screen_text": "Saved views UI\nSaved views API\nCreate PR\nAdded authenticated APIs to create, list, rename, and delete saved views...",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "A single change, scaled across the stack",
+      "Orchestrate session on the selected repositories"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No explicit call-to-action or link to download/try the app at the end of the video"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/github/one-patch-every-repo-1029248403561261.mp4"
+  },
+  "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement featuring various mint-flavored beverages with holiday-themed decorations and cookies on a light blue background.",
+    "visual_elements": [
+      "Mint-flavored beverages in glasses",
+      "Crumbled cookies/oreo topping",
+      "Boba pearls in one glass",
+      "Chocolate cookies (Oreos)",
+      "Red folded paper Christmas tree",
+      "Red and blue Christmas ornaments",
+      "Mint leaves",
+      "Red ribbon"
+    ],
+    "on_screen_text": [
+      "Mint"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Text is handwritten style, making it slightly stylized but generally readable"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+  },
+  "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement showcasing a device screen displaying a chat message that reads \"You're glowing\" alongside a glowing light source.",
+    "visual_elements": [
+      "Device screen",
+      "Glowing light source",
+      "WhatsApp message bubble overlay"
+    ],
+    "on_screen_text": [
+      "You're glowing",
+      "1001 AM"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "The timestamp has a missing colon ('1001 AM' instead of '10:01 AM')."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg"
+  },
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+    "media_type": "video",
+    "summary": "A fast-paced promotional advertisement showcasing various individuals on a subway enjoying and showing off the new Hershey's Creme Bars.",
+    "opening_hook": "A blonde woman holding and biting into a Hershey's chocolate bar on a moving subway.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A blonde woman wearing glasses and a yellow top holding a Hershey's bar and taking a bite inside a subway car.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat electronic dance music with lyrics about chocolate."
+      },
+      {
+        "timestamp": "00:03–00:06",
+        "visual": "A woman dancing energetically inside a subway carriage holding onto a pole, followed by another woman in a black leather jacket dancing.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat electronic dance music continues."
+      },
+      {
+        "timestamp": "00:06–00:09",
+        "visual": "A man on the subway holding up a Hershey's bar and pointing upward, followed by a woman spinning around on a subway platform.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat electronic dance music continues."
+      },
+      {
+        "timestamp": "00:09–00:12",
+        "visual": "A woman with long dark hair and a leather jacket posing on a subway platform next to train tracks.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat electronic dance music continues."
+      },
+      {
+        "timestamp": "00:12–00:15",
+        "visual": "Two hands holding up two different Hershey's Creme bars against a blurred subway background.",
+        "on_screen_text": "NEW HERSHEY'S Creme Bars",
+        "audio_or_voiceover": "Music resolves and fades out."
+      }
+    ],
+    "offer_or_claims": [
+      "New Hershey's Creme Bars"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Fast transitions and cuts make text and product details hard to absorb.",
+      "No explicit call to action or purchase instructions provided."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+  },
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+    "media_type": "video",
+    "summary": "A promotional video introducing new Hershey's creme bars, featuring close-ups of the packaging and women dancing on a subway train.",
+    "opening_hook": "A hand holds up a new Hershey's Salted Caramel Creme bar inside a subway car.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:01",
+        "visual": "Hand holding a Hershey's Salted Caramel Creme bar on a subway train",
+        "on_screen_text": "HERSHEY'S SALTED CARAMEL CREME",
+        "audio_or_voiceover": "New Hershey's Salted Caramel"
+      },
+      {
+        "timestamp": "00:01–00:02",
+        "visual": "Hand transitions to holding a Hershey's Affogato bar",
+        "on_screen_text": "HERSHEY'S Affogato KING SIZE",
+        "audio_or_voiceover": "and Affogato creme bars."
+      },
+      {
+        "timestamp": "00:02–00:03",
+        "visual": "Hand points upward with the Affogato bar",
+        "on_screen_text": null,
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:03–00:05",
+        "visual": "Group of women dancing and celebrating inside a moving subway train",
+        "on_screen_text": "NEW HERSHEY'S Creme Bars",
+        "audio_or_voiceover": "I love you, you love me, it's Hershey's!"
+      }
+    ],
+    "offer_or_claims": [
+      "New Hershey's Salted Caramel Creme bars",
+      "New Hershey's Affogato creme bars"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+  },
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "media_type": "image",
+    "summary": "An IKEA advertisement showing a woman holding a power drill with a child playing nearby, emphasizing home safety through anchoring furniture.",
+    "visual_elements": [
+      "Woman with crossed arms holding a power drill",
+      "Child playing with wooden blocks on the floor",
+      "White chest of drawers in the background with a lamp on top",
+      "Solid grey background wall"
+    ],
+    "on_screen_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "offer_or_claims": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+  },
+  "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+    "media_type": "image",
+    "summary": "An IKEA safety advertisement showing a woman gesturing toward a tipping white dresser with open drawers, demonstrating the hazard of unanchored furniture.",
+    "visual_elements": [
+      "Woman wearing red cardigan and patterned shirt",
+      "White dresser/chest of drawers tipping forward with open drawers",
+      "Stuffed animal and items on top and inside the dresser",
+      "Lamp, picture frame, and decor on the dresser",
+      "Neutral gray background"
+    ],
+    "on_screen_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "offer_or_claims": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Text overlays the plain background area but is clear"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+  },
+  "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+    "media_type": "image",
+    "summary": "An IKEA safety advertisement showing a woman gesturing toward a tipping white dresser with open drawers, demonstrating the hazard of unanchored furniture.",
+    "visual_elements": [
+      "woman pointing at a tipping dresser",
+      "white chest of drawers with open drawers",
+      "stuffed toy and household decor items on top of the dresser",
+      "grey background studio setting"
+    ],
+    "on_screen_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "offer_or_claims": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+  },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement featuring a woman gesturing towards a white chest of drawers with several open drawers containing items and a plush toy, illustrating stability or furniture tipping hazards.",
+    "visual_elements": [
+      "Woman wearing a red cardigan and floral top",
+      "White chest of drawers with open drawers",
+      "Plush dog toy on the top open drawer",
+      "Lamp, picture frame, and decorative items on top of the dresser",
+      "Grey studio background"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Dresser drawers are open unevenly with heavy items on top, illustrating a potential tip-over hazard which could be perceived negatively or dangerously if not contextualized with safety anchoring instructions."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+  },
+  "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+    "media_type": "video",
+    "summary": "Two sisters travel together to Salt Lake City for a 5k run and a music festival, showcasing JBL Soundgear Clips throughout their trip.",
+    "opening_hook": "A woman jumps happily in an airport setting while talking about traveling with her sister.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "Woman jumping at the airport and hugging her sister",
+        "on_screen_text": "Being a long distance sister is not for the weak",
+        "audio_or_voiceover": "Being a long distance sister is not for the weak, it should actually be illegal so I will ask her to do the most random things with me"
+      },
+      {
+        "timestamp": "00:02–00:05",
+        "visual": "Car ride, packing bags, and traveling in a plane",
+        "on_screen_text": "actually be illegal ask her to do",
+        "audio_or_voiceover": "and you already know I'm bringing my JBL Soundgear Clips because road trip with the sister"
+      },
+      {
+        "timestamp": "00:05–00:09",
+        "visual": "Riding in taxi, restaurant scene, and getting hair styled",
+        "on_screen_text": "know I'm bringing with the sis time",
+        "audio_or_voiceover": "let's go to Salt Lake City and do a 5K and then let's go to a music festival after"
+      },
+      {
+        "timestamp": "00:09–00:13",
+        "visual": "Arriving at outdoor setup, running gear, and dancing at night festival",
+        "on_screen_text": "lets go to Salt Lake City music festival after",
+        "audio_or_voiceover": "And she was like okay. She also cooked with this hairstyle"
+      },
+      {
+        "timestamp": "00:13–00:18",
+        "visual": "Hotel room outfit prep and applying makeup/earbuds",
+        "on_screen_text": "She also cooked with this hairstyle stuff like this more?",
+        "audio_or_voiceover": "should I do stuff like this more? I feel like I'm so basic with my hair, but JBL actually had an activation at the festival"
+      },
+      {
+        "timestamp": "00:18–00:23",
+        "visual": "JBL iPad booth, custom charms box, and taking photos",
+        "on_screen_text": "TAP TO START which was so We literally just",
+        "audio_or_voiceover": "which was so much fun, we literally just played and quite literally danced the night away"
+      },
+      {
+        "timestamp": "00:23–00:28",
+        "visual": "Concert crowd dancing at night, morning preparation in hotel room",
+        "on_screen_text": "danced the night away And then the next day I was terrified",
+        "audio_or_voiceover": "which I feel like we both needed and then the next day it was the 5K, I was terrified"
+      },
+      {
+        "timestamp": "00:28–00:33",
+        "visual": "DJ at outdoor event, running on street with vests and earbuds",
+        "on_screen_text": "because my sister is really good and I'm definitely",
+        "audio_or_voiceover": "because my sister is like really good at running and I'm definitely a beginner, but we were able to talk and listen to our music"
+      },
+      {
+        "timestamp": "00:33–00:38",
+        "visual": "Finish line high fives, sorting JBL charms, and post-run celebration",
+        "on_screen_text": "open sound technology on these Soundgear Clips I'm obsessed with them",
+        "audio_or_voiceover": "because of the open sound technology on these Soundgear Clips, which is why I'm obsessed with them. And then sadly it was time to say goodbye"
+      },
+      {
+        "timestamp": "00:38–00:42",
+        "visual": "Airport departure, hugging goodbye, walking with luggage",
+        "on_screen_text": "it was time My fiance picked the airport I'm just grateful I have a yes sister",
+        "audio_or_voiceover": "my fiancé picked me up from the airport. But yeah, I'm just grateful I have a yes sister."
+      }
+    ],
+    "offer_or_claims": [
+      "Open sound technology on Soundgear Clips allows listening to music while talking"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Late or missing clear call-to-action",
+      "Rapid text overlays and fast cuts may make it difficult to follow details"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+  },
+  "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+    "media_type": "video",
+    "summary": "Two sisters travel to Salt Lake City to do a 5K run together, showcasing JBL Soundgear Clips throughout their training and race day experience.",
+    "opening_hook": "A woman speaks to the camera in workout gear on a sunny residential street with dynamic motion text overlays.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A woman running on a sunny suburban street talking to the camera",
+        "on_screen_text": "Signed up for a 5K with my runner sister… accidentally joined training camp",
+        "audio_or_voiceover": "Wasting a lot of energy going like this. Tighten your core, shoulders back, keep your arms close to you."
+      },
+      {
+        "timestamp": "00:03–00:11",
+        "visual": "Two sisters in a hotel room talking and gesturing to the camera",
+        "on_screen_text": null,
+        "audio_or_voiceover": "That y'all said, we're in Salt Lake City. We're about to do a 5K. I brought my sister. She's queen of running. I don't know about queen of running..."
+      },
+      {
+        "timestamp": "00:11–00:15",
+        "visual": "One sister in the hotel room getting her running gear and sunglasses on",
+        "on_screen_text": "…her two seconds later",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:15–00:23",
+        "visual": "Both sisters holding their JBL earbuds cases and talking in the hotel room",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Pray for us. Okay, Sass. I made sure to bring my JBL Soundgear clips because I want to be able to yap, sing."
+      },
+      {
+        "timestamp": "00:23–00:25",
+        "visual": "A DJ working a sound mixer at an outdoor event with JBL branding",
+        "on_screen_text": null,
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:25–00:29",
+        "visual": "The sisters running together on the street with mountains in the background",
+        "on_screen_text": null,
+        "audio_or_voiceover": "We live hours away from each other now, so it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard."
+      },
+      {
+        "timestamp": "00:29–00:36",
+        "visual": "Footage of the large group running, a dog running with runners, and streetside views",
+        "on_screen_text": null,
+        "audio_or_voiceover": "But we pushed through, and I love the open sound technology that they have on these. And just that I could listen to my music, but hear everything around me because..."
+      },
+      {
+        "timestamp": "00:36–00:43",
+        "visual": "Running clips, dog walking by, sisters high-fiving during the 5K",
+        "on_screen_text": null,
+        "audio_or_voiceover": "My favorite thing about running clubs is just the energy. Everyone's rooting each other on. My favorite thing about having a big sister is just she pushes me to always try my best."
+      },
+      {
+        "timestamp": "00:43–00:48",
+        "visual": "Crowd at the post-race event, DJ booth, JBL booth, and sisters celebrating",
+        "on_screen_text": null,
+        "audio_or_voiceover": "And just to have fun at the end of the day. So thanks Mom for a built-in bestie."
+      },
+      {
+        "timestamp": "00:48–00:53",
+        "visual": "JBL activation table with custom keychains and the sisters admiring their souvenirs",
+        "on_screen_text": null,
+        "audio_or_voiceover": "We stopped by the JBL activation at the end and made these cute little keychains. Oh wow, we had so much freaking fun."
+      }
+    ],
+    "offer_or_claims": [
+      "Open sound technology allowing users to listen to music while hearing surroundings"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Late CTA",
+      "No direct purchase or product call-to-action included"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+  },
+  "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for Lindt featuring a decorated Christmas tree with wrapped gifts underneath, in front of a red background.",
+    "visual_elements": [
+      "Christmas tree with ornaments and star on top",
+      "Red ribbon wrapped around the tree with Lindt branding",
+      "Lindt logo in gold cursive at the top",
+      "Gold crest logo to the right of the Lindt logo",
+      "Wrapped Christmas gifts in green and red with red ribbons at the base of the tree",
+      "Red curtain on the left",
+      "Red paneled wall on the right"
+    ],
+    "on_screen_text": [
+      "Lindt",
+      "Chocolate Gifts",
+      "Delivered",
+      "to your Door"
+    ],
+    "offer_or_claims": [
+      "Chocolate Gifts Delivered to your Door"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Gold text over a complex tree background can occasionally reduce readability depending on display conditions"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+  },
+  "media/linkedin/designed-to-work-1117316390974202.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for LinkedIn featuring a man lounging in a unique green chair with a laptop, displaying the text 'Cut the bull$pend.'",
+    "visual_elements": [
+      "Man reclining in an oversized, curved green lounge chair",
+      "Man wearing a red sweater, blue shirt, and dark trousers",
+      "Laptop held open on the man's lap",
+      "Office or modern workspace setting in the background",
+      "LinkedIn logo at the bottom left"
+    ],
+    "on_screen_text": [
+      "Cut the bull$pend.",
+      "Linked in"
+    ],
+    "offer_or_claims": [
+      "Cut the bull$pend."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/linkedin/designed-to-work-1117316390974202.jpg"
+  },
+  "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for LinkedIn featuring a woman looking confusedly at smoke or steam rising from a coffee setup on a desk, with the bold headline 'Cut the bull$pend.'.",
+    "visual_elements": [
+      "Woman wearing a rust-colored top and layered necklaces",
+      "White coffee mug held by the woman",
+      "Wooden tray with coffee beans and a glass flask emitting steam",
+      "Office background with other people and modern interior lighting",
+      "LinkedIn logo"
+    ],
+    "on_screen_text": [
+      "Cut the bull$pend.",
+      "Linked in"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "The dollar sign replacing the 's' in 'bull$pend' makes the play on words slightly complex to read at a glance",
+      "White text overlay partially blends with the rising steam behind it"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+  },
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+    "media_type": "video",
+    "summary": "This advertisement for Lovable demonstrates how to replace chaotic group chat shift scheduling with a clean, shared shift schedule and attendance tracker.",
+    "opening_hook": "A group chat notification shows staff members trying to swap and sort shifts, followed by a typing prompt to create a shared schedule.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A chat interface showing messages about shift swaps over a gradient background.",
+        "on_screen_text": "Still sorting shifts in the group chat? Anyone take my Thu close? Running 10 late Off Fri-Mon?",
+        "audio_or_voiceover": "Playful background music plays throughout."
+      },
+      {
+        "timestamp": "00:03–00:05",
+        "visual": "A prompt box typing out a request to create a shared shift schedule.",
+        "on_screen_text": "Create a shared shift schedule with attendance and leave",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:05–00:10",
+        "visual": "The Lovable app interface loading a clean weekly schedule for 'Damson & Rye Shifts' with crew availability and time-off requests.",
+        "on_screen_text": "Damson & Rye Shifts This week Thu 12 Today Fri 13 Sat 14 Sun 15 Maya Chen Leo Ramos Sam Whitfield Priya Nair Today 2 of 2 in Time off 1 request",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:10–00:12",
+        "visual": "The same app interface with a title overlay emphasizing teamwork.",
+        "on_screen_text": "One schedule the whole team can see",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:12–00:14",
+        "visual": "Final brand logo screen on a black background.",
+        "on_screen_text": "Build what you need with Lovable",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "One schedule the whole team can see"
+    ],
+    "cta_text": "Build what you need with Lovable",
+    "cta_first_seen": "00:12",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+  },
+  "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
+    "media_type": "video",
+    "summary": "A creator demonstrates how to build an AI salon booking assistant app on Lovable to handle customer queries and deposits outside of working hours.",
+    "opening_hook": "A creator talks directly to the camera explaining that half of salon clients try to book after hours.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:04",
+        "visual": "A young man talking directly to the camera in a room.",
+        "on_screen_text": "if you run a salon half of your clients book appointments after you've closed.",
+        "audio_or_voiceover": "If you run a salon, half of your clients are trying to book appointments after you've closed."
+      },
+      {
+        "timestamp": "00:04–00:07",
+        "visual": "The creator speaking to the camera.",
+        "on_screen_text": "and by morning they've already booked somewhere else.",
+        "audio_or_voiceover": "And by morning, they've already booked somewhere else."
+      },
+      {
+        "timestamp": "00:07–00:09",
+        "visual": "Laptop screen showing a hair studio website with a booking assistant widget.",
+        "on_screen_text": "So I built this on Lovable.",
+        "audio_or_voiceover": "So I built this on Lovable."
+      },
+      {
+        "timestamp": "00:09–00:13",
+        "visual": "A pointer points at prompt text on the laptop screen.",
+        "on_screen_text": "I asked it to build a booking assistant",
+        "audio_or_voiceover": "I asked it to build a booking assistant that answers customers, checks availability, and takes deposits."
+      },
+      {
+        "timestamp": "00:13–00:17",
+        "visual": "Laptop screen showing website details and code editor.",
+        "on_screen_text": "And I didn't set anything up for the AI part, I just asked for it.",
+        "audio_or_voiceover": "And I didn't set anything up for the AI part, I just asked for it."
+      },
+      {
+        "timestamp": "00:17–00:23",
+        "visual": "Creator holding a red smartphone.",
+        "on_screen_text": "Now I'll be the customer. “Hi, how much is a balayage and do you have anything for Thursday?”",
+        "audio_or_voiceover": "Now I'll be the customer. \"Hi, how much is a balayage and do you have anything for Thursday?\""
+      },
+      {
+        "timestamp": "00:23–00:28",
+        "visual": "Laptop screen showing the AI chat assistant responding and generating a deposit link.",
+        "on_screen_text": "It clearly understood my voice note, answered with prices, and sent a deposit link.",
+        "audio_or_voiceover": "It clearly understood my voice note, answered with prices, and found a slot and sent the deposit link."
+      },
+      {
+        "timestamp": "00:28–00:30",
+        "visual": "Laptop screen displaying the booking added to the calendar.",
+        "on_screen_text": "And I just wake up to the booking.",
+        "audio_or_voiceover": "And I just wake up to the booking."
+      },
+      {
+        "timestamp": "00:30–00:34",
+        "visual": "Creator holding the phone and pointing downward.",
+        "on_screen_text": "Your phone should not be your receptionist, build one on Lovable. The links down below.",
+        "audio_or_voiceover": "Your phone should not be your receptionist. Build one on Lovable. The links down below."
+      }
+    ],
+    "offer_or_claims": [
+      "Women's cut £45",
+      "Men's cut £25",
+      "Full colour from £85"
+    ],
+    "cta_text": "build one on Lovable. The links down below.",
+    "cta_first_seen": "00:31",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+  },
+  "media/meesho/first-order-offer-953573607005202.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement image displaying a traditional Indian kid's ethnic wear set consisting of a red blouse, a white lehenga with a golden and red border, and a matching dupatta.",
+    "visual_elements": [
+      "Red blouse with gold embroidery",
+      "White lehenga with a wide gold and red border and drawstrings with tassels",
+      "White dupatta with a gold border folded neatly"
+    ],
+    "on_screen_text": [
+      "s-10022669"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Product code text is slightly small and placed in the corner"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/meesho/first-order-offer-953573607005202.jpg"
+  },
+  "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement image displaying a cluster of metallic gold and purple balloons.",
+    "visual_elements": [
+      "metallic purple balloons",
+      "metallic gold balloons"
+    ],
+    "on_screen_text": [
+      "S-100891401"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Product code text is slightly cropped or partially obscured at the bottom left."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+  },
+  "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+    "media_type": "image",
+    "summary": "A New Balance promotional advertisement displaying shopping bags and offering up to 40% off select styles.",
+    "visual_elements": [
+      "New Balance logo at the top",
+      "Small white shopping bag on the left with red tissue paper and red New Balance branding",
+      "Medium red shopping bag in the middle with white tissue paper and white New Balance branding",
+      "Large grey shopping bag on the right with white tissue paper and white New Balance branding",
+      "Neutral beige background"
+    ],
+    "on_screen_text": [
+      "Up to 40% off select styles",
+      "new balance",
+      "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+    ],
+    "offer_or_claims": [
+      "Up to 40% off select styles",
+      "Valid November 19, 2026 through December 28, 2026"
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [
+      "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026.",
+      "Exclusions apply.",
+      "Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+    ],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "media_type": "image",
+    "summary": "A studio product shot of a white and navy blue Nike sneaker shown from the side.",
+    "visual_elements": [
+      "White sneaker",
+      "Navy blue Nike swoosh logo",
+      "AIR text on the heel midsole",
+      "Plain white background",
+      "Drop shadow under the shoe"
+    ],
+    "on_screen_text": [
+      "AIR"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "media_type": "image",
+    "summary": "A studio shot of a single all-black Nike sneaker displayed against a plain white background.",
+    "visual_elements": [
+      "All-black Nike athletic shoe",
+      "Plain white background",
+      "Side profile view of the shoe showing midsole, outsole, laces, and swoosh logo"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/nike/air-monarch-work-3422506447952881.jpg"
+  },
+  "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+    "media_type": "image",
+    "summary": "A close-up advertisement shot of a woman with braided red hair interacting with NVIDIA server hardware inside a data center.",
+    "visual_elements": [
+      "woman with long braided red hair",
+      "black long-sleeve shirt",
+      "NVIDIA server racks and hardware",
+      "hands of the person opening or adjusting server panels",
+      "data center environment"
+    ],
+    "on_screen_text": [
+      "NVIDIA"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "The text 'NVIDIA' is partially obscured vertically along the bezel of the server unit, which could be more prominent."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+  },
+  "media/nvidia/ai-factory-roi-1124811817134233.jpg": {
+    "media_type": "image",
+    "summary": "An interior shot of a high-tech server room with rows of server racks, specialized hardware units, and a grated floor.",
+    "visual_elements": [
+      "server racks",
+      "specialized golden-brown hardware units installed in the racks",
+      "grated flooring",
+      "overhead lighting fixtures running down the aisle",
+      "glass doors at the end of the server aisle"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement by Postman promoting a guide on platform engineering for financial services to manage API sprawl.",
+    "visual_elements": [
+      "Postman logo",
+      "Product guide book cover illustrating API management concepts, a bank building icon, hexagons, and a Postman avatar platform",
+      "Orange gradient background",
+      "Orange CTA button"
+    ],
+    "on_screen_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Read the guide",
+      "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+    ],
+    "offer_or_claims": [
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint."
+    ],
+    "cta_text": "Read the guide",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement by Postman promoting a guide titled 'API Platform Engineering: From API Sprawl to Governed by Default'.",
+    "visual_elements": [
+      "Postman logo in top left",
+      "Illustration of a guide cover showing platform engineering and API sprawl concepts",
+      "Orange call-to-action button"
+    ],
+    "on_screen_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Read the guide",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default"
+    ],
+    "offer_or_claims": [
+      "A faster way to tame API sprawl"
+    ],
+    "cta_text": "Read the guide",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/postman/api-platform-guide-908447204974668.jpg"
+  },
+  "media/puma/app-early-access-1829335934289583.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement featuring two models styled in PUMA apparel and footwear inside a retro-themed room with a boombox and cart.",
+    "visual_elements": [
+      "PUMA logo in the top left corner",
+      "Male model sitting on a speaker wearing a track jacket, track pants, baseball cap, and red shoes",
+      "Female model standing in the background wearing a patterned top, red plaid skirt, and red shoes",
+      "Boombox on a wooden bench",
+      "Metal utility cart with a fan on top",
+      "Posters and artwork on the wall"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/puma/app-early-access-1829335934289583.jpg"
+  },
+  "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+    "media_type": "image",
+    "summary": "A woman leans against a white block in a purple-lit studio while holding and looking at a smartphone, with the PUMA logo visible in her jacket and the upper right corner.",
+    "visual_elements": [
+      "woman wearing black and white PUMA track jacket",
+      "holding smartphone in hands",
+      "white podium or block",
+      "purple and white studio lighting setup",
+      "PUMA logo on clothing",
+      "PUMA logo watermark in top right corner"
+    ],
+    "on_screen_text": [],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No clear call-to-action or product offering visible"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+  },
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for Ramp showcasing AI cost tracking capabilities, highlighting weekly spend, token consumption, and model-specific usage like Claude Opus 4.6.",
+    "visual_elements": [
+      "Ramp logo at the top left",
+      "Main white card showing '$884K spent this week' and a progress bar for 'Claude Opus 4.6' with '$598,400'",
+      "A smaller floating card showing 'Opus 4.6' and 'Highest spend'",
+      "Another floating card showing '984M' and 'Total tokens consumed'",
+      "Gradient green background"
+    ],
+    "on_screen_text": [
+      "ramp",
+      "AI costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available.",
+      "$884K spent this week",
+      "Claude Opus 4.6",
+      "$598,400",
+      "Opus 4.6",
+      "Highest spend",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "offer_or_claims": [
+      "See spend by team, project or key where available."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+  },
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for Ramp showcasing its AI spend tracking features, highlighting token spend insights and provider/model changes.",
+    "visual_elements": [
+      "Ramp logo",
+      "Soft green blurry background",
+      "Dashboard UI mockup representing AI token spend insights",
+      "Floating card showing Cursor spend ($1,090)",
+      "Floating card showing Output tokens (2.46B)",
+      "Overview metrics cards showing Total spend ($106K) and Price per million tokens ($9.51)"
+    ],
+    "on_screen_text": [
+      "ramp",
+      "AI spend changed. Know why.",
+      "Trace changes by provider and model.",
+      "Insights",
+      "AI token spend",
+      "Overview",
+      "Briefing",
+      "API keys",
+      "People",
+      "Total spend",
+      "$106K",
+      "+ 32%",
+      "Price per million tokens",
+      "$9.51",
+      "- 1.1%",
+      "Cursor",
+      "$1,090",
+      "2.46B",
+      "Output tokens"
+    ],
+    "offer_or_claims": [
+      "Trace changes by provider and model."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+  },
+  "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+    "media_type": "video",
+    "summary": "An animated holiday-themed Red Bull commercial shows reindeer and humans dancing cheerfully to Christmas music.",
+    "opening_hook": "Animated characters including reindeer and humans joyfully dance together under Christmas lights.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "Animated humans and reindeer wearing holiday accessories dancing together indoors.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat festive music with vocals singing about Christmas time."
+      },
+      {
+        "timestamp": "00:03–00:05",
+        "visual": "A reindeer pulls a sleigh holding two Red Bull cans, followed by the brand tagline.",
+        "on_screen_text": "Red Bull gives you wiiings.",
+        "audio_or_voiceover": "Red Bull gives you wiiings."
+      }
+    ],
+    "offer_or_claims": [
+      "Red Bull gives you wiiings."
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+  },
+  "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+    "media_type": "video",
+    "summary": "An animated Christmas-themed Red Bull commercial shows reindeer and people dancing and partying, ending with the Red Bull sled and tagline.",
+    "opening_hook": "An animated party scene featuring people with reindeer antlers and wings dancing with dancing reindeer under Christmas lights.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:01",
+        "visual": "Animated party with people dancing and reindeer dancing in Christmas attire.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat festive music playing."
+      },
+      {
+        "timestamp": "00:01–00:03",
+        "visual": "Scene shifts slightly showing people holding Red Bull cans while dancing with reindeer.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat festive music continuing."
+      },
+      {
+        "timestamp": "00:03–00:04",
+        "visual": "Close-up of a reindeer holding a Red Bull can from behind.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Upbeat festive music continuing."
+      },
+      {
+        "timestamp": "00:04–00:06",
+        "visual": "Red Bull Zero and The Pink Edition cans sitting in a tiny sled, with brand tagline below.",
+        "on_screen_text": "ZERO CALORIES\nRed Bull ZERO\nThe PINK EDITION SUGARFREE\nForest Fruits\nENERGY DRINK\nRed Bull gives you wiiings.",
+        "audio_or_voiceover": "Sound effect of reindeer jingle bells or sleigh sound."
+      }
+    ],
+    "offer_or_claims": [
+      "Red Bull gives you wiiings."
+    ],
+    "cta_text": "Red Bull gives you wiiings.",
+    "cta_first_seen": "00:04",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  },
+  "media/renault/discover-kangoo-28046608111677272.jpg": {
+    "media_type": "image",
+    "summary": "A clean automotive advertisement featuring a white Renault Kangoo Van against a minimalist gradient grey background with the Renault brand logo.",
+    "visual_elements": [
+      "White Renault Kangoo Van",
+      "Minimalist grey gradient background",
+      "Renault brand logo (diamond shape) at the bottom right"
+    ],
+    "on_screen_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO VAN"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/renault/discover-kangoo-28046608111677272.jpg"
+  },
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement featuring a white Renault Kangoo E-Tech Electric van parked on a street next to blue and green buildings.",
+    "visual_elements": [
+      "white Renault Kangoo E-Tech Electric van",
+      "blue brick building",
+      "green building",
+      "Renault diamond logo",
+      "paved street with sunlight and shadow"
+    ],
+    "on_screen_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "The lower portion of the image is heavily shadowed, making some parts of the pavement dark."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  },
+  "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+    "media_type": "video",
+    "summary": "A comedic Samsung commercial featuring a support group for Android users worried about being the green bubble, promoting Galaxy phones with RCS messaging.",
+    "opening_hook": "A therapist asks a group participant what's holding him back, while the Samsung presents logo appears.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:01",
+        "visual": "A therapist sitting in a chair, talking to a patient in a support group setting.",
+        "on_screen_text": "SAMSUNG presents",
+        "audio_or_voiceover": "What's holding you back?"
+      },
+      {
+        "timestamp": "00:01–00:03",
+        "visual": "Two men sitting on a blue sofa, one comforting the other.",
+        "on_screen_text": "witchers",
+        "audio_or_voiceover": "He's worried about being the green bubble guy."
+      },
+      {
+        "timestamp": "00:03–00:05",
+        "visual": "The therapist talking back to the group.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "No need to shame the green bubbles anymore."
+      },
+      {
+        "timestamp": "00:05–00:07",
+        "visual": "A man holding a Samsung phone explaining feature clarity.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Photos and videos, they're clear."
+      },
+      {
+        "timestamp": "00:07–00:10",
+        "visual": "Another man on the sofa giving a thumbs up while holding his phone.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Emoji reactions? The three little dots at the bottom of my text."
+      },
+      {
+        "timestamp": "00:10–00:12",
+        "visual": "The two men shaking hands in a bonding moment on the sofa.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Dot dot dot. Welcome to the team, buddy."
+      },
+      {
+        "timestamp": "00:12–00:14",
+        "visual": "The all-new Galaxy Z Fold8 Ultra and Fold8 phones showcased on a wooden surface.",
+        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "audio_or_voiceover": "Upgrade to a better phone. Keep the group chats."
+      },
+      {
+        "timestamp": "00:14–00:15",
+        "visual": "Black screen with the Samsung logo.",
+        "on_screen_text": "SAMSUNG",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Upgrade to a better phone, keep the group chats",
+      "Clear photos and videos",
+      "Emoji reactions and typing indicators (three little dots)"
+    ],
+    "cta_text": "Upgrade to a better phone? Keep the group chats.",
+    "cta_first_seen": "00:12",
+    "disclaimers_or_fine_print": [
+      "Availability of RCS and features may vary by device model, region and carrier.",
+      "All members of a group chat must have RCS enabled.",
+      "High-resolution transfers are limited to files of up to 100MB per transfer.",
+      "For Android, requires latest version of Google Messages.",
+      "For iPhone, requires iOS 18 or later with supported carrier.",
+      "Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images."
+    ],
+    "potential_issues": [
+      "Glitchy brand/title text overlay (\"witchers\") early on that looks unprofessional or hard to read.",
+      "Fine print disclaimer text at the bottom is very long and difficult to read.",
+      "Late product reveal at 00:12."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+  },
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+    "media_type": "video",
+    "summary": "This Samsung advertisement highlights the new Galaxy Z Fold8 Ultra and Fold8 featuring Quick Share compatibility with AirDrop, allowing seamless sharing between devices.",
+    "opening_hook": "A woman on a blue couch asks if someone is afraid of switching phones while the 'SAMSUNG presents switchers' title appears.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:01",
+        "visual": "A woman with long curly hair sitting on a blue couch holding a phone, text overlay 'SAMSUNG presents switchers'.",
+        "on_screen_text": "SAMSUNG presents switchers",
+        "audio_or_voiceover": "You're afraid of switching your phone?"
+      },
+      {
+        "timestamp": "00:01–00:04",
+        "visual": "A man in a green shirt talking passionately while sitting next to the woman on the couch.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "It's hot in here. What's the deal?"
+      },
+      {
+        "timestamp": "00:04–00:07",
+        "visual": "A woman listening intently, then cuts to the man taking off his green shirt.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "I just want to be free to airdrop my friends. I want to be free to share my photos."
+      },
+      {
+        "timestamp": "00:07–00:10",
+        "visual": "Close-up of hands opening a foldable Samsung phone displaying Quick Share settings.",
+        "on_screen_text": "Quick Share",
+        "audio_or_voiceover": "But this has Quick Share, which is now compatible with AirDrop."
+      },
+      {
+        "timestamp": "00:10–00:12",
+        "visual": "The man sitting shirtless in a white tank top, smiling and saying he is ready.",
+        "on_screen_text": null,
+        "audio_or_voiceover": "Okay, I'm ready."
+      },
+      {
+        "timestamp": "00:12–00:14",
+        "visual": "Two Samsung Galaxy Z Fold phones displayed on a wooden table with text overlay.",
+        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+        "audio_or_voiceover": "Quick share with anyone. I just needed my shirt off."
+      },
+      {
+        "timestamp": "00:14–00:15",
+        "visual": "Samsung logo on a black screen.",
+        "on_screen_text": "SAMSUNG",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Quick Share is now compatible with AirDrop"
+    ],
+    "cta_text": null,
+    "cta_first_seen": null,
+    "disclaimers_or_fine_print": [
+      "Quick Share available between select Galaxy devices and compatible Apple devices, subject to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop is a registered trademark of Apple Inc."
+    ],
+    "potential_issues": [
+      "Fine print at the bottom during the Quick Share demo is small and fast."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+  },
+  "media/square/merchant-payment-setup-1430259711995845.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for Square featuring the headline 'Easy to set up. Ready to sell.' above a blurred action shot of a busy cafe counter with workers and a customer.",
+    "visual_elements": [
+      "Square logo icon",
+      "Blurry cafe interior background",
+      "Worker holding a package",
+      "Another worker behind the counter",
+      "Customer making a payment with a card",
+      "Point of sale hardware on the counter",
+      "Food in checkered paper wrappers"
+    ],
+    "on_screen_text": [
+      "Easy to set up.",
+      "Ready to sell."
+    ],
+    "offer_or_claims": [
+      "Easy to set up.",
+      "Ready to sell."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/square/merchant-payment-setup-1430259711995845.jpg"
+  },
+  "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for Square featuring a bartender/cashier interacting with customers at a bar counter using Square hardware.",
+    "visual_elements": [
+      "Square logo",
+      "Cashier with glasses smiling",
+      "Customers at a bar counter",
+      "Square Register hardware device",
+      "Bar setting with taps and glassware"
+    ],
+    "on_screen_text": [
+      "Square",
+      "Switch to Square and get paid faster."
+    ],
+    "offer_or_claims": [
+      "Switch to Square and get paid faster."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/square/stored-card-invoice-workflow-1035355455972728.jpg"
+  },
+  "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+    "media_type": "video",
+    "summary": "This Starbucks advertisement showcases ordering through the mobile app and highlights flexible payment options while earning rewards.",
+    "opening_hook": "A smartphone displays a Starbucks order review screen with two items and store pickup details against a festive background.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "A smartphone showing a Starbucks order review screen with drink items and pickup location.",
+        "on_screen_text": "STARBUCKS REWARDS\nOrder in the app",
+        "audio_or_voiceover": "Happy music"
+      },
+      {
+        "timestamp": "00:03–00:06",
+        "visual": "Three festive holiday drinks from Starbucks lined up on a reflective surface.",
+        "on_screen_text": "STARBUCKS REWARDS\nOrder in the app\n& pay your way",
+        "audio_or_voiceover": "Happy music"
+      },
+      {
+        "timestamp": "00:06–00:09",
+        "visual": "Two iced coffees and a snowman-shaped cookie on a silver tray with festive decorations.",
+        "on_screen_text": "STARBUCKS REWARDS\nPay with cash, card or the app\nWhatever you use,\nearn Rewards",
+        "audio_or_voiceover": "Happy music"
+      }
+    ],
+    "offer_or_claims": [
+      "Earn Rewards whatever payment method you use (cash, card, or app)"
+    ],
+    "cta_text": "Order in the app",
+    "cta_first_seen": "00:00",
+    "disclaimers_or_fine_print": [
+      "Must be a Starbucks Rewards member to earn benefits.",
+      "At participating stores.",
+      "Restrictions apply. See Starbucks.com/rewards/terms for program details."
+    ],
+    "potential_issues": [
+      "Small disclaimer text at the end requires careful attention to read."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "media_type": "video",
+    "summary": "This Starbucks Rewards vertical ad demonstrates how to order ahead and schedule pickups in the app for a quick coffee break.",
+    "opening_hook": "A woman smiling and holding out a Starbucks green drink in a cup while upbeat funky music plays.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:02",
+        "visual": "A smiling woman extending her hand with a Starbucks drink.",
+        "on_screen_text": "Coffee break? We've got you.",
+        "audio_or_voiceover": "[FUNKY MUSIC]"
+      },
+      {
+        "timestamp": "00:02–00:04",
+        "visual": "Close-up of hands using a mobile phone outdoors with keys in hand.",
+        "on_screen_text": "Order ahead in the app",
+        "audio_or_voiceover": "[FUNKY MUSIC]"
+      },
+      {
+        "timestamp": "00:04–00:07",
+        "visual": "Macro shot of coffee swirling with milk, showing pickup time selection interface.",
+        "on_screen_text": "Pick the time that works for you",
+        "audio_or_voiceover": "[FUNKY MUSIC]"
+      },
+      {
+        "timestamp": "00:07–00:09",
+        "visual": "Close-up of coffee surface continuing.",
+        "on_screen_text": "Download the app and join",
+        "audio_or_voiceover": "[FUNKY MUSIC]"
+      }
+    ],
+    "offer_or_claims": [
+      "Order ahead in the app",
+      "Pick the time that works for you"
+    ],
+    "cta_text": "Download the app and join",
+    "cta_first_seen": "00:08",
+    "disclaimers_or_fine_print": [
+      "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+    ],
+    "potential_issues": [
+      "Fine print at the bottom of screens is very small and fast-moving."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+  },
+  "media/stripe/get-paid-without-code-956203527035969.mp4": {
+    "media_type": "video",
+    "summary": "This Stripe advertisement demonstrates how quickly users can create payment links to sell products and services in minutes.",
+    "opening_hook": "A purple background with geometric circle outlines and white text stating \"Now that you can build faster\".",
+    "segments": [
+      {
+        "timestamp": "00:00–00:03",
+        "visual": "Purple background with concentric circle animations and text.",
+        "on_screen_text": "Now that you can build faster",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:03–00:06",
+        "visual": "Background shifts with a sliding white line and dot.",
+        "on_screen_text": "Launch sooner with Stripe",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:06–00:10",
+        "visual": "A cursor clicks a plus icon in a navigation bar and selects a menu option.",
+        "on_screen_text": "Invoice, Subscription, Payment link",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:10–00:14",
+        "visual": "A form appears to add a product (\"Lora.app\" at $15.00 USD).",
+        "on_screen_text": "Payment page, Product, Choose existing or add new, Lora.app $15.00 USD",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:14–00:16",
+        "visual": "A preview of the product link card with a \"Create link\" button.",
+        "on_screen_text": "Lora.app, $15.00, Buy, Create link",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:16–00:18",
+        "visual": "Chat bubbles showing a link being shared between users.",
+        "on_screen_text": "do we have a link to share?, here it is!, Lora.app https://buy.stripe.com/aF9UK",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:18–00:20",
+        "visual": "Stacked payment received notifications appear on a purple background.",
+        "on_screen_text": "Payment Received! now, Payment Received! 2 minutes ago",
+        "audio_or_voiceover": null
+      },
+      {
+        "timestamp": "00:20–00:25",
+        "visual": "Purple background with closing brand message.",
+        "on_screen_text": "Start selling in minutes with payment links, stripe, Get started today",
+        "audio_or_voiceover": null
+      }
+    ],
+    "offer_or_claims": [
+      "Start selling in minutes with payment links"
+    ],
+    "cta_text": "Get started today",
+    "cta_first_seen": "00:25",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/stripe/get-paid-without-code-956203527035969.mp4"
+  },
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+    "media_type": "video",
+    "summary": "A consultant reviews how Stripe's payment links and embedded checkout buttons simplified his invoicing and cross-border transactions across 12 countries.",
+    "opening_hook": "A creator wearing glasses and a cap speaks directly to the camera about testing consulting payment systems.",
+    "segments": [
+      {
+        "timestamp": "00:00–00:06",
+        "visual": "A man wearing glasses and a hat speaks directly to camera in a well-lit office.",
+        "on_screen_text": "TESTING SYSTEMS CONSULTING AND I FOUND SOMETHING HOW I",
+        "audio_or_voiceover": "I was testing countless payment systems for my consulting business, and I finally found something that actually changed how I work."
+      },
+      {
+        "timestamp": "00:06–00:13",
+        "visual": "Screen recording of Stripe dashboard creating a payment link for a consulting session.",
+        "on_screen_text": "STRIPE'S PAYMENT LINKS LIKE 30 SECONDS. CREATE PAID",
+        "audio_or_voiceover": "I use Stripe's payment links and it literally takes like 30 seconds. Simply create a link, send it to the client and get paid instantly."
+      },
+      {
+        "timestamp": "00:013–00:19",
+        "visual": "Demonstrating Stripe buy button embed code generation.",
+        "on_screen_text": "HERE'S EMBED ANYWHERE",
+        "audio_or_voiceover": "Here's the hidden feature I discovered: you can embed these payment links anywhere..."
+      },
+      {
+        "timestamp": "00:19–00:25",
+        "visual": "Examples shown on website, signature, mobile bio, and various payment methods like WeChat and Alipay.",
+        "on_screen_text": "WEBSITE SIGNATURE BIOS. PREFER LOCAL METHODS.",
+        "audio_or_voiceover": "...your website, email signature, or even social media bios. Clients can pay with whatever method they prefer—cards, wallets, or even local payment methods."
+      },
+      {
+        "timestamp": "00:25–00:32",
+        "visual": "Stripe analytics dashboard showing real-time revenue, volumes, and metrics.",
+        "on_screen_text": "SHOWS REAL-TIME PAID FROM COMPLIANCE STUFF IN.",
+        "audio_or_voiceover": "The dashboard shows everything in real time: who paid, when, from where. All the compliance and security stuff already built-in."
+      },
+      {
+        "timestamp": "00:32–00:45",
+        "visual": "Speaker talking to camera interspersed with Stripe logo at the end.",
+        "on_screen_text": "CHASING JUST 12 COUNTRIES SIMPLE EACH STILL MULTIPLE NEEDS STRIPE",
+        "audio_or_voiceover": "I went from chasing payments to just receiving them. Last quarter, I processed payments from 12 different countries—same simple workflow for each one. If you're still juggling multiple payment tools, you're making it harder than it needs to be. Check out Stripe."
+      }
+    ],
+    "offer_or_claims": [
+      "Takes like 30 seconds to create a link and get paid instantly",
+      "Processed payments from 12 different countries with the same simple workflow",
+      "Compliance and security built-in"
+    ],
+    "cta_text": "Check out Stripe",
+    "cta_first_seen": "00:44",
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "Late CTA"
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/stripe/share-a-payment-link-1683921193299585.mp4"
+  },
+  "media/target/airpods-max-product-still-1136690552479592.jpg": {
+    "media_type": "image",
+    "summary": "Product shot showcasing two white wireless earbuds, with one displaying the letter 'R' on its stem.",
+    "visual_elements": [
+      "white wireless earbuds",
+      "black acoustic mesh grilles",
+      "letter 'R' on the right earbud stem"
+    ],
+    "on_screen_text": [
+      "R"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [
+      "No branding, pricing, or call-to-action is present, limiting effectiveness as a direct ad without context."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/target/airpods-max-product-still-1136690552479592.jpg"
+  },
+  "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
+    "media_type": "image",
+    "summary": "An Apple AirPods Max 2 advertisement featuring multiple colorful headphones nested together on a plain background.",
+    "visual_elements": [
+      "Apple logo",
+      "AirPods Max 2 headphones in various nested colors (beige, orange, white, blue, dark grey/black, purple)",
+      "White background"
+    ],
+    "on_screen_text": [
+      "AirPods Max 2"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+  },
+  "media/target/apple-holiday-assortment-1332346628909092.jpg": {
+    "media_type": "image",
+    "summary": "Target advertisement showcasing a collection of Apple products including iPhones, an iPad with a keyboard case, and an AirTag against a minimalist backdrop.",
+    "visual_elements": [
+      "Three iPhones in different colored cases (orange/translucent, black, yellow)",
+      "An iPad attached to a white keyboard case",
+      "An Apple AirTag",
+      "Dark green background boxes for the iPad and AirTag",
+      "Light beige background for the overall ad"
+    ],
+    "on_screen_text": [
+      "Give the gift of whoa!"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+  },
+  "media/target/apple-watch-series-12-1413050974101019.jpg": {
+    "media_type": "image",
+    "summary": "An advertisement for the Apple Watch Series 12 highlighting its accurate heart rate sensing capabilities, featuring two watches against a light background.",
+    "visual_elements": [
+      "Red banner with 'New' at the top",
+      "Two brown Apple Watches with metallic mesh bands floating",
+      "One watch displays a heart rate screen showing 62 bpm",
+      "The other watch shows the green sensor lights on the back",
+      "Apple Watch Series 12 logo"
+    ],
+    "on_screen_text": [
+      "New",
+      "The most accurate heart rate sensing in a wearable.",
+      "WATCH SERIES 12",
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+    ],
+    "offer_or_claims": [
+      "The most accurate heart rate sensing in a wearable."
+    ],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+    ],
+    "potential_issues": [
+      "Future dates referenced (iOS 27, June 2026 study) indicate this is a speculative or future-dated concept ad."
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/target/apple-watch-series-12-1413050974101019.jpg"
+  },
+  "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+    "media_type": "image",
+    "summary": "A model is wearing a black Nike polo shirt against a plain white background.",
+    "visual_elements": [
+      "model",
+      "black polo shirt",
+      "white background",
+      "Nike logo on chest"
+    ],
+    "on_screen_text": [
+      "NIKE"
+    ],
+    "offer_or_claims": [],
+    "cta_text": null,
+    "disclaimers_or_fine_print": [],
+    "potential_issues": [],
+    "_model": "gemini-3.5-flash-lite",
+    "_file": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+  }
+}

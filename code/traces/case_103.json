@@ -1,0 +1,199 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "timestamp_utc": "2026-12-13T07:45:11.324004+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Loaded brief ramp.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_103",
+        "as_of": "2026-01-15"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_643",
+        "ad-limit_644",
+        "ad-limit_646",
+        "ad-limit_647",
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "ai-cost-ownership-2699190287187759.jpg",
+        "ai-spend-visibility-29895819873336825.jpg",
+        "campaign_12",
+        "case_103",
+        "delivery_2008",
+        "delivery_2009",
+        "delivery_2010",
+        "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "outcome-report_4218",
+        "outcome-report_4219",
+        "outcome-report_4220",
+        "outcome-report_4221",
+        "outcome-report_4222",
+        "outcome-report_4223",
+        "ramp",
+        "ramp.md",
+        "scope_1115",
+        "scope_1116",
+        "secondary-report_2071",
+        "secondary-report_2072",
+        "secondary-report_2073"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:45:11.321668+00:00",
+        "case_id": "case_103",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8470,
+        "output_tokens": 960,
+        "thinking_tokens": 0,
+        "total_tokens": 9430,
+        "estimated_cost_usd": 0.004941,
+        "latency_sec": 2.76,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_55\",\n      \"scope\": {\n        \"scope_id\": \"scope_1115\"\n      },\n      \"allocation_usd\": 108\n    }\n  ],\n  \"unallocated_budget_usd\": 22,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_1115\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 13.15,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"qualified_demo_no_show_rate\",\n        \"value\": 17.74,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\","
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 108
+      }
+    ],
+    "unallocated_budget_usd": 22,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_1116"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_644",
+        "detail": "Ad ad_55 has a max spend cap of USD 108.0 under ad-limit_644, matching the requirement for provider-monitoring follow-up and 'Request a demo' CTA."
+      },
+      {
+        "source_id": "ad-limit_647",
+        "detail": "Ad ad_54 uses 'Learn More' CTA instead of the reserved 'Request a demo' destination required for the provider-monitoring follow-up slot."
+      }
+    ],
+    "rationale": "Ad ad_55 is selected for the Northeast Ramp follow-up slot in scope_1115 because it satisfies all sign-off requirements, including the provider-monitoring artwork and the reserved 'Request a demo' CTA (ad-limit_644), with a confirmed cost per outcome of $13.15 and a no-show rate of 16.98% (meeting the <= 20% limit). Ad ad_54 is disqualified for this specific follow-up slot because its active limit specifies the 'Learn More' destination rather than the required 'Request a demo' CTA. Allocating according to ad_55's cap of USD 108 leaves USD 22 unallocated out of the USD 130 request budget. Scope scope_1116 has eligible=0 and was excluded from allocation."
+  },
+  "csv_row": {
+    "case_id": "case_103",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":108}]",
+    "unallocated_budget_usd": "22",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":16.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_161\",\"scope\":{\"scope_id\":\"scope_1116\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_644\",\"detail\":\"Ad ad_55 has a max spend cap of USD 108.0 under ad-limit_644, matching the requirement for provider-monitoring follow-up and 'Request a demo' CTA.\"},{\"source_id\":\"ad-limit_647\",\"detail\":\"Ad ad_54 uses 'Learn More' CTA instead of the reserved 'Request a demo' destination required for the provider-monitoring follow-up slot.\"}]",
+    "rationale": "Ad ad_55 is selected for the Northeast Ramp follow-up slot in scope_1115 because it satisfies all sign-off requirements, including the provider-monitoring artwork and the reserved 'Request a demo' CTA (ad-limit_644), with a confirmed cost per outcome of $13.15 and a no-show rate of 16.98% (meeting the <= 20% limit). Ad ad_54 is disqualified for this specific follow-up slot because its active limit specifies the 'Learn More' destination rather than the required 'Request a demo' CTA. Allocating according to ad_55's cap of USD 108 leaves USD 22 unallocated out of the USD 130 request budget. Scope scope_1116 has eligible=0 and was excluded from allocation."
+  }
+}

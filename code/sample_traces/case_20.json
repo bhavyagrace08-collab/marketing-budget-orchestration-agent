@@ -1,0 +1,647 @@
+{
+  "case_id": "case_20",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-27",
+  "timestamp_utc": "2026-12-12T18:42:19.022932+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Loaded brief flipkart.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_20",
+        "as_of": "2026-11-27"
+      },
+      "result_summary": "scopes=4, deliveries=20, outcomes=40, secondary=20, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "apparel-first-order-2747340085716616.jpg",
+        "campaign_19",
+        "case_20",
+        "delivery_317",
+        "delivery_318",
+        "delivery_319",
+        "delivery_320",
+        "delivery_321",
+        "delivery_322",
+        "delivery_323",
+        "delivery_324",
+        "delivery_325",
+        "delivery_326",
+        "delivery_327",
+        "delivery_328",
+        "delivery_329",
+        "delivery_330",
+        "delivery_331",
+        "delivery_332",
+        "delivery_333",
+        "delivery_334",
+        "delivery_335",
+        "delivery_336",
+        "first-order-offer-953573607005202.jpg",
+        "flipkart",
+        "flipkart.md",
+        "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "media/meesho/first-order-offer-953573607005202.jpg",
+        "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "outcome-report_633",
+        "outcome-report_634",
+        "outcome-report_635",
+        "outcome-report_636",
+        "outcome-report_637",
+        "outcome-report_638",
+        "outcome-report_639",
+        "outcome-report_640",
+        "outcome-report_641",
+        "outcome-report_642",
+        "outcome-report_643",
+        "outcome-report_644",
+        "outcome-report_645",
+        "outcome-report_646",
+        "outcome-report_647",
+        "outcome-report_648",
+        "outcome-report_649",
+        "outcome-report_650",
+        "outcome-report_651",
+        "outcome-report_652",
+        "outcome-report_653",
+        "outcome-report_654",
+        "outcome-report_655",
+        "outcome-report_656",
+        "outcome-report_657",
+        "outcome-report_658",
+        "outcome-report_659",
+        "outcome-report_660",
+        "outcome-report_661",
+        "outcome-report_662",
+        "outcome-report_663",
+        "outcome-report_664",
+        "outcome-report_665",
+        "outcome-report_666",
+        "outcome-report_667",
+        "outcome-report_668",
+        "outcome-report_669",
+        "outcome-report_670",
+        "outcome-report_671",
+        "outcome-report_672",
+        "pet-accessory-first-order-4829636330599991.jpg",
+        "returning-shopper-offer-1452758810354364.jpg",
+        "scope_09",
+        "scope_18",
+        "scope_34",
+        "scope_78",
+        "secondary-report_354",
+        "secondary-report_355",
+        "secondary-report_356",
+        "secondary-report_358",
+        "secondary-report_359",
+        "secondary-report_360",
+        "secondary-report_361",
+        "secondary-report_362",
+        "secondary-report_363",
+        "secondary-report_364",
+        "secondary-report_365",
+        "secondary-report_366",
+        "secondary-report_367",
+        "secondary-report_369",
+        "secondary-report_370",
+        "secondary-report_371",
+        "secondary-report_372",
+        "secondary-report_373",
+        "secondary-report_374",
+        "secondary-report_375"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Attached cached VLM analysis for 13/13 ads",
+      "ads_with_media_analysis": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:42:19.015857+00:00",
+        "case_id": "case_20",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 21593,
+        "output_tokens": 3769,
+        "thinking_tokens": 0,
+        "total_tokens": 25362,
+        "estimated_cost_usd": 0.0159,
+        "latency_sec": 7.46,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_87\",\n      \"scope\": {\n        \"scope_id\": \"scope_34\"\n      },\n      \"allocation_usd\": 94\n    },\n    {\n      \"ad_variant_id\": \"ad_87\",\n      \"scope\": {\n        \"scope_id\": \"scope_09\"\n      },\n      \"allocation_usd\": 74\n    }\n  ],\n  \"unallocated_budget_usd\": 23,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_09\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.5,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "allocation_usd": 94
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "allocation_usd": 74
+      }
+    ],
+    "unallocated_budget_usd": 23,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 19.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 17.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_355",
+        "detail": "ad_87 in scope_34 achieved a first delivery failure rate of 4.76%, satisfying the limit <= 11.0%."
+      },
+      {
+        "source_id": "secondary-report_366",
+        "detail": "ad_87 in scope_09 achieved a first delivery failure rate of 5.26%, satisfying the limit <= 11.0%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and critical allocation rules, budget is allocated to qualified pairs from best to worst based on cost_per_outcome. Scope_34 and scope_09 are eligible, while scope_18 and scope_78 are ineligible. Ad_87 in scope_34 and scope_09 are fully qualified, meeting both primary and secondary criteria with confirmed status and failure rates below the 11% threshold. They are allocated their maximum spend caps of USD 94 and USD 74 respectively. The remaining USD 23 of the total USD 191 budget is left unallocated because all higher-ranking qualified pair capacities are fully met."
+  },
+  "csv_row": {
+    "case_id": "case_20",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_34\"},\"allocation_usd\":94},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_09\"},\"allocation_usd\":74}]",
+    "unallocated_budget_usd": "23",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_18\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_78\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_18\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_78\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":3.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_18\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":20.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_78\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_89\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_89\",\"scope\":{\"scope_id\":\"scope_18\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_89\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_89\",\"scope\":{\"scope_id\":\"scope_78\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":18.42,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":19.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_18\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":17.86,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_78\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":3.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_355\",\"detail\":\"ad_87 in scope_34 achieved a first delivery failure rate of 4.76%, satisfying the limit <= 11.0%.\"},{\"source_id\":\"secondary-report_366\",\"detail\":\"ad_87 in scope_09 achieved a first delivery failure rate of 5.26%, satisfying the limit <= 11.0%.\"}]",
+    "rationale": "Following the deterministic budget baseline and critical allocation rules, budget is allocated to qualified pairs from best to worst based on cost_per_outcome. Scope_34 and scope_09 are eligible, while scope_18 and scope_78 are ineligible. Ad_87 in scope_34 and scope_09 are fully qualified, meeting both primary and secondary criteria with confirmed status and failure rates below the 11% threshold. They are allocated their maximum spend caps of USD 94 and USD 74 respectively. The remaining USD 23 of the total USD 191 budget is left unallocated because all higher-ranking qualified pair capacities are fully met."
+  }
+}

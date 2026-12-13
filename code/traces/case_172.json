@@ -1,0 +1,236 @@
+{
+  "case_id": "case_172",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "timestamp_utc": "2026-12-13T07:49:59.608570+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_172",
+        "as_of": "2026-04-22"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_88",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_172",
+        "delivery_932",
+        "delivery_933",
+        "delivery_934",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_1899",
+        "outcome-report_1900",
+        "outcome-report_1901",
+        "outcome-report_1902",
+        "outcome-report_1903",
+        "outcome-report_1904",
+        "outcome-report_1905",
+        "outcome-report_1906",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_406",
+        "scope_407",
+        "secondary-report_1001",
+        "secondary-report_1002",
+        "secondary-report_1003"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:49:59.605640+00:00",
+        "case_id": "case_172",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8158,
+        "output_tokens": 1131,
+        "thinking_tokens": 0,
+        "total_tokens": 9289,
+        "estimated_cost_usd": 0.005275,
+        "latency_sec": 3.77,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[1]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_76\",\n      \"scope\": {\n        \"scope_id\": \"scope_406\"\n      },\n      \"allocation_usd\": 77\n    }\n  ],\n  \"unallocated_budget_usd\": 78,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_406\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"dealer_no_show_rate\",\n        \"value\": 15.57,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[1]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_407"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 28.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "ad_copy",
+        "reference": "delivery_932 / outcome-report_1903",
+        "proposed_change": "Incorporate direct call-to-action language or fleet benefits similar to ad_76.",
+        "reason": "The current cohort for ad_75 has a settled count of zero confirmed outcomes, fulfilling the account note condition to recommend a follow-up creative test.",
+        "source_id": "outcome-report_1903"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_75",
+          "ad_168"
+        ],
+        "varied": [
+          "ad_copy and cta"
+        ],
+        "held_fixed": [
+          "scope_406",
+          "media asset"
+        ],
+        "decision_rule": "Test the revised creative against ad_75 to verify outcome generation once settled, maintaining a dealer no-show rate <= 18%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1903",
+        "detail": "Ad_75 has a settled count of zero confirmed outcomes for delivery_932."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad_76 in scope_406 achieved 44 confirmed outcomes at 12.11 USD cost per outcome, meeting all qualification criteria."
+      }
+    ],
+    "rationale": "We allocate 77 USD to ad_76 in scope_406 based on its strong performance (12.11 USD cost per outcome and confirmed secondary limit compliance). Ad_75 in scope_406 is excluded from immediate allocation due to a settled confirmed outcome count of zero. Scope_407 is ineligible. The remaining 78 USD of the 155 USD budget is unallocated. Per the account note, since ad_75's current cohort has a settled count of zero, a follow-up creative test is recommended."
+  },
+  "csv_row": {
+    "case_id": "case_172",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_406\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_407\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":28.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"ad_copy\",\"reference\":\"delivery_932 / outcome-report_1903\",\"proposed_change\":\"Incorporate direct call-to-action language or fleet benefits similar to ad_76.\",\"reason\":\"The current cohort for ad_75 has a settled count of zero confirmed outcomes, fulfilling the account note condition to recommend a follow-up creative test.\",\"source_id\":\"outcome-report_1903\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_75\",\"ad_168\"],\"varied\":[\"ad_copy and cta\"],\"held_fixed\":[\"scope_406\",\"media asset\"],\"decision_rule\":\"Test the revised creative against ad_75 to verify outcome generation once settled, maintaining a dealer no-show rate <= 18%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1903\",\"detail\":\"Ad_75 has a settled count of zero confirmed outcomes for delivery_932.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad_76 in scope_406 achieved 44 confirmed outcomes at 12.11 USD cost per outcome, meeting all qualification criteria.\"}]",
+    "rationale": "We allocate 77 USD to ad_76 in scope_406 based on its strong performance (12.11 USD cost per outcome and confirmed secondary limit compliance). Ad_75 in scope_406 is excluded from immediate allocation due to a settled confirmed outcome count of zero. Scope_407 is ineligible. The remaining 78 USD of the 155 USD budget is unallocated. Per the account note, since ad_75's current cohort has a settled count of zero, a follow-up creative test is recommended."
+  }
+}

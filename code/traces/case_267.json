@@ -1,0 +1,208 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "timestamp_utc": "2026-12-13T07:57:40.545969+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Loaded brief nvidia.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "ai-factory-build-1713723466935127.jpg",
+        "ai-factory-roi-1124811817134233.jpg",
+        "campaign_10",
+        "case_267",
+        "delivery_2119",
+        "delivery_2120",
+        "delivery_2121",
+        "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "nvidia",
+        "nvidia.md",
+        "outcome-report_4450",
+        "outcome-report_4451",
+        "outcome-report_4452",
+        "outcome-report_4453",
+        "outcome-report_4454",
+        "outcome-report_4455",
+        "scope_1194",
+        "scope_1195",
+        "secondary-report_2167",
+        "secondary-report_2168",
+        "secondary-report_2169"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:57:40.543769+00:00",
+        "case_id": "case_267",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6929,
+        "output_tokens": 1003,
+        "thinking_tokens": 0,
+        "total_tokens": 7932,
+        "estimated_cost_usd": 0.004586,
+        "latency_sec": 3.63,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_49', 'scope_1195')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_1194\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_1194\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.88,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_49', 'scope_1195')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_49",
+        "scope": {
+          "scope_id": "scope_195"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "proposed_change": "Ensure all shipped creative copies and landing placement review guidelines explicitly highlight cost and capacity messaging as required for placement approval.",
+        "reason": "Placement approval requires the shipped creative to use cost and capacity sizing guide messaging.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2167",
+        "detail": "Ad ad_46 in scope_1194 achieved a confirmed failed guide delivery rate of 5.0%, meeting the <=8.0% limit."
+      },
+      {
+        "source_id": "secondary-report_2168",
+        "detail": "Ad ad_47 in scope_1194 achieved a confirmed failed guide delivery rate of 6.12%, meeting the <=8.0% limit."
+      }
+    ],
+    "rationale": "Based on the deterministic budget baseline and evaluation rules, ad_46 in scope_1194 is fully qualified with a confirmed cost per outcome of $3.88 and a secondary failure rate of 5.0% (meeting the limit). The entire request budget of $120.00 is allocated to ad_46 under scope_1194 up to its scope and ad caps. Scope_1195 is ineligible (eligible = 0), so ad_49 is excluded from rollout. There is $0 unallocated budget remaining."
+  },
+  "csv_row": {
+    "case_id": "case_267",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_49\",\"scope\":{\"scope_id\":\"scope_195\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_47\",\"element\":\"ad_copy\",\"reference\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"proposed_change\":\"Ensure all shipped creative copies and landing placement review guidelines explicitly highlight cost and capacity messaging as required for placement approval.\",\"reason\":\"Placement approval requires the shipped creative to use cost and capacity sizing guide messaging.\",\"source_id\":\"ad_47\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2167\",\"detail\":\"Ad ad_46 in scope_1194 achieved a confirmed failed guide delivery rate of 5.0%, meeting the <=8.0% limit.\"},{\"source_id\":\"secondary-report_2168\",\"detail\":\"Ad ad_47 in scope_1194 achieved a confirmed failed guide delivery rate of 6.12%, meeting the <=8.0% limit.\"}]",
+    "rationale": "Based on the deterministic budget baseline and evaluation rules, ad_46 in scope_1194 is fully qualified with a confirmed cost per outcome of $3.88 and a secondary failure rate of 5.0% (meeting the limit). The entire request budget of $120.00 is allocated to ad_46 under scope_1194 up to its scope and ad caps. Scope_1195 is ineligible (eligible = 0), so ad_49 is excluded from rollout. There is $0 unallocated budget remaining."
+  }
+}

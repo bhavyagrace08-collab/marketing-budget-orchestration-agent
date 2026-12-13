@@ -1,0 +1,176 @@
+{
+  "case_id": "case_590",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "timestamp_utc": "2026-12-13T08:22:31.752716+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded brief linkedin.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_590",
+        "delivery_1290",
+        "delivery_1291",
+        "delivery_1292",
+        "designed-to-work-1117316390974202.jpg",
+        "linkedin",
+        "linkedin.md",
+        "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "outcome-report_2711",
+        "outcome-report_2712",
+        "outcome-report_2713",
+        "outcome-report_2714",
+        "outcome-report_2715",
+        "outcome-report_2716",
+        "scope_640",
+        "scope_641",
+        "secondary-report_1359",
+        "secondary-report_1360",
+        "secondary-report_1361",
+        "views-without-conversions-1132163459198338.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:22:31.750573+00:00",
+        "case_id": "case_590",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6769,
+        "output_tokens": 712,
+        "thinking_tokens": 0,
+        "total_tokens": 7481,
+        "estimated_cost_usd": 0.003811,
+        "latency_sec": 2.21,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_131', 'scope_641')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_640\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_640\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.96,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": 10.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_131', 'scope_641')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1359",
+        "detail": "Ad ad_131 in scope_640 achieved a first sandbox publish failure rate of 10.0%, meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1360",
+        "detail": "Ad ad_132 in scope_640 achieved a first sandbox publish failure rate of 8.0%, meeting the <= 10% limit."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and objective of cost_per_outcome minimization while respecting the secondary limit (first_sandbox_publish_failure_rate <= 10%), ad_131 in scope_640 is the top-ranked qualified pair with a lower cost per outcome ($4.96) compared to ad_132 ($6.62). Scope_641 is ineligible (eligible = 0). The entire $120 budget is allocated to ad_131 in scope_640 up to its maximum spend cap."
+  },
+  "csv_row": {
+    "case_id": "case_590",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_640\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1359\",\"detail\":\"Ad ad_131 in scope_640 achieved a first sandbox publish failure rate of 10.0%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_1360\",\"detail\":\"Ad ad_132 in scope_640 achieved a first sandbox publish failure rate of 8.0%, meeting the <= 10% limit.\"}]",
+    "rationale": "Following the deterministic baseline and objective of cost_per_outcome minimization while respecting the secondary limit (first_sandbox_publish_failure_rate <= 10%), ad_131 in scope_640 is the top-ranked qualified pair with a lower cost per outcome ($4.96) compared to ad_132 ($6.62). Scope_641 is ineligible (eligible = 0). The entire $120 budget is allocated to ad_131 in scope_640 up to its maximum spend cap."
+  }
+}

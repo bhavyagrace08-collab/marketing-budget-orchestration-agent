@@ -1,0 +1,226 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "timestamp_utc": "2026-12-13T08:25:49.262247+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_632",
+        "as_of": "2026-04-25"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_632",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_632",
+        "delivery_625",
+        "delivery_626",
+        "delivery_627",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_1305",
+        "outcome-report_1306",
+        "outcome-report_1307",
+        "outcome-report_1308",
+        "outcome-report_1309",
+        "outcome-report_1310",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_194",
+        "scope_195",
+        "secondary-report_718",
+        "secondary-report_719",
+        "secondary-report_720"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:25:49.259764+00:00",
+        "case_id": "case_632",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8917,
+        "output_tokens": 1112,
+        "thinking_tokens": 0,
+        "total_tokens": 10029,
+        "estimated_cost_usd": 0.005455,
+        "latency_sec": 3.92,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_168\",\n      \"scope\": {\n        \"scope_id\": \"scope_194\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_168\",\n      \"scope\": {\n        \"scope_id\": \"scope_194\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.44,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"dealer_no_show_rate\",\n        \"value\": 17.14,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_195"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_632",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_168) achieved 104 confirmed outcomes at $4.44 cost per outcome with a 17.14% dealer no-show rate (meeting the <=18% limit), outperforming Arm A (ad_75, control), which achieved 48 confirmed outcomes at $9.61 cost per outcome with a 16.67% dealer no-show rate."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_719",
+        "detail": "Ad 168 achieved a confirmed dealer no-show rate of 17.14% (72 no-shows out of 420 bookings), meeting the <=18% limit."
+      },
+      {
+        "source_id": "outcome-report_1308",
+        "detail": "Ad 168 delivered 104 attended eligible Kangoo E-Tech test drives in Greater London under delivery_626."
+      }
+    ],
+    "rationale": "Ad 168 in scope_194 is fully qualified, confirmed, and meets the secondary limit (dealer no-show rate of 17.14% <= 18%). It achieved a superior cost per outcome ($4.44) compared to control ad_75 ($9.61). Following deterministic baseline instructions and objective requirements, the entire budget of $155 is allocated to ad_168 in scope_194 up to its scope and ad caps. Scope_195 is ineligible. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_632",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_195\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad copy opening line\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm B (ad_168) achieved 104 confirmed outcomes at $4.44 cost per outcome with a 17.14% dealer no-show rate (meeting the <=18% limit), outperforming Arm A (ad_75, control), which achieved 48 confirmed outcomes at $9.61 cost per outcome with a 16.67% dealer no-show rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_719\",\"detail\":\"Ad 168 achieved a confirmed dealer no-show rate of 17.14% (72 no-shows out of 420 bookings), meeting the <=18% limit.\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"Ad 168 delivered 104 attended eligible Kangoo E-Tech test drives in Greater London under delivery_626.\"}]",
+    "rationale": "Ad 168 in scope_194 is fully qualified, confirmed, and meets the secondary limit (dealer no-show rate of 17.14% <= 18%). It achieved a superior cost per outcome ($4.44) compared to control ad_75 ($9.61). Following deterministic baseline instructions and objective requirements, the entire budget of $155 is allocated to ad_168 in scope_194 up to its scope and ad caps. Scope_195 is ineligible. No budget remains unallocated."
+  }
+}

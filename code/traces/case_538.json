@@ -1,0 +1,284 @@
+{
+  "case_id": "case_538",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "timestamp_utc": "2026-12-13T08:18:38.701657+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded brief cadbury.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "result_summary": "scopes=3, deliveries=6, outcomes=12, secondary=6, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "cadbury",
+        "cadbury.md",
+        "campaign_04",
+        "case_538",
+        "christmas-gifts-delivered-1155160400293009.jpg",
+        "delivery_1832",
+        "delivery_1833",
+        "delivery_1834",
+        "delivery_1835",
+        "delivery_1836",
+        "delivery_1837",
+        "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "outcome-report_3850",
+        "outcome-report_3851",
+        "outcome-report_3852",
+        "outcome-report_3853",
+        "outcome-report_3854",
+        "outcome-report_3855",
+        "outcome-report_3856",
+        "outcome-report_3857",
+        "outcome-report_3858",
+        "outcome-report_3859",
+        "outcome-report_3860",
+        "outcome-report_3861",
+        "scope_1000",
+        "scope_998",
+        "scope_999",
+        "secondary-report_1901",
+        "secondary-report_1902",
+        "secondary-report_1903",
+        "secondary-report_1904",
+        "secondary-report_1905",
+        "secondary-report_1906",
+        "secret-santa-jeff-15s-1869056634436699.mp4",
+        "secret-santa-jeff-6s-1654608049659933.mp4",
+        "secret-santa-shushing-santa-10s-4489686971290814.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:18:38.699091+00:00",
+        "case_id": "case_538",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 13027,
+        "output_tokens": 1499,
+        "thinking_tokens": 0,
+        "total_tokens": 14526,
+        "estimated_cost_usd": 0.007656,
+        "latency_sec": 4.84,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_999\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_998\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.93,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 4.92,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1000"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1000"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "disclaimers_or_fine_print",
+        "reference": "00:00–00:01",
+        "proposed_change": "Update fine print and promo end date from 20/12/2020 to 20/12/2026 to match the active campaign schedule.",
+        "reason": "Media analysis reveals an outdated year (2020) in the disclaimer text.",
+        "source_id": "delivery_1835"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1904",
+        "detail": "Ad ad_23 running in scope_999 achieved a confirmed cost per confirmed free-gift claim of USD 3.18 with a rejected eligible area claim rate of 3.51%, meeting the secondary limit <= 8%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and ranking by cost per outcome, ad_23 in scope_999 is the top qualified pair with the lowest cost per confirmed outcome (USD 3.18) and a secondary rejected claim rate of 3.51% (meeting the <= 8.0% limit). The entire available request budget of USD 135 is allocated to this pair, fully exhausting the scope's remaining max_spend_usd cap. All other scopes (such as scope_1000) or ineligible scopes (scope_998 max spend 0) received no new budget rollout. No unallocated budget remains."
+  },
+  "csv_row": {
+    "case_id": "case_538",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_998\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_999\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1000\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_998\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1000\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"disclaimers_or_fine_print\",\"reference\":\"00:00–00:01\",\"proposed_change\":\"Update fine print and promo end date from 20/12/2020 to 20/12/2026 to match the active campaign schedule.\",\"reason\":\"Media analysis reveals an outdated year (2020) in the disclaimer text.\",\"source_id\":\"delivery_1835\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1904\",\"detail\":\"Ad ad_23 running in scope_999 achieved a confirmed cost per confirmed free-gift claim of USD 3.18 with a rejected eligible area claim rate of 3.51%, meeting the secondary limit <= 8%.\"}]",
+    "rationale": "Following the deterministic budget baseline and ranking by cost per outcome, ad_23 in scope_999 is the top qualified pair with the lowest cost per confirmed outcome (USD 3.18) and a secondary rejected claim rate of 3.51% (meeting the <= 8.0% limit). The entire available request budget of USD 135 is allocated to this pair, fully exhausting the scope's remaining max_spend_usd cap. All other scopes (such as scope_1000) or ineligible scopes (scope_998 max spend 0) received no new budget rollout. No unallocated budget remains."
+  }
+}

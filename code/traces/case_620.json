@@ -1,0 +1,205 @@
+{
+  "case_id": "case_620",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "timestamp_utc": "2026-12-13T08:24:54.741338+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Loaded brief draftkings.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_620",
+        "as_of": "2026-09-16"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_473",
+        "ad-limit_474",
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66",
+        "battle-royale-app-1697032385453118.jpg",
+        "campaign_14",
+        "case_620",
+        "delivery_1942",
+        "delivery_1943",
+        "delivery_1944",
+        "draftkings",
+        "draftkings.md",
+        "football-season-app-1321092556798997.jpg",
+        "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "media/draftkings/football-season-app-1321092556798997.jpg",
+        "outcome-report_4081",
+        "outcome-report_4082",
+        "outcome-report_4083",
+        "outcome-report_4084",
+        "outcome-report_4085",
+        "outcome-report_4086",
+        "outcome-report_4087",
+        "scope_1068",
+        "scope_1069",
+        "secondary-report_2011",
+        "secondary-report_2012",
+        "secondary-report_2013"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_164",
+        "ad_165",
+        "ad_63",
+        "ad_64",
+        "ad_65",
+        "ad_66"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:24:54.739623+00:00",
+        "case_id": "case_620",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9189,
+        "output_tokens": 1006,
+        "thinking_tokens": 0,
+        "total_tokens": 10195,
+        "estimated_cost_usd": 0.005272,
+        "latency_sec": 2.98,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_64\",\n      \"scope\": {\n        \"scope_id\": \"scope_1068\"\n      },\n      \"allocation_usd\": 70\n    },\n    {\n      \"ad_variant_id\": \"ad_64\",\n      \"scope\": {\n        \"scope_id\": \"scope_1069\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 35,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_63\",\n      \"scope\": {\n        \"scope_id\": \"scope_1068\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.73,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1069"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1068"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1069"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2012",
+        "detail": "Ad ad_64 in scope_1068 achieved a confirmed install eligibility rejection rate of 2.61%, meeting the 5% limit."
+      },
+      {
+        "source_id": "secondary-report_2013",
+        "detail": "Ad ad_64 in scope_1069 achieved a confirmed install eligibility rejection rate of 1.89%, meeting the 5% limit."
+      }
+    ],
+    "rationale": "Ad variant ad_64 is the top-performing creative in scope_1068 with the lowest cost per outcome of $5.84 and meets the secondary rejection rate limit (2.61% <= 5%). It is funded to its full ad limit cap of $70. Ad_64 also qualifies in scope_1069 with a cost per outcome of $15.51 and meets its secondary limit (1.89% <= 5%), receiving its full cap of $35. Ad_63 in scope_1068 is ranked secondarily ($9.73 cost per outcome) but remains unallocated as the total request budget of $140 is fully exhausted across ad_64's qualified caps in scope_1068 and scope_1069 ($105 total allocated), leaving $35 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_620",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1068\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1069\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "35",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1068\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1068\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1069\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2012\",\"detail\":\"Ad ad_64 in scope_1068 achieved a confirmed install eligibility rejection rate of 2.61%, meeting the 5% limit.\"},{\"source_id\":\"secondary-report_2013\",\"detail\":\"Ad ad_64 in scope_1069 achieved a confirmed install eligibility rejection rate of 1.89%, meeting the 5% limit.\"}]",
+    "rationale": "Ad variant ad_64 is the top-performing creative in scope_1068 with the lowest cost per outcome of $5.84 and meets the secondary rejection rate limit (2.61% <= 5%). It is funded to its full ad limit cap of $70. Ad_64 also qualifies in scope_1069 with a cost per outcome of $15.51 and meets its secondary limit (1.89% <= 5%), receiving its full cap of $35. Ad_63 in scope_1068 is ranked secondarily ($9.73 cost per outcome) but remains unallocated as the total request budget of $140 is fully exhausted across ad_64's qualified caps in scope_1068 and scope_1069 ($105 total allocated), leaving $35 unallocated."
+  }
+}

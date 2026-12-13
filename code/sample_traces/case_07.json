@@ -1,0 +1,337 @@
+{
+  "case_id": "case_07",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-10",
+  "timestamp_utc": "2026-12-12T18:40:05.411667+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 2,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Loaded brief att.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_07",
+        "as_of": "2026-03-10"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=16",
+      "record_ids": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "att",
+        "att.md",
+        "bring-your-phone-still-1448495016928983.jpg",
+        "bring-your-phone-video-1001434886017838.mp4",
+        "campaign_06",
+        "case_07",
+        "delivery_101",
+        "delivery_102",
+        "delivery_103",
+        "delivery_104",
+        "delivery_105",
+        "delivery_106",
+        "delivery_107",
+        "delivery_108",
+        "delivery_109",
+        "delivery_110",
+        "delivery_111",
+        "delivery_112",
+        "delivery_113",
+        "delivery_114",
+        "delivery_115",
+        "delivery_116",
+        "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "outcome-report_201",
+        "outcome-report_202",
+        "outcome-report_203",
+        "outcome-report_204",
+        "outcome-report_205",
+        "outcome-report_206",
+        "outcome-report_207",
+        "outcome-report_208",
+        "outcome-report_209",
+        "outcome-report_210",
+        "outcome-report_211",
+        "outcome-report_212",
+        "outcome-report_213",
+        "outcome-report_214",
+        "outcome-report_215",
+        "outcome-report_216",
+        "outcome-report_217",
+        "outcome-report_218",
+        "outcome-report_219",
+        "outcome-report_220",
+        "outcome-report_221",
+        "outcome-report_222",
+        "outcome-report_223",
+        "outcome-report_224",
+        "outcome-report_225",
+        "outcome-report_226",
+        "outcome-report_227",
+        "outcome-report_228",
+        "outcome-report_229",
+        "outcome-report_230",
+        "outcome-report_231",
+        "outcome-report_232",
+        "scope_31",
+        "scope_48",
+        "scope_52",
+        "scope_92",
+        "secondary-report_112",
+        "secondary-report_113",
+        "secondary-report_114",
+        "secondary-report_116",
+        "secondary-report_117",
+        "secondary-report_118",
+        "secondary-report_119",
+        "secondary-report_120",
+        "secondary-report_121",
+        "secondary-report_122",
+        "secondary-report_123",
+        "secondary-report_125",
+        "secondary-report_126",
+        "secondary-report_127",
+        "secondary-report_128",
+        "secondary-report_129",
+        "video-segment_75",
+        "video-segment_76",
+        "video-segment_77",
+        "video-segment_78",
+        "video-segment_79",
+        "video-segment_80",
+        "video-segment_81",
+        "video-segment_82",
+        "video-segment_83",
+        "video-segment_84",
+        "video-segment_85",
+        "video-segment_86",
+        "video-segment_87",
+        "video-segment_88",
+        "video-segment_89",
+        "video-segment_90"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:40:02.894292+00:00",
+        "case_id": "case_07",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 21926,
+        "output_tokens": 901,
+        "thinking_tokens": 0,
+        "total_tokens": 22827,
+        "estimated_cost_usd": 0.00883,
+        "latency_sec": 2.94,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [
+        "evidence_refs[0]: requires non-empty string 'source_id' and 'detail'."
+      ],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_28', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_28', 'scope_52').",
+        "decision_metrics omitted ran pair ('ad_28', 'scope_92').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_48').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_52').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_92').",
+        "decision_metrics omitted ran pair ('ad_30', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_30', 'scope_48').",
+        "decision_metrics omitted ran pair ('ad_30', 'scope_52').",
+        "decision_metrics omitted ran pair ('ad_31', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_31', 'scope_48').",
+        "decision_metrics omitted ran pair ('ad_31', 'scope_52')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_31\",\n      \"scope\": {\n        \"scope_id\": \"scope_92\"\n      },\n      \"allocation_usd\": 65\n    },\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_48\"\n      },\n      \"allocation_usd\": 78\n    }\n  ],\n  \"unallocated_budget_usd\": 57,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_31\",\n      \"scope\": {\n        \"scope_id\": \"scope_92\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.08,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n     "
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:40:05.408233+00:00",
+        "case_id": "case_07",
+        "stage": "agent_attempt_2",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 22882,
+        "output_tokens": 901,
+        "thinking_tokens": 0,
+        "total_tokens": 23783,
+        "estimated_cost_usd": 0.009117,
+        "latency_sec": 2.51,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_28', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_28', 'scope_52').",
+        "decision_metrics omitted ran pair ('ad_28', 'scope_92').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_48').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_52').",
+        "decision_metrics omitted ran pair ('ad_29', 'scope_92').",
+        "decision_metrics omitted ran pair ('ad_30', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_30', 'scope_48').",
+        "decision_metrics omitted ran pair ('ad_30', 'scope_52').",
+        "decision_metrics omitted ran pair ('ad_31', 'scope_31').",
+        "decision_metrics omitted ran pair ('ad_31', 'scope_48').",
+        "decision_metrics omitted ran pair ('ad_31', 'scope_52')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_31\",\n      \"scope\": {\n        \"scope_id\": \"scope_92\"\n      },\n      \"allocation_usd\": 65\n    },\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_48\"\n      },\n      \"allocation_usd\": 78\n    }\n  ],\n  \"unallocated_budget_usd\": 57,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_31\",\n      \"scope\": {\n        \"scope_id\": \"scope_92\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.08,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_28', 'scope_31').",
+    "decision_metrics omitted ran pair ('ad_28', 'scope_52').",
+    "decision_metrics omitted ran pair ('ad_28', 'scope_92').",
+    "decision_metrics omitted ran pair ('ad_29', 'scope_31').",
+    "decision_metrics omitted ran pair ('ad_29', 'scope_48').",
+    "decision_metrics omitted ran pair ('ad_29', 'scope_52').",
+    "decision_metrics omitted ran pair ('ad_29', 'scope_92').",
+    "decision_metrics omitted ran pair ('ad_30', 'scope_31').",
+    "decision_metrics omitted ran pair ('ad_30', 'scope_48').",
+    "decision_metrics omitted ran pair ('ad_30', 'scope_52').",
+    "decision_metrics omitted ran pair ('ad_31', 'scope_31').",
+    "decision_metrics omitted ran pair ('ad_31', 'scope_48').",
+    "decision_metrics omitted ran pair ('ad_31', 'scope_52')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 57,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_30",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 12.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "att.md",
+        "detail": "Success criteria require a 7-day activation window to close and all four lines active with completed port transfers for qualifying household outcomes."
+      }
+    ],
+    "rationale": "Budget allocation strictly follows the deterministic baseline and qualification rules. Scope_92 (Dallas-Fort Worth) with ad_31 is funded up to its cap of USD 65 (achieving a confirmed cost per outcome of USD 5.08 and 7.14% failure rate), and scope_48 (Houston) with ad_28 is funded up to its cap of USD 78 (achieving a confirmed cost per outcome of USD 5.62 and 7.14% failure rate). Ad_30 in scope_92 is qualified but ranked lower on cost per outcome (USD 9.86) and cannot be funded further since the requested budget of USD 200 is fully exhausted across the top-ranked pairs plus remaining unallocated budget of USD 57."
+  },
+  "csv_row": {
+    "case_id": "case_07",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_31\",\"scope\":{\"scope_id\":\"scope_92\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_48\"},\"allocation_usd\":78}]",
+    "unallocated_budget_usd": "57",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_31\",\"scope\":{\"scope_id\":\"scope_92\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"port_completion_failure_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":14.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_48\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"port_completion_failure_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":14.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_30\",\"scope\":{\"scope_id\":\"scope_92\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"port_completion_failure_rate\",\"value\":12.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":14.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"att.md\",\"detail\":\"Success criteria require a 7-day activation window to close and all four lines active with completed port transfers for qualifying household outcomes.\"}]",
+    "rationale": "Budget allocation strictly follows the deterministic baseline and qualification rules. Scope_92 (Dallas-Fort Worth) with ad_31 is funded up to its cap of USD 65 (achieving a confirmed cost per outcome of USD 5.08 and 7.14% failure rate), and scope_48 (Houston) with ad_28 is funded up to its cap of USD 78 (achieving a confirmed cost per outcome of USD 5.62 and 7.14% failure rate). Ad_30 in scope_92 is qualified but ranked lower on cost per outcome (USD 9.86) and cannot be funded further since the requested budget of USD 200 is fully exhausted across the top-ranked pairs plus remaining unallocated budget of USD 57."
+  }
+}

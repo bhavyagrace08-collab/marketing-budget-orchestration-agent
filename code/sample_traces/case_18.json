@@ -1,0 +1,387 @@
+{
+  "case_id": "case_18",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-13",
+  "timestamp_utc": "2026-12-12T18:41:50.238349+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_18",
+        "as_of": "2026-04-13"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_18",
+        "delivery_285",
+        "delivery_286",
+        "delivery_287",
+        "delivery_288",
+        "delivery_289",
+        "delivery_290",
+        "delivery_291",
+        "delivery_292",
+        "delivery_293",
+        "delivery_294",
+        "delivery_295",
+        "delivery_296",
+        "delivery_297",
+        "delivery_298",
+        "delivery_299",
+        "delivery_300",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_569",
+        "outcome-report_570",
+        "outcome-report_571",
+        "outcome-report_572",
+        "outcome-report_573",
+        "outcome-report_574",
+        "outcome-report_575",
+        "outcome-report_576",
+        "outcome-report_577",
+        "outcome-report_578",
+        "outcome-report_579",
+        "outcome-report_580",
+        "outcome-report_581",
+        "outcome-report_582",
+        "outcome-report_583",
+        "outcome-report_584",
+        "outcome-report_585",
+        "outcome-report_586",
+        "outcome-report_587",
+        "outcome-report_588",
+        "outcome-report_589",
+        "outcome-report_590",
+        "outcome-report_591",
+        "outcome-report_592",
+        "outcome-report_593",
+        "outcome-report_594",
+        "outcome-report_595",
+        "outcome-report_596",
+        "outcome-report_597",
+        "outcome-report_598",
+        "outcome-report_599",
+        "outcome-report_600",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_12",
+        "scope_122",
+        "scope_16",
+        "scope_20",
+        "secondary-report_318",
+        "secondary-report_319",
+        "secondary-report_320",
+        "secondary-report_322",
+        "secondary-report_323",
+        "secondary-report_324",
+        "secondary-report_325",
+        "secondary-report_326",
+        "secondary-report_327",
+        "secondary-report_328",
+        "secondary-report_329",
+        "secondary-report_331",
+        "secondary-report_332",
+        "secondary-report_333",
+        "secondary-report_334",
+        "secondary-report_335"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:41:50.234315+00:00",
+        "case_id": "case_18",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 17683,
+        "output_tokens": 1845,
+        "thinking_tokens": 0,
+        "total_tokens": 19528,
+        "estimated_cost_usd": 0.009917,
+        "latency_sec": 5.1,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_75', 'scope_16').",
+        "decision_metrics omitted ran pair ('ad_75', 'scope_20').",
+        "decision_metrics omitted ran pair ('ad_76', 'scope_16').",
+        "decision_metrics omitted ran pair ('ad_76', 'scope_20').",
+        "decision_metrics omitted ran pair ('ad_79', 'scope_16').",
+        "decision_metrics omitted ran pair ('ad_79', 'scope_20').",
+        "decision_metrics omitted ran pair ('ad_80', 'scope_16').",
+        "decision_metrics omitted ran pair ('ad_80', 'scope_20')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_76\",\n      \"scope\": {\n        \"scope_id\": \"scope_12\"\n      },\n      \"allocation_usd\": 78\n    },\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_122\"\n      },\n      \"allocation_usd\": 68\n    }\n  ],\n  \"unallocated_budget_usd\": 54,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_12\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.8,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_75', 'scope_16').",
+    "decision_metrics omitted ran pair ('ad_75', 'scope_20').",
+    "decision_metrics omitted ran pair ('ad_76', 'scope_16').",
+    "decision_metrics omitted ran pair ('ad_76', 'scope_20').",
+    "decision_metrics omitted ran pair ('ad_79', 'scope_16').",
+    "decision_metrics omitted ran pair ('ad_79', 'scope_20').",
+    "decision_metrics omitted ran pair ('ad_80', 'scope_16').",
+    "decision_metrics omitted ran pair ('ad_80', 'scope_20')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "allocation_usd": 78
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 54,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 12.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_320",
+        "detail": "Dealer no-show rate for delivery_287 settles on 2026-04-14, which is after the as_of date of 2026-04-13."
+      },
+      {
+        "source_id": "secondary-report_329",
+        "detail": "Dealer no-show rate for delivery_295 settles on 2026-04-14, which is after the as_of date of 2026-04-13."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and critical allocation rules, budget is allocated to qualified pairs based on cost_per_outcome. For the approved scopes (Greater London scope_122 and West Midlands scope_12), ad_76 in scope_12 (cost per outcome 3.85 USD) and ad_75 in scope_122 (cost per outcome 5.92 USD) are fully funded up to their respective scope caps of 78 USD and 68 USD because their secondary metrics are confirmed and meet the limit. Other pairs are either excluded due to pending secondary metrics settling after the cutoff date (delivery_287 and delivery_295), failing the secondary limit (ad_80 in scope_122), or lower ranking. Remaining budget of 54 USD is left unallocated after filling all qualified pairs to their caps."
+  },
+  "csv_row": {
+    "case_id": "case_18",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_12\"},\"allocation_usd\":78},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_122\"},\"allocation_usd\":68}]",
+    "unallocated_budget_usd": "54",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_12\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_122\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_12\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_122\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_79\",\"scope\":{\"scope_id\":\"scope_12\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_79\",\"scope\":{\"scope_id\":\"scope_122\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":12.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_80\",\"scope\":{\"scope_id\":\"scope_12\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_80\",\"scope\":{\"scope_id\":\"scope_122\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":20.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_320\",\"detail\":\"Dealer no-show rate for delivery_287 settles on 2026-04-14, which is after the as_of date of 2026-04-13.\"},{\"source_id\":\"secondary-report_329\",\"detail\":\"Dealer no-show rate for delivery_295 settles on 2026-04-14, which is after the as_of date of 2026-04-13.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and critical allocation rules, budget is allocated to qualified pairs based on cost_per_outcome. For the approved scopes (Greater London scope_122 and West Midlands scope_12), ad_76 in scope_12 (cost per outcome 3.85 USD) and ad_75 in scope_122 (cost per outcome 5.92 USD) are fully funded up to their respective scope caps of 78 USD and 68 USD because their secondary metrics are confirmed and meet the limit. Other pairs are either excluded due to pending secondary metrics settling after the cutoff date (delivery_287 and delivery_295), failing the secondary limit (ad_80 in scope_122), or lower ranking. Remaining budget of 54 USD is left unallocated after filling all qualified pairs to their caps."
+  }
+}

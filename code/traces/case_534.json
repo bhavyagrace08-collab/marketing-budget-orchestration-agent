@@ -1,0 +1,223 @@
+{
+  "case_id": "case_534",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "timestamp_utc": "2026-12-13T08:18:16.628943+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded brief linkedin.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_534",
+        "as_of": "2026-08-29"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=9, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_534",
+        "delivery_2305",
+        "delivery_2306",
+        "delivery_2307",
+        "delivery_2308",
+        "designed-to-work-1117316390974202.jpg",
+        "linkedin",
+        "linkedin.md",
+        "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "outcome-report_4841",
+        "outcome-report_4842",
+        "outcome-report_4843",
+        "outcome-report_4844",
+        "outcome-report_4845",
+        "outcome-report_4846",
+        "outcome-report_4847",
+        "outcome-report_4848",
+        "outcome-report_4849",
+        "scope_1330",
+        "scope_1331",
+        "scope_1332",
+        "secondary-report_2323",
+        "secondary-report_2324",
+        "secondary-report_2325",
+        "views-without-conversions-1132163459198338.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:18:16.626757+00:00",
+        "case_id": "case_534",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7716,
+        "output_tokens": 1161,
+        "thinking_tokens": 0,
+        "total_tokens": 8877,
+        "estimated_cost_usd": 0.005217,
+        "latency_sec": 3.17,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1331\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1330\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"una"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1330"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1332"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2308",
+        "detail": "Reference extract delivery_2308 ran ad_131 in scope_1330 (Texas, Facebook) with spend USD 641.2, resulting in unavailable primary and secondary status."
+      },
+      {
+        "source_id": "scope_1331",
+        "detail": "Scope scope_1331 is eligible (eligible = 1) with a max spend of USD 120.0."
+      },
+      {
+        "source_id": "delivery_2305",
+        "detail": "Delivery delivery_2305 ran ad_131 in scope_1331, achieving a confirmed cost per outcome of USD 7.54 and meeting the secondary limit of 8.33%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and client instructions, the review allocates the entire USD 120 budget to ad_131 within the eligible scope_1331, which yields a confirmed cost per outcome of USD 7.54 and satisfies the secondary limit of 8.33% (<= 10%). Scope_1330 (tested under reference extract delivery_2308) and scope_1332 are excluded from rollout allocation due to having eligible = 0. Ad_132 in scope_1331 is omitted because ad_131 ranks better by cost_per_outcome and fully consumes the available scope spend cap of USD 120. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_534",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1330\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1331\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1332\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2308\",\"detail\":\"Reference extract delivery_2308 ran ad_131 in scope_1330 (Texas, Facebook) with spend USD 641.2, resulting in unavailable primary and secondary status.\"},{\"source_id\":\"scope_1331\",\"detail\":\"Scope scope_1331 is eligible (eligible = 1) with a max spend of USD 120.0.\"},{\"source_id\":\"delivery_2305\",\"detail\":\"Delivery delivery_2305 ran ad_131 in scope_1331, achieving a confirmed cost per outcome of USD 7.54 and meeting the secondary limit of 8.33%.\"}]",
+    "rationale": "Following the deterministic budget baseline and client instructions, the review allocates the entire USD 120 budget to ad_131 within the eligible scope_1331, which yields a confirmed cost per outcome of USD 7.54 and satisfies the secondary limit of 8.33% (<= 10%). Scope_1330 (tested under reference extract delivery_2308) and scope_1332 are excluded from rollout allocation due to having eligible = 0. Ad_132 in scope_1331 is omitted because ad_131 ranks better by cost_per_outcome and fully consumes the available scope spend cap of USD 120. No budget remains unallocated."
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "case_id": "case_574",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "timestamp_utc": "2026-12-13T08:21:13.408190+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Loaded brief dailyobjects.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_574",
+        "as_of": "2026-05-14"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_446",
+        "ad-limit_447",
+        "ad-limit_448",
+        "ad-limit_449",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_574",
+        "dailyobjects",
+        "dailyobjects.md",
+        "delivery_1875",
+        "delivery_1876",
+        "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "outcome-report_3941",
+        "outcome-report_3942",
+        "outcome-report_3943",
+        "outcome-report_3944",
+        "scope_1027",
+        "scope_1028",
+        "secondary-report_1944",
+        "secondary-report_1945",
+        "stack-leatherette-camera-control-1737526587462512.mp4",
+        "stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Attached cached VLM analysis for 3/6 ads",
+      "ads_with_media_analysis": [
+        "ad_32",
+        "ad_34",
+        "ad_35"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:21:13.406307+00:00",
+        "case_id": "case_574",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8105,
+        "output_tokens": 760,
+        "thinking_tokens": 0,
+        "total_tokens": 8865,
+        "estimated_cost_usd": 0.004332,
+        "latency_sec": 2.79,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_1027\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_1027\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.55,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_case_return_rate\",\n        \"value\": 5.71,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1028"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1944",
+        "detail": "Ad 33 in Mumbai (scope_1027) achieved a confirmed eligible case return rate of 5.71%, meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1945",
+        "detail": "Ad 34 in Delhi NCR (scope_1028) achieved a confirmed eligible case return rate of 7.14%, meeting the <= 10% limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and priority ranking, ad_33 in scope_1027 is fully qualified with a superior cost_per_outcome of USD 4.55 and a confirmed secondary return rate of 5.71% (well below the 10% limit). The full request budget of USD 150 is allocated to ad_33 up to its active ad limit cap (ad-limit_447) and scope cap. Ad_34 in scope_1028, while also qualified with a cost per outcome of USD 7.03 and meeting its secondary limit, is ranked second and receives no allocation as the entire USD 150 budget is exhausted by the top-ranked pair. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_574",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1027\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1027\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1028\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1944\",\"detail\":\"Ad 33 in Mumbai (scope_1027) achieved a confirmed eligible case return rate of 5.71%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_1945\",\"detail\":\"Ad 34 in Delhi NCR (scope_1028) achieved a confirmed eligible case return rate of 7.14%, meeting the <= 10% limit.\"}]",
+    "rationale": "Following the deterministic budget baseline and priority ranking, ad_33 in scope_1027 is fully qualified with a superior cost_per_outcome of USD 4.55 and a confirmed secondary return rate of 5.71% (well below the 10% limit). The full request budget of USD 150 is allocated to ad_33 up to its active ad limit cap (ad-limit_447) and scope cap. Ad_34 in scope_1028, while also qualified with a cost per outcome of USD 7.03 and meeting its secondary limit, is ranked second and receives no allocation as the entire USD 150 budget is exhausted by the top-ranked pair. No budget remains unallocated."
+  }
+}

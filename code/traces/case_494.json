@@ -1,0 +1,196 @@
+{
+  "case_id": "case_494",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "timestamp_utc": "2026-12-13T08:15:35.451668+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_494",
+        "as_of": "2026-12-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_494",
+        "delivery_2287",
+        "delivery_2288",
+        "delivery_2289",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_4802",
+        "outcome-report_4803",
+        "outcome-report_4804",
+        "outcome-report_4805",
+        "outcome-report_4806",
+        "outcome-report_4807",
+        "outcome-report_4808",
+        "scope_1318",
+        "scope_1319",
+        "secondary-report_2308",
+        "secondary-report_2309",
+        "secondary-report_2310",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:15:35.449331+00:00",
+        "case_id": "case_494",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8056,
+        "output_tokens": 857,
+        "thinking_tokens": 0,
+        "total_tokens": 8913,
+        "estimated_cost_usd": 0.004559,
+        "latency_sec": 2.65,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_11', 'scope_1319')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_1318\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_1318\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 320,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 2.7,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_11', 'scope_1319')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1318"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1318"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 320,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1318"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 256,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "offer_or_claims",
+        "reference": "ad_10 media analysis (Best Buy peer ad)",
+        "proposed_change": "Incorporate a clear dollar-value savings callout (e.g., 'Save $X') directly onto the creative asset similar to the Best Buy peer ad.",
+        "reason": "Peer creative from Best Buy (ad_10) successfully highlights a clear promotional savings claim ('Save $250'), which can improve engagement targets for future creative tests.",
+        "source_id": "ad_10"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2308",
+        "detail": "Ad ad_09 in scope_1318 achieved a confirmed late gift fulfillment rate of 2.7% (numerator 16, denominator 592), which meets the <= 6% limit."
+      },
+      {
+        "source_id": "outcome-report_4803",
+        "detail": "Ad ad_09 in scope_1318 yielded 320 confirmed net fulfilled featured Apple units."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and exact allocation rules, ad_09 in scope_1318 is qualified and ranked first by max_confirmed_outcomes (320 confirmed units with a 2.7% late gift fulfillment rate meeting the <= 6% limit). The full request budget of USD 125 is allocated to ad_09 up to its ad cap. Ad_11 is ranked second and leaves zero unallocated budget. Best Buy peer ad (ad_10) provides a reference for clear savings callouts to inform future creative tests."
+  },
+  "csv_row": {
+    "case_id": "case_494",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":320,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1318\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":256,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"offer_or_claims\",\"reference\":\"ad_10 media analysis (Best Buy peer ad)\",\"proposed_change\":\"Incorporate a clear dollar-value savings callout (e.g., 'Save $X') directly onto the creative asset similar to the Best Buy peer ad.\",\"reason\":\"Peer creative from Best Buy (ad_10) successfully highlights a clear promotional savings claim ('Save $250'), which can improve engagement targets for future creative tests.\",\"source_id\":\"ad_10\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2308\",\"detail\":\"Ad ad_09 in scope_1318 achieved a confirmed late gift fulfillment rate of 2.7% (numerator 16, denominator 592), which meets the <= 6% limit.\"},{\"source_id\":\"outcome-report_4803\",\"detail\":\"Ad ad_09 in scope_1318 yielded 320 confirmed net fulfilled featured Apple units.\"}]",
+    "rationale": "Following the deterministic budget baseline and exact allocation rules, ad_09 in scope_1318 is qualified and ranked first by max_confirmed_outcomes (320 confirmed units with a 2.7% late gift fulfillment rate meeting the <= 6% limit). The full request budget of USD 125 is allocated to ad_09 up to its ad cap. Ad_11 is ranked second and leaves zero unallocated budget. Best Buy peer ad (ad_10) provides a reference for clear savings callouts to inform future creative tests."
+  }
+}

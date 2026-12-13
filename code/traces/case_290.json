@@ -1,0 +1,184 @@
+{
+  "case_id": "case_290",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "timestamp_utc": "2026-12-13T07:59:06.621550+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Loaded brief hersheys.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_290",
+        "as_of": "2026-05-06"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_252",
+        "ad-limit_253",
+        "ad-limit_254",
+        "ad-limit_255",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_290",
+        "creme-bars-15s-1419606686685883.mp4",
+        "creme-bars-6s-1071196952278470.mp4",
+        "delivery_1582",
+        "delivery_1583",
+        "hersheys",
+        "hersheys.md",
+        "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "outcome-report_3328",
+        "outcome-report_3329",
+        "outcome-report_3330",
+        "outcome-report_3331",
+        "scope_824",
+        "scope_825",
+        "secondary-report_1651",
+        "secondary-report_1652"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:59:06.619404+00:00",
+        "case_id": "case_290",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9612,
+        "output_tokens": 793,
+        "thinking_tokens": 0,
+        "total_tokens": 10405,
+        "estimated_cost_usd": 0.004866,
+        "latency_sec": 2.27,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_825\"\n      },\n      \"allocation_usd\": 80\n    }\n  ],\n  \"unallocated_budget_usd\": 80,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_824\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.41,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 6.38,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\","
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_824"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_253",
+        "detail": "Ad limit for ad_127 in scope_824 sets max_spend_usd to 0.0 effective 2026-05-05 due to updated operations approval for participating retailer stock."
+      },
+      {
+        "source_id": "ad-limit_255",
+        "detail": "Ad limit for ad_128 in scope_825 sets max_spend_usd to 80.0 effective 2026-05-05 for approved local backup capacity."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "ad_128 in scope_825 achieves confirmed cost_per_outcome of USD 7.21 and meets the substitution rate secondary limit of <=10%."
+      }
+    ],
+    "rationale": "We allocated the maximum allowable USD 80 to ad_128 in scope_825, adhering to its approved ad limit cap effective as of 2026-05-06. Ad_127 in scope_824 was excluded from immediate rollout because its active ad limit cap was reduced to USD 0.0 due to updated local retailer stock availability constraints. The remaining USD 80 of the total request budget of USD 160 is left unallocated because all qualified capacity has been fully utilized."
+  },
+  "csv_row": {
+    "case_id": "case_290",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_824\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_253\",\"detail\":\"Ad limit for ad_127 in scope_824 sets max_spend_usd to 0.0 effective 2026-05-05 due to updated operations approval for participating retailer stock.\"},{\"source_id\":\"ad-limit_255\",\"detail\":\"Ad limit for ad_128 in scope_825 sets max_spend_usd to 80.0 effective 2026-05-05 for approved local backup capacity.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"ad_128 in scope_825 achieves confirmed cost_per_outcome of USD 7.21 and meets the substitution rate secondary limit of <=10%.\"}]",
+    "rationale": "We allocated the maximum allowable USD 80 to ad_128 in scope_825, adhering to its approved ad limit cap effective as of 2026-05-06. Ad_127 in scope_824 was excluded from immediate rollout because its active ad limit cap was reduced to USD 0.0 due to updated local retailer stock availability constraints. The remaining USD 80 of the total request budget of USD 160 is left unallocated because all qualified capacity has been fully utilized."
+  }
+}

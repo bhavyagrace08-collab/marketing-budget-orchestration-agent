@@ -1,0 +1,185 @@
+{
+  "case_id": "case_367",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "timestamp_utc": "2026-12-13T08:04:59.987460+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_367",
+        "as_of": "2026-06-03"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_300",
+        "ad-limit_301",
+        "ad-limit_302",
+        "ad-limit_303",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_367",
+        "delivery_1664",
+        "delivery_1665",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_3498",
+        "outcome-report_3499",
+        "outcome-report_3500",
+        "outcome-report_3501",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_879",
+        "scope_880",
+        "secondary-report_1733",
+        "secondary-report_1734",
+        "starbucks",
+        "starbucks.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:04:59.985390+00:00",
+        "case_id": "case_367",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9775,
+        "output_tokens": 816,
+        "thinking_tokens": 0,
+        "total_tokens": 10591,
+        "estimated_cost_usd": 0.004973,
+        "latency_sec": 2.58,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_880\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 65,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_880\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.16,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.45,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n       "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_879"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1734",
+        "detail": "Ad 12 in scope_880 achieved a 7-day uninstall rate of 6.45% (14/217), meeting the limit of <= 10%."
+      },
+      {
+        "source_id": "ad-limit_301",
+        "detail": "Ad 13 in scope_879 has a max spend limit of $0.0 due to updated operations approval for participating store pickup slots as of 2026-06-02."
+      },
+      {
+        "source_id": "ad-limit_303",
+        "detail": "Ad 12 in scope_880 has a max spend limit of $65.0 as approved local backup capacity."
+      }
+    ],
+    "rationale": "Following deterministic baseline allocations and constraint rules, ad_12 in scope_880 is qualified with a confirmed cost per outcome of $8.16 and meets the secondary uninstall rate limit of 6.45% <= 10%. We allocate the maximum allowed ad limit cap of $65.00 to ad_12 in scope_880. Ad_13 in scope_879 is excluded from immediate allocation because its active ad limit cap was reduced to $0.00 as of 2026-06-02 due to local participating store pickup slot limitations. The remaining $65.00 of the total $130.00 request budget is therefore left unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_367",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_880\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_880\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_879\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1734\",\"detail\":\"Ad 12 in scope_880 achieved a 7-day uninstall rate of 6.45% (14/217), meeting the limit of <= 10%.\"},{\"source_id\":\"ad-limit_301\",\"detail\":\"Ad 13 in scope_879 has a max spend limit of $0.0 due to updated operations approval for participating store pickup slots as of 2026-06-02.\"},{\"source_id\":\"ad-limit_303\",\"detail\":\"Ad 12 in scope_880 has a max spend limit of $65.0 as approved local backup capacity.\"}]",
+    "rationale": "Following deterministic baseline allocations and constraint rules, ad_12 in scope_880 is qualified with a confirmed cost per outcome of $8.16 and meets the secondary uninstall rate limit of 6.45% <= 10%. We allocate the maximum allowed ad limit cap of $65.00 to ad_12 in scope_880. Ad_13 in scope_879 is excluded from immediate allocation because its active ad limit cap was reduced to $0.00 as of 2026-06-02 due to local participating store pickup slot limitations. The remaining $65.00 of the total $130.00 request budget is therefore left unallocated."
+  }
+}

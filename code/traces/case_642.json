@@ -1,0 +1,241 @@
+{
+  "case_id": "case_642",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "timestamp_utc": "2026-12-13T08:26:28.289331+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Loaded brief stripe.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_642",
+        "as_of": "2026-10-24"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_642",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_642",
+        "delivery_2482",
+        "delivery_2483",
+        "delivery_2484",
+        "get-paid-without-code-956203527035969.mp4",
+        "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "merchant-payment-setup-1430259711995845.jpg",
+        "outcome-report_5199",
+        "outcome-report_5200",
+        "outcome-report_5201",
+        "outcome-report_5202",
+        "outcome-report_5203",
+        "outcome-report_5204",
+        "scope_1462",
+        "scope_1463",
+        "secondary-report_2493",
+        "secondary-report_2494",
+        "secondary-report_2495",
+        "share-a-payment-link-1683921193299585.mp4",
+        "stored-card-invoice-workflow-1035355455972728.jpg",
+        "stripe",
+        "stripe.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Attached cached VLM analysis for 11/11 ads",
+      "ads_with_media_analysis": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:26:28.286668+00:00",
+        "case_id": "case_642",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 15608,
+        "output_tokens": 1575,
+        "thinking_tokens": 0,
+        "total_tokens": 17183,
+        "estimated_cost_usd": 0.00862,
+        "latency_sec": 4.64,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[2]: source_id 'deterministic_budget_baseline' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_1462\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_1462\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.05,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"live_mode_misrouting_rate\",\n        \"value\": 0.99,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[2]: source_id 'deterministic_budget_baseline' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1462"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1462"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1463"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_191",
+        "scope": {
+          "scope_id": "scope_1462"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_param_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_642",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Spanish."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm A (ad_107) spent $112.70 with 6,061 impressions, 263 clicks, 14 confirmed outcomes, cost per outcome of $8.05, and a confirmed live_mode_misrouting_rate of 0.99% (numerator 1, denominator 101), meeting the <= 2% limit. Arm B (ad_191) spent $112.70 with 6,061 impressions, 320 clicks, 28 confirmed outcomes, cost per outcome of $4.03, but its live_mode_misrouting_rate is pending (settles_on: 2026-10-26, beyond current as_of 2026-10-24). For the Spanish delivery audit cohort of 100 checkouts (98 adjudicated with 0 misroutes, 2 unresolved each adding at most 1 misroute), the best-case misrouting rate is 0.00% (0/100) and the worst-case misrouting rate is 2.00% (2/100). The option can tolerate at most 2 additional misroutes before breaching the 2% limit. Because ad_191's secondary metric is pending, allocation defaults to the confirmed control variant ad_107."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2493",
+        "detail": "ad_107 in scope_1462 has a confirmed live_mode_misrouting_rate of 0.99% (numerator 1, denominator 101), meeting the <= 2% limit."
+      },
+      {
+        "source_id": "secondary-report_2494",
+        "detail": "ad_191 in scope_1462 has a pending live_mode_misrouting_rate with settles_on set to 2026-10-26, which is after the as_of date of 2026-10-24."
+      },
+      {
+        "source_id": "deterministic_budget_baseline",
+        "detail": "Suggested allocations assign the full $140 budget to ad_107 in scope_1462."
+      }
+    ],
+    "rationale": "Budget allocation is assigned entirely to ad_107 in scope_1462 ($140) according to the deterministic baseline and qualification rules. While ad_191 (Spanish treatment) achieved a lower cost per outcome ($4.03 vs $8.05), its secondary metric (live_mode_misrouting_rate) is pending with a settlement date of 2026-10-26, which is after the reporting cutoff of 2026-10-24. Per strict rollout rules, pending pairs cannot receive rollout funding unless testing explicitly overrides it. For the Spanish routing audit cohort of 100 checkouts (98 adjudicated with 0 misroutes, 2 unresolved adding at most 1 misroute each), the best-case rate is 0% and the worst-case rate is exactly 2%, tolerating at most 2 additional misroutes while remaining at or below the 2% limit. Since ad_191 remains pending as of today, ad_107 is fully funded up to its $140 scope cap, leaving $0 unallocated. New evidence showing finalized settlement of ad_191's secondary metric at or below 2% would change the decision in favor of ad_191."
+  },
+  "csv_row": {
+    "case_id": "case_642",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1462\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1462\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.99,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1463\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":1.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_191\",\"scope\":{\"scope_id\":\"scope_1462\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_param_misrouting_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_642\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Primary ad copy language from English to Spanish.\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Destination\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm A (ad_107) spent $112.70 with 6,061 impressions, 263 clicks, 14 confirmed outcomes, cost per outcome of $8.05, and a confirmed live_mode_misrouting_rate of 0.99% (numerator 1, denominator 101), meeting the <= 2% limit. Arm B (ad_191) spent $112.70 with 6,061 impressions, 320 clicks, 28 confirmed outcomes, cost per outcome of $4.03, but its live_mode_misrouting_rate is pending (settles_on: 2026-10-26, beyond current as_of 2026-10-24). For the Spanish delivery audit cohort of 100 checkouts (98 adjudicated with 0 misroutes, 2 unresolved each adding at most 1 misroute), the best-case misrouting rate is 0.00% (0/100) and the worst-case misrouting rate is 2.00% (2/100). The option can tolerate at most 2 additional misroutes before breaching the 2% limit. Because ad_191's secondary metric is pending, allocation defaults to the confirmed control variant ad_107.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2493\",\"detail\":\"ad_107 in scope_1462 has a confirmed live_mode_misrouting_rate of 0.99% (numerator 1, denominator 101), meeting the <= 2% limit.\"},{\"source_id\":\"secondary-report_2494\",\"detail\":\"ad_191 in scope_1462 has a pending live_mode_misrouting_rate with settles_on set to 2026-10-26, which is after the as_of date of 2026-10-24.\"},{\"source_id\":\"deterministic_budget_baseline\",\"detail\":\"Suggested allocations assign the full $140 budget to ad_107 in scope_1462.\"}]",
+    "rationale": "Budget allocation is assigned entirely to ad_107 in scope_1462 ($140) according to the deterministic baseline and qualification rules. While ad_191 (Spanish treatment) achieved a lower cost per outcome ($4.03 vs $8.05), its secondary metric (live_mode_misrouting_rate) is pending with a settlement date of 2026-10-26, which is after the reporting cutoff of 2026-10-24. Per strict rollout rules, pending pairs cannot receive rollout funding unless testing explicitly overrides it. For the Spanish routing audit cohort of 100 checkouts (98 adjudicated with 0 misroutes, 2 unresolved adding at most 1 misroute each), the best-case rate is 0% and the worst-case rate is exactly 2%, tolerating at most 2 additional misroutes while remaining at or below the 2% limit. Since ad_191 remains pending as of today, ad_107 is fully funded up to its $140 scope cap, leaving $0 unallocated. New evidence showing finalized settlement of ad_191's secondary metric at or below 2% would change the decision in favor of ad_191."
+  }
+}

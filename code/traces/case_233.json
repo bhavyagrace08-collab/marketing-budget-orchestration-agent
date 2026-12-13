@@ -1,0 +1,245 @@
+{
+  "case_id": "case_233",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "timestamp_utc": "2026-12-13T07:54:48.216854+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Loaded brief att.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_233",
+        "as_of": "2026-03-11"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_30",
+        "ad-limit_31",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "att",
+        "att.md",
+        "bring-your-phone-still-1448495016928983.jpg",
+        "bring-your-phone-video-1001434886017838.mp4",
+        "campaign_06",
+        "case_233",
+        "delivery_771",
+        "delivery_772",
+        "delivery_773",
+        "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "outcome-report_1541",
+        "outcome-report_1542",
+        "outcome-report_1543",
+        "outcome-report_1544",
+        "outcome-report_1545",
+        "outcome-report_1546",
+        "scope_301",
+        "scope_302",
+        "secondary-report_840",
+        "secondary-report_841",
+        "secondary-report_842"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:54:48.213340+00:00",
+        "case_id": "case_233",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10234,
+        "output_tokens": 1299,
+        "thinking_tokens": 0,
+        "total_tokens": 11533,
+        "estimated_cost_usd": 0.006318,
+        "latency_sec": 4.34,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[1]: source_id 'scopes' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_301\"\n      },\n      \"allocation_usd\": 96\n    },\n    {\n      \"ad_variant_id\": \"ad_29\",\n      \"scope\": {\n        \"scope_id\": \"scope_302\"\n      },\n      \"allocation_usd\": 75\n    }\n  ],\n  \"unallocated_budget_usd\": 44,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_301\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.58,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[1]: source_id 'scopes' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "allocation_usd": 96
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 44,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Test ad variant qualifying fewer than 4 eligible lines",
+          "Standard ad variant requiring 4 eligible lines"
+        ],
+        "varied": [
+          "Ad copy and creative framing regarding minimum eligible phone counts"
+        ],
+        "held_fixed": [
+          "Geographic target (Dallas-Fort Worth)",
+          "Platform and budget constraint"
+        ],
+        "decision_rule": "Switch rollout preference if lower-line-count qualification yields a lower cost per qualifying household while keeping the transfer failure rate at or below 10%.",
+        "estimated_cost_usd": 44,
+        "available_for_test_usd": 44,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_31",
+        "detail": "Ad ad_28 in scope scope_301 has a signed placement clearance cap of USD 96.0 effective by cutoff."
+      },
+      {
+        "source_id": "scopes",
+        "detail": "Scope scope_302 has a max spend cap of USD 75.0."
+      },
+      {
+        "source_id": "secondary-report_840",
+        "detail": "Ad ad_28 in scope scope_301 achieved a confirmed transfer failure rate of 7.55%, meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_841",
+        "detail": "Ad ad_29 in scope scope_302 achieved a confirmed transfer failure rate of 7.84%, meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_842",
+        "detail": "Ad ad_29 in scope scope_301 failed the secondary transfer failure rate limit with 13.11%."
+      }
+    ],
+    "rationale": "Rollout allocations fully fund the qualified and approved placements in Dallas–Fort Worth (ad_28 on scope_301 up to its USD 96 cap) and Houston (ad_29 on scope_302 up to its USD 75 cap). Ad_29 on scope_301 is excluded because its secondary transfer failure rate of 13.11% exceeds the 10% limit. The remaining balance of USD 44 is allocated to a proposed test slot in Dallas–Fort Worth exploring household interest with fewer than four eligible phones, exactly satisfying the USD 32 minimum media per arm requirement and supporting the decision deadline."
+  },
+  "csv_row": {
+    "case_id": "case_233",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"allocation_usd\":96},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "44",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_301\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Test ad variant qualifying fewer than 4 eligible lines\",\"Standard ad variant requiring 4 eligible lines\"],\"varied\":[\"Ad copy and creative framing regarding minimum eligible phone counts\"],\"held_fixed\":[\"Geographic target (Dallas-Fort Worth)\",\"Platform and budget constraint\"],\"decision_rule\":\"Switch rollout preference if lower-line-count qualification yields a lower cost per qualifying household while keeping the transfer failure rate at or below 10%.\",\"estimated_cost_usd\":44,\"available_for_test_usd\":44,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_31\",\"detail\":\"Ad ad_28 in scope scope_301 has a signed placement clearance cap of USD 96.0 effective by cutoff.\"},{\"source_id\":\"scopes\",\"detail\":\"Scope scope_302 has a max spend cap of USD 75.0.\"},{\"source_id\":\"secondary-report_840\",\"detail\":\"Ad ad_28 in scope scope_301 achieved a confirmed transfer failure rate of 7.55%, meeting the 10% limit.\"},{\"source_id\":\"secondary-report_841\",\"detail\":\"Ad ad_29 in scope scope_302 achieved a confirmed transfer failure rate of 7.84%, meeting the 10% limit.\"},{\"source_id\":\"secondary-report_842\",\"detail\":\"Ad ad_29 in scope scope_301 failed the secondary transfer failure rate limit with 13.11%.\"}]",
+    "rationale": "Rollout allocations fully fund the qualified and approved placements in Dallas–Fort Worth (ad_28 on scope_301 up to its USD 96 cap) and Houston (ad_29 on scope_302 up to its USD 75 cap). Ad_29 on scope_301 is excluded because its secondary transfer failure rate of 13.11% exceeds the 10% limit. The remaining balance of USD 44 is allocated to a proposed test slot in Dallas–Fort Worth exploring household interest with fewer than four eligible phones, exactly satisfying the USD 32 minimum media per arm requirement and supporting the decision deadline."
+  }
+}

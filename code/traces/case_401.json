@@ -1,0 +1,199 @@
+{
+  "case_id": "case_401",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "timestamp_utc": "2026-12-13T08:07:47.488499+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Loaded brief nvidia.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_401",
+        "as_of": "2026-08-19"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_569",
+        "ad-limit_570",
+        "ad-limit_571",
+        "ad-limit_572",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "ai-factory-build-1713723466935127.jpg",
+        "ai-factory-roi-1124811817134233.jpg",
+        "campaign_10",
+        "case_401",
+        "delivery_2428",
+        "delivery_2429",
+        "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "nvidia",
+        "nvidia.md",
+        "outcome-report_5091",
+        "outcome-report_5092",
+        "outcome-report_5093",
+        "outcome-report_5094",
+        "scope_1423",
+        "scope_1424",
+        "secondary-report_2439",
+        "secondary-report_2440"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:07:47.486258+00:00",
+        "case_id": "case_401",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6888,
+        "output_tokens": 908,
+        "thinking_tokens": 0,
+        "total_tokens": 7796,
+        "estimated_cost_usd": 0.004336,
+        "latency_sec": 3.36,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_1423\"\n      },\n      \"allocation_usd\": 70\n    },\n    {\n      \"ad_variant_id\": \"ad_47\",\n      \"scope\": {\n        \"scope_id\": \"scope_1424\"\n      },\n      \"allocation_usd\": 50\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_1423\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.52,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46",
+          "ad_47"
+        ],
+        "varied": [
+          "ad copy and audience targeting region"
+        ],
+        "held_fixed": [
+          "campaign objective",
+          "brand",
+          "channel"
+        ],
+        "decision_rule": "Compare cost per unique confirmed guide download while keeping failed guide delivery rate at or below 8.0%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_570",
+        "detail": "Ad ad_46 in scope scope_1423 has a signed max spend clearance of USD 70.0 effective on 2026-08-18."
+      },
+      {
+        "source_id": "ad-limit_571",
+        "detail": "Ad ad_47 in scope scope_1424 has a signed max spend clearance of USD 50.0 effective on 2026-08-18."
+      }
+    ],
+    "rationale": "Both ad variants (ad_46 in scope_1423 and ad_47 in scope_1424) are fully qualified with confirmed primary and secondary metrics meeting the required limits. Following the objective of lowest cost per outcome, ad_46 is ranked first ($4.52 per outcome) and is allocated its maximum spend cap of $70. Ad_47 is ranked second ($6.03 per outcome) and receives the remaining $50 to fully exhaust the $120 budget request, matching the active ad limits and shared cap constraints. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_401",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":3.03,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_46\",\"ad_47\"],\"varied\":[\"ad copy and audience targeting region\"],\"held_fixed\":[\"campaign objective\",\"brand\",\"channel\"],\"decision_rule\":\"Compare cost per unique confirmed guide download while keeping failed guide delivery rate at or below 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_570\",\"detail\":\"Ad ad_46 in scope scope_1423 has a signed max spend clearance of USD 70.0 effective on 2026-08-18.\"},{\"source_id\":\"ad-limit_571\",\"detail\":\"Ad ad_47 in scope scope_1424 has a signed max spend clearance of USD 50.0 effective on 2026-08-18.\"}]",
+    "rationale": "Both ad variants (ad_46 in scope_1423 and ad_47 in scope_1424) are fully qualified with confirmed primary and secondary metrics meeting the required limits. Following the objective of lowest cost per outcome, ad_46 is ranked first ($4.52 per outcome) and is allocated its maximum spend cap of $70. Ad_47 is ranked second ($6.03 per outcome) and receives the remaining $50 to fully exhaust the $120 budget request, matching the active ad limits and shared cap constraints. No budget remains unallocated."
+  }
+}

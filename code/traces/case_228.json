@@ -1,0 +1,259 @@
+{
+  "case_id": "case_228",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "timestamp_utc": "2026-12-13T07:54:25.267562+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Loaded brief lovable.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_228",
+        "as_of": "2026-02-06"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_228",
+        "ad-limit_809",
+        "ad-limit_811",
+        "ad-limit_813",
+        "ad-limit_814",
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_228",
+        "delivery_2090",
+        "delivery_2091",
+        "delivery_2092",
+        "lovable",
+        "lovable.md",
+        "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "outcome-report_4390",
+        "outcome-report_4391",
+        "outcome-report_4392",
+        "outcome-report_4393",
+        "outcome-report_4394",
+        "outcome-report_4395",
+        "outcome-report_5232",
+        "outcome-report_5233",
+        "scope_1174",
+        "scope_1175",
+        "secondary-report_2140",
+        "secondary-report_2141",
+        "secondary-report_2142",
+        "tools-that-fit-15s-2671352843267916.mp4",
+        "tools-that-fit-35s-1553684446562893.mp4",
+        "video-segment_549",
+        "video-segment_550",
+        "video-segment_551",
+        "video-segment_552",
+        "video-segment_553",
+        "video-segment_554"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:54:25.265778+00:00",
+        "case_id": "case_228",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 14335,
+        "output_tokens": 1473,
+        "thinking_tokens": 0,
+        "total_tokens": 15808,
+        "estimated_cost_usd": 0.007983,
+        "latency_sec": 5.08,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_199\",\n      \"scope\": {\n        \"scope_id\": \"scope_1174\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_199\",\n      \"scope\": {\n        \"scope_id\": \"scope_1174\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 15.13,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"post_publish_verification_failure_rate\",\n        \"value\": 6.45,\n        \"unit\": \"percent\",\n        \"status\": \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_116",
+        "scope": {
+          "scope_id": "scope_1175"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_228",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation and ad variant"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "Arm 01 (ad_198) spent USD 801.90 with 75,214 impressions, 2,256 clicks, 39 confirmed outcomes at a cost per outcome of USD 20.56, and a secondary verification failure rate of 7.35% (meeting the <=10% limit). Arm 02 (ad_199) spent USD 801.90 with 56,951 impressions, 1,323 clicks, 53 confirmed outcomes at a cost per outcome of USD 15.13, and a secondary verification failure rate of 6.45% (meeting the <=10% limit). Arm 02 outperformed Arm 01 with a lower cost per outcome."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_199",
+          "ad_113"
+        ],
+        "varied": [
+          "Ad copy and call-to-action details"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Destination",
+          "Offer"
+        ],
+        "decision_rule": "Switch rollout allocation to the alternative creative if it achieves a lower cost per outcome while maintaining a post_publish_verification_failure_rate <= 10% after both arms settle.",
+        "estimated_cost_usd": 145.0,
+        "available_for_test_usd": 300.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5232",
+        "detail": "Ad_199 in scope_1174 delivered 53 confirmed verified first published working projects."
+      },
+      {
+        "source_id": "secondary-report_2140",
+        "detail": "Ad_199 achieved a post-publish verification failure rate of 6.45%, successfully meeting the <=10% limit."
+      },
+      {
+        "source_id": "ab-test_228",
+        "detail": "Completed A/B test comparing ad_198 and ad_199 showed ad_199 superior with USD 15.13 cost per outcome."
+      }
+    ],
+    "rationale": "Following deterministic budget baseline and objective ranking rules, ad_199 in scope_1174 is qualified and ranked best based on cost_per_outcome ($15.13 per outcome vs ad_198's $20.56). Both ads passed the secondary post-publish verification failure rate limit of <=10%. The full available budget of USD 145 is allocated entirely to ad_199 in scope_1174, leaving zero unallocated budget. Scope_1175 is ineligible (eligible = 0) and thus excluded from immediate rollout. A follow-up A/B test has been proposed for the rollout-ready creative within testing allowances and deadlines."
+  },
+  "csv_row": {
+    "case_id": "case_228",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1174\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_116\",\"scope\":{\"scope_id\":\"scope_1175\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_228\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Presentation and ad variant\"],\"held_fixed\":[\"Audience\",\"Placement\",\"Delivery dates\",\"Qualifying cohort\",\"Offer\",\"Destination\"],\"finding\":\"Arm 01 (ad_198) spent USD 801.90 with 75,214 impressions, 2,256 clicks, 39 confirmed outcomes at a cost per outcome of USD 20.56, and a secondary verification failure rate of 7.35% (meeting the <=10% limit). Arm 02 (ad_199) spent USD 801.90 with 56,951 impressions, 1,323 clicks, 53 confirmed outcomes at a cost per outcome of USD 15.13, and a secondary verification failure rate of 6.45% (meeting the <=10% limit). Arm 02 outperformed Arm 01 with a lower cost per outcome.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_199\",\"ad_113\"],\"varied\":[\"Ad copy and call-to-action details\"],\"held_fixed\":[\"Audience\",\"Placement\",\"Destination\",\"Offer\"],\"decision_rule\":\"Switch rollout allocation to the alternative creative if it achieves a lower cost per outcome while maintaining a post_publish_verification_failure_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":145.0,\"available_for_test_usd\":300.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5232\",\"detail\":\"Ad_199 in scope_1174 delivered 53 confirmed verified first published working projects.\"},{\"source_id\":\"secondary-report_2140\",\"detail\":\"Ad_199 achieved a post-publish verification failure rate of 6.45%, successfully meeting the <=10% limit.\"},{\"source_id\":\"ab-test_228\",\"detail\":\"Completed A/B test comparing ad_198 and ad_199 showed ad_199 superior with USD 15.13 cost per outcome.\"}]",
+    "rationale": "Following deterministic budget baseline and objective ranking rules, ad_199 in scope_1174 is qualified and ranked best based on cost_per_outcome ($15.13 per outcome vs ad_198's $20.56). Both ads passed the secondary post-publish verification failure rate limit of <=10%. The full available budget of USD 145 is allocated entirely to ad_199 in scope_1174, leaving zero unallocated budget. Scope_1175 is ineligible (eligible = 0) and thus excluded from immediate rollout. A follow-up A/B test has been proposed for the rollout-ready creative within testing allowances and deadlines."
+  }
+}

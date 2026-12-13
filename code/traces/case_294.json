@@ -1,0 +1,227 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "timestamp_utc": "2026-12-13T07:59:23.313150+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Loaded brief att.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_294",
+        "as_of": "2026-03-14"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_294",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "att",
+        "att.md",
+        "bring-your-phone-still-1448495016928983.jpg",
+        "bring-your-phone-video-1001434886017838.mp4",
+        "campaign_06",
+        "case_294",
+        "delivery_558",
+        "delivery_559",
+        "delivery_560",
+        "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "outcome-report_1171",
+        "outcome-report_1172",
+        "outcome-report_1173",
+        "outcome-report_1174",
+        "outcome-report_1175",
+        "outcome-report_1176",
+        "scope_150",
+        "scope_151",
+        "secondary-report_648",
+        "secondary-report_649",
+        "secondary-report_650"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:59:23.310893+00:00",
+        "case_id": "case_294",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11027,
+        "output_tokens": 1266,
+        "thinking_tokens": 0,
+        "total_tokens": 12293,
+        "estimated_cost_usd": 0.006473,
+        "latency_sec": 3.9,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_152\",\n      \"scope\": {\n        \"scope_id\": \"scope_150\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_152\",\n      \"scope\": {\n        \"scope_id\": \"scope_150\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.84,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 8.66,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_151"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_294",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption opening line",
+          "CTA button"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm A (ad_28) with control caption and 'Shop Now' CTA incurred USD 621.54, generating 78 confirmed outcomes at a cost per outcome of USD 7.97 and an 8.57% transfer failure rate (passing the <=10% limit). Arm B (ad_152) with treatment caption ('Check all four devices before you start switching your household.') and 'Learn More' CTA incurred USD 621.54, generating 162 confirmed outcomes at a cost per outcome of USD 3.84 and an 8.66% transfer failure rate (passing the <=10% limit). The creative edit and CTA change in Arm B successfully doubled confirmed outcomes and lowered the cost per outcome by more than half."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_649",
+        "detail": "ad_152 in scope_150 achieved 33 failures out of 381 transfers (8.66%), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_648",
+        "detail": "ad_28 in scope_150 achieved 21 failures out of 245 transfers (8.57%), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_650",
+        "detail": "ad_29 in scope_151 achieved 48 failures out of 564 transfers (8.51%), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "The full budget of USD 145 is allocated entirely to ad_152 in scope_150, as it is the best-ranked qualified pair under the cost_per_outcome objective with a confirmed cost of USD 3.84 per outcome and a passing secondary transfer failure rate of 8.66%. Ad_28 in scope_150 is also qualified but ranks lower with a cost per outcome of USD 7.97. Ad_29 in scope_151 is excluded from rollout because scope_151 has eligible = 0. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_294",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_150\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_151\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_294\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"caption opening line\",\"CTA button\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm A (ad_28) with control caption and 'Shop Now' CTA incurred USD 621.54, generating 78 confirmed outcomes at a cost per outcome of USD 7.97 and an 8.57% transfer failure rate (passing the <=10% limit). Arm B (ad_152) with treatment caption ('Check all four devices before you start switching your household.') and 'Learn More' CTA incurred USD 621.54, generating 162 confirmed outcomes at a cost per outcome of USD 3.84 and an 8.66% transfer failure rate (passing the <=10% limit). The creative edit and CTA change in Arm B successfully doubled confirmed outcomes and lowered the cost per outcome by more than half.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_649\",\"detail\":\"ad_152 in scope_150 achieved 33 failures out of 381 transfers (8.66%), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_648\",\"detail\":\"ad_28 in scope_150 achieved 21 failures out of 245 transfers (8.57%), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_650\",\"detail\":\"ad_29 in scope_151 achieved 48 failures out of 564 transfers (8.51%), meeting the <=10% limit.\"}]",
+    "rationale": "The full budget of USD 145 is allocated entirely to ad_152 in scope_150, as it is the best-ranked qualified pair under the cost_per_outcome objective with a confirmed cost of USD 3.84 per outcome and a passing secondary transfer failure rate of 8.66%. Ad_28 in scope_150 is also qualified but ranks lower with a cost per outcome of USD 7.97. Ad_29 in scope_151 is excluded from rollout because scope_151 has eligible = 0. No budget remains unallocated."
+  }
+}

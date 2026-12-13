@@ -1,0 +1,346 @@
+{
+  "case_id": "case_23",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-19",
+  "timestamp_utc": "2026-12-12T18:42:41.086312+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Loaded brief chagee.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_23",
+        "as_of": "2026-07-19"
+      },
+      "result_summary": "scopes=4, deliveries=20, outcomes=40, secondary=20, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_23",
+        "chagee",
+        "chagee.md",
+        "delivery_369",
+        "delivery_370",
+        "delivery_371",
+        "delivery_372",
+        "delivery_373",
+        "delivery_374",
+        "delivery_375",
+        "delivery_376",
+        "delivery_377",
+        "delivery_378",
+        "delivery_379",
+        "delivery_380",
+        "delivery_381",
+        "delivery_382",
+        "delivery_383",
+        "delivery_384",
+        "delivery_385",
+        "delivery_386",
+        "delivery_387",
+        "delivery_388",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "mint-series-drinks-preview-1803877917548951.jpg",
+        "outcome-report_737",
+        "outcome-report_738",
+        "outcome-report_739",
+        "outcome-report_740",
+        "outcome-report_741",
+        "outcome-report_742",
+        "outcome-report_743",
+        "outcome-report_744",
+        "outcome-report_745",
+        "outcome-report_746",
+        "outcome-report_747",
+        "outcome-report_748",
+        "outcome-report_749",
+        "outcome-report_750",
+        "outcome-report_751",
+        "outcome-report_752",
+        "outcome-report_753",
+        "outcome-report_754",
+        "outcome-report_755",
+        "outcome-report_756",
+        "outcome-report_757",
+        "outcome-report_758",
+        "outcome-report_759",
+        "outcome-report_760",
+        "outcome-report_761",
+        "outcome-report_762",
+        "outcome-report_763",
+        "outcome-report_764",
+        "outcome-report_765",
+        "outcome-report_766",
+        "outcome-report_767",
+        "outcome-report_768",
+        "outcome-report_769",
+        "outcome-report_770",
+        "outcome-report_771",
+        "outcome-report_772",
+        "outcome-report_773",
+        "outcome-report_774",
+        "outcome-report_775",
+        "outcome-report_776",
+        "scope_06",
+        "scope_59",
+        "scope_79",
+        "scope_98",
+        "secondary-report_412",
+        "secondary-report_413",
+        "secondary-report_414",
+        "secondary-report_416",
+        "secondary-report_417",
+        "secondary-report_418",
+        "secondary-report_419",
+        "secondary-report_420",
+        "secondary-report_421",
+        "secondary-report_422",
+        "secondary-report_423",
+        "secondary-report_424",
+        "secondary-report_425",
+        "secondary-report_427",
+        "secondary-report_428",
+        "secondary-report_429",
+        "secondary-report_430",
+        "secondary-report_431",
+        "secondary-report_432",
+        "secondary-report_433",
+        "tiramisu-teas-1-1714832280077078-01.jpg",
+        "tiramisu-teas-1-1714832280077078-02.jpg",
+        "tiramisu-teas-1-1714832280077078-03.jpg",
+        "tiramisu-teas-2-1891550318706123-03.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/8 ads",
+      "ads_with_media_analysis": [
+        "ad_101",
+        "ad_102",
+        "ad_105",
+        "ad_175",
+        "ad_176"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:42:41.081714+00:00",
+        "case_id": "case_23",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 20543,
+        "output_tokens": 1229,
+        "thinking_tokens": 0,
+        "total_tokens": 21772,
+        "estimated_cost_usd": 0.009235,
+        "latency_sec": 3.36,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_101', 'scope_06').",
+        "decision_metrics omitted ran pair ('ad_101', 'scope_79').",
+        "decision_metrics omitted ran pair ('ad_101', 'scope_98').",
+        "decision_metrics omitted ran pair ('ad_102', 'scope_06').",
+        "decision_metrics omitted ran pair ('ad_102', 'scope_79').",
+        "decision_metrics omitted ran pair ('ad_102', 'scope_98').",
+        "decision_metrics omitted ran pair ('ad_103', 'scope_06').",
+        "decision_metrics omitted ran pair ('ad_103', 'scope_79').",
+        "decision_metrics omitted ran pair ('ad_103', 'scope_98').",
+        "decision_metrics omitted ran pair ('ad_104', 'scope_06').",
+        "decision_metrics omitted ran pair ('ad_104', 'scope_79').",
+        "decision_metrics omitted ran pair ('ad_104', 'scope_98').",
+        "decision_metrics omitted ran pair ('ad_106', 'scope_06').",
+        "decision_metrics omitted ran pair ('ad_106', 'scope_79').",
+        "decision_metrics omitted ran pair ('ad_106', 'scope_98')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_103\",\n      \"scope\": {\n        \"scope_id\": \"scope_59\"\n      },\n      \"allocation_usd\": 77\n    }\n  ],\n  \"unallocated_budget_usd\": 60,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_59\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.77,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"paid_pickup_cancellation_rate\",\n        \"value\": 7.14,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_101', 'scope_06').",
+    "decision_metrics omitted ran pair ('ad_101', 'scope_79').",
+    "decision_metrics omitted ran pair ('ad_101', 'scope_98').",
+    "decision_metrics omitted ran pair ('ad_102', 'scope_06').",
+    "decision_metrics omitted ran pair ('ad_102', 'scope_79').",
+    "decision_metrics omitted ran pair ('ad_102', 'scope_98').",
+    "decision_metrics omitted ran pair ('ad_103', 'scope_06').",
+    "decision_metrics omitted ran pair ('ad_103', 'scope_79').",
+    "decision_metrics omitted ran pair ('ad_103', 'scope_98').",
+    "decision_metrics omitted ran pair ('ad_104', 'scope_06').",
+    "decision_metrics omitted ran pair ('ad_104', 'scope_79').",
+    "decision_metrics omitted ran pair ('ad_104', 'scope_98').",
+    "decision_metrics omitted ran pair ('ad_106', 'scope_06').",
+    "decision_metrics omitted ran pair ('ad_106', 'scope_79').",
+    "decision_metrics omitted ran pair ('ad_106', 'scope_98')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_103",
+        "scope": {
+          "scope_id": "scope_59"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_59"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_59"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 19.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_103",
+        "scope": {
+          "scope_id": "scope_59"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_104",
+        "scope": {
+          "scope_id": "scope_59"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_106",
+        "scope": {
+          "scope_id": "scope_59"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 9.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_423",
+        "detail": "Ad ad_102 in Orange County (scope_59) had a paid pickup cancellation rate of 19.35%, failing the secondary limit of 9%."
+      },
+      {
+        "source_id": "secondary-report_424",
+        "detail": "Ad ad_103 in Orange County (scope_59) had a paid pickup cancellation rate of 4.55%, meeting the secondary limit of <=9%."
+      }
+    ],
+    "rationale": "In Orange County (scope_59), ad_102 appeared to win on fulfilled volume initially but suffered from high post-ordering cancellations at 19.35%, failing the 9% secondary limit (exceeding the limit and failing customer retention). Ad_103 is the chosen qualified ad to buy as it successfully meets the secondary cancellation limit at 4.55% with a confirmed cost per outcome of $3.48. Following the deterministic budget baseline and scope caps, $77 is allocated to ad_103 in scope_59, leaving $60 unallocated from the total $137 request budget."
+  },
+  "csv_row": {
+    "case_id": "case_23",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_103\",\"scope\":{\"scope_id\":\"scope_59\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_59\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_59\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":19.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_103\",\"scope\":{\"scope_id\":\"scope_59\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_104\",\"scope\":{\"scope_id\":\"scope_59\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":9.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_106\",\"scope\":{\"scope_id\":\"scope_59\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_423\",\"detail\":\"Ad ad_102 in Orange County (scope_59) had a paid pickup cancellation rate of 19.35%, failing the secondary limit of 9%.\"},{\"source_id\":\"secondary-report_424\",\"detail\":\"Ad ad_103 in Orange County (scope_59) had a paid pickup cancellation rate of 4.55%, meeting the secondary limit of <=9%.\"}]",
+    "rationale": "In Orange County (scope_59), ad_102 appeared to win on fulfilled volume initially but suffered from high post-ordering cancellations at 19.35%, failing the 9% secondary limit (exceeding the limit and failing customer retention). Ad_103 is the chosen qualified ad to buy as it successfully meets the secondary cancellation limit at 4.55% with a confirmed cost per outcome of $3.48. Following the deterministic budget baseline and scope caps, $77 is allocated to ad_103 in scope_59, leaving $60 unallocated from the total $137 request budget."
+  }
+}

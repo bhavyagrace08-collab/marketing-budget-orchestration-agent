@@ -1,0 +1,274 @@
+{
+  "case_id": "case_342",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "timestamp_utc": "2026-12-13T08:03:14.865913+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Loaded brief chagee.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_342",
+        "as_of": "2026-07-25"
+      },
+      "result_summary": "scopes=3, deliveries=6, outcomes=12, secondary=6, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_342",
+        "chagee",
+        "chagee.md",
+        "delivery_1630",
+        "delivery_1631",
+        "delivery_1632",
+        "delivery_1633",
+        "delivery_1634",
+        "delivery_1635",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "mint-series-drinks-preview-1803877917548951.jpg",
+        "outcome-report_3428",
+        "outcome-report_3429",
+        "outcome-report_3430",
+        "outcome-report_3431",
+        "outcome-report_3432",
+        "outcome-report_3433",
+        "outcome-report_3434",
+        "outcome-report_3435",
+        "outcome-report_3436",
+        "outcome-report_3437",
+        "outcome-report_3438",
+        "outcome-report_3439",
+        "scope_859",
+        "scope_860",
+        "scope_861",
+        "secondary-report_1699",
+        "secondary-report_1700",
+        "secondary-report_1701",
+        "secondary-report_1702",
+        "secondary-report_1703",
+        "secondary-report_1704",
+        "tiramisu-teas-1-1714832280077078-01.jpg",
+        "tiramisu-teas-1-1714832280077078-02.jpg",
+        "tiramisu-teas-1-1714832280077078-03.jpg",
+        "tiramisu-teas-2-1891550318706123-03.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/8 ads",
+      "ads_with_media_analysis": [
+        "ad_101",
+        "ad_102",
+        "ad_105",
+        "ad_175",
+        "ad_176"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:03:14.864374+00:00",
+        "case_id": "case_342",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10383,
+        "output_tokens": 1342,
+        "thinking_tokens": 0,
+        "total_tokens": 11725,
+        "estimated_cost_usd": 0.00647,
+        "latency_sec": 3.24,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_860\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_859\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 17.97,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"paid_pickup_cancellation_rate\",\n        \"value\": 5.5,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_859"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_861"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 3.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_859"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_861"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1702",
+        "detail": "Ad ad_101 in scope_860 achieved a confirmed paid pickup cancellation rate of 5.58%, meeting the <= 8% limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline, the entire budget of USD 135 is allocated to ad_101 in scope_860 (Los Angeles, desktop, web, 18-24). This pair demonstrated the most efficient qualified delivery for fulfilled paid featured-drink orders with a cost per outcome of USD 6.62 while fully satisfying the secondary cancellation rate limit of 5.58% against the 8% maximum threshold. Other scopes such as scope_859 had mobile max_spend caps set to zero or failed eligibility (scope_861), while ad_102 showed significantly higher acquisition costs in desktop delivery."
+  },
+  "csv_row": {
+    "case_id": "case_342",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_860\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_859\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":17.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_860\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.58,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_861\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":3.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_859\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_860\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_861\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":18.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1702\",\"detail\":\"Ad ad_101 in scope_860 achieved a confirmed paid pickup cancellation rate of 5.58%, meeting the <= 8% limit.\"}]",
+    "rationale": "Following the deterministic budget baseline, the entire budget of USD 135 is allocated to ad_101 in scope_860 (Los Angeles, desktop, web, 18-24). This pair demonstrated the most efficient qualified delivery for fulfilled paid featured-drink orders with a cost per outcome of USD 6.62 while fully satisfying the secondary cancellation rate limit of 5.58% against the 8% maximum threshold. Other scopes such as scope_859 had mobile max_spend caps set to zero or failed eligibility (scope_861), while ad_102 showed significantly higher acquisition costs in desktop delivery."
+  }
+}

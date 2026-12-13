@@ -1,0 +1,209 @@
+{
+  "case_id": "case_83",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "timestamp_utc": "2026-12-13T08:30:25.459147+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_83",
+        "as_of": "2026-04-22"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_76",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_83",
+        "delivery_855",
+        "delivery_856",
+        "delivery_857",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_1721",
+        "outcome-report_1722",
+        "outcome-report_1723",
+        "outcome-report_1724",
+        "outcome-report_1726",
+        "outcome-report_1727",
+        "outcome-report_1728",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_356",
+        "scope_357",
+        "secondary-report_924",
+        "secondary-report_925",
+        "secondary-report_926"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:30:25.457371+00:00",
+        "case_id": "case_83",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8034,
+        "output_tokens": 954,
+        "thinking_tokens": 0,
+        "total_tokens": 8988,
+        "estimated_cost_usd": 0.004795,
+        "latency_sec": 3.47,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_76\",\n      \"scope\": {\n        \"scope_id\": \"scope_356\"\n      },\n      \"allocation_usd\": 77\n    }\n  ],\n  \"unallocated_budget_usd\": 78,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_356\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"dealer_no_show_rate\",\n        \"value\": 15.57,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"oper"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_357"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 26.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1723",
+        "detail": "Ad ad_76 in scope scope_356 achieved 66 confirmed outcomes with a cost per outcome of $11.59 USD."
+      },
+      {
+        "source_id": "outcome-report_1724",
+        "detail": "Ad ad_75 in scope scope_356 has pending confirmed outcomes with qualification review open until 2026-04-27."
+      },
+      {
+        "source_id": "ad-limit_76",
+        "detail": "Ad ad_76 in scope scope_356 has a maximum spend cap of $77.00 USD."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and explicit allocation rules, ad_76 in scope_356 is qualified and ranks best with a confirmed cost per outcome of $11.59 USD, receiving its full ad limit allocation of $77 USD. Ad_75 in scope_356 is excluded from immediate rollout allocation because its primary outcome status is pending (settles on 2026-04-27, past the reporting cutoff). Scope_357 is ineligible (eligible = 0). Since the request budget is $155 USD and $77 USD is allocated to the single qualified pair, the remaining $78 USD is placed into unallocated_budget_usd."
+  },
+  "csv_row": {
+    "case_id": "case_83",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_356\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_357\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":26.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1723\",\"detail\":\"Ad ad_76 in scope scope_356 achieved 66 confirmed outcomes with a cost per outcome of $11.59 USD.\"},{\"source_id\":\"outcome-report_1724\",\"detail\":\"Ad ad_75 in scope scope_356 has pending confirmed outcomes with qualification review open until 2026-04-27.\"},{\"source_id\":\"ad-limit_76\",\"detail\":\"Ad ad_76 in scope scope_356 has a maximum spend cap of $77.00 USD.\"}]",
+    "rationale": "Following the deterministic budget baseline and explicit allocation rules, ad_76 in scope_356 is qualified and ranks best with a confirmed cost per outcome of $11.59 USD, receiving its full ad limit allocation of $77 USD. Ad_75 in scope_356 is excluded from immediate rollout allocation because its primary outcome status is pending (settles on 2026-04-27, past the reporting cutoff). Scope_357 is ineligible (eligible = 0). Since the request budget is $155 USD and $77 USD is allocated to the single qualified pair, the remaining $78 USD is placed into unallocated_budget_usd."
+  }
+}

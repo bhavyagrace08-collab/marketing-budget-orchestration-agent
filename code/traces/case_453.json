@@ -1,0 +1,193 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "timestamp_utc": "2026-12-13T08:11:54.629061+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Loaded brief puma.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_453",
+        "as_of": "2026-10-18"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "app-early-access-1829335934289583.jpg",
+        "app-exclusive-drops-1080446293931056.jpg",
+        "campaign_21",
+        "case_453",
+        "delivery_1163",
+        "delivery_1164",
+        "delivery_1165",
+        "media/puma/app-early-access-1829335934289583.jpg",
+        "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "outcome-report_2430",
+        "outcome-report_2431",
+        "outcome-report_2432",
+        "outcome-report_2433",
+        "outcome-report_2434",
+        "outcome-report_2435",
+        "puma",
+        "puma.md",
+        "scope_558",
+        "scope_559",
+        "secondary-report_1232",
+        "secondary-report_1233",
+        "secondary-report_1234"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:11:54.626780+00:00",
+        "case_id": "case_453",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6591,
+        "output_tokens": 865,
+        "thinking_tokens": 0,
+        "total_tokens": 7456,
+        "estimated_cost_usd": 0.00414,
+        "latency_sec": 2.65,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_558\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_97\",\n      \"scope\": {\n        \"scope_id\": \"scope_558\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.89,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 11.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n       "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_559"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1233",
+        "detail": "Ad variant ad_98 in scope scope_558 achieved an 8.0% seven-day uninstall rate, satisfying the <=10% secondary limit."
+      },
+      {
+        "source_id": "secondary-report_1232",
+        "detail": "Ad variant ad_97 in scope scope_558 had an 11.0% seven-day uninstall rate, failing the <=10% secondary limit."
+      }
+    ],
+    "rationale": "Allocated the full $130 budget to ad_98 in scope_558 because it is fully qualified, meets the secondary seven-day uninstall rate limit of 10% (achieving 8.0%), and operates within an eligible scope. Ad_97 in scope_558 was disqualified from receiving rollout budget due to failing the secondary limit (11.0% uninstall rate), and scope_559 is ineligible (eligible=0). All budget has been successfully allocated with zero remaining."
+  },
+  "csv_row": {
+    "case_id": "case_453",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_558\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_558\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_559\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_558\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1233\",\"detail\":\"Ad variant ad_98 in scope scope_558 achieved an 8.0% seven-day uninstall rate, satisfying the <=10% secondary limit.\"},{\"source_id\":\"secondary-report_1232\",\"detail\":\"Ad variant ad_97 in scope scope_558 had an 11.0% seven-day uninstall rate, failing the <=10% secondary limit.\"}]",
+    "rationale": "Allocated the full $130 budget to ad_98 in scope_558 because it is fully qualified, meets the secondary seven-day uninstall rate limit of 10% (achieving 8.0%), and operates within an eligible scope. Ad_97 in scope_558 was disqualified from receiving rollout budget due to failing the secondary limit (11.0% uninstall rate), and scope_559 is ineligible (eligible=0). All budget has been successfully allocated with zero remaining."
+  }
+}

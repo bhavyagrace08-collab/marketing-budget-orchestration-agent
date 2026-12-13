@@ -1,0 +1,225 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "timestamp_utc": "2026-12-13T08:04:11.789406+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Loaded brief github.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_355",
+        "as_of": "2026-11-14"
+      },
+      "result_summary": "scopes=2, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_355",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "automate-release-notes-1123269653856922.mp4",
+        "campaign_30",
+        "case_355",
+        "delivery_707",
+        "delivery_708",
+        "delivery_709",
+        "delivery_710",
+        "github",
+        "github.md",
+        "media/github/automate-release-notes-1123269653856922.mp4",
+        "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "one-patch-every-repo-1029248403561261.mp4",
+        "outcome-report_1469",
+        "outcome-report_1470",
+        "outcome-report_1471",
+        "outcome-report_1472",
+        "outcome-report_1473",
+        "outcome-report_1474",
+        "outcome-report_1475",
+        "outcome-report_1476",
+        "scope_248",
+        "scope_249",
+        "secondary-report_805",
+        "secondary-report_806",
+        "secondary-report_807",
+        "secondary-report_808"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:04:11.787066+00:00",
+        "case_id": "case_355",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12451,
+        "output_tokens": 1266,
+        "thinking_tokens": 0,
+        "total_tokens": 13717,
+        "estimated_cost_usd": 0.0069,
+        "latency_sec": 3.56,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_187\",\n      \"scope\": {\n        \"scope_id\": \"scope_248\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_248\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.55,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"workflow_verification_failure_rate\",\n        \"value\": 10.87,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_249"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line caption"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates",
+          "mutually exclusive assignment roster and matched audit window"
+        ],
+        "finding": "Arm 01 (control ad_139) spent USD 425.85 to yield 65 confirmed outcomes at USD 6.55 per outcome with a 10.87% verification failure rate (passing the <= 12% limit). Arm 02 (treatment ad_187) spent USD 425.85 to yield 120 confirmed outcomes at USD 3.55 per outcome with a 10.48% verification failure rate (passing the <= 12% limit). The new opening-line experiment successfully improves verified completion and lowers cost per outcome for this cohort."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_355",
+        "detail": "A/B test comparing incumbent ad_139 against treatment ad_187 in scope_248 shows treatment ad_187 achieves a superior cost per outcome of USD 3.55 vs USD 6.55 while meeting the secondary failure rate limit."
+      },
+      {
+        "source_id": "outcome-report_1472",
+        "detail": "Ad_187 delivery_708 generated 30 confirmed first verified assigned workflow outcomes."
+      },
+      {
+        "source_id": "outcome-report_1474",
+        "detail": "Ad_187 delivery_709 generated 90 confirmed first verified assigned workflow outcomes."
+      }
+    ],
+    "rationale": "The opening-line experiment has concluded successfully as of reporting date 2026-11-14. Comparing arm_01 (control ad_139) and arm_02 (treatment ad_187) in scope_248, the new opening line in ad_187 ('Verify the assigned workflow result before finishing the exercise.') significantly improves verified completion and lowers cost per outcome from USD 6.55 to USD 3.55 while comfortably meeting the secondary workflow verification failure rate limit of 10.48% (<= 12%). Consequently, the full remaining budget of USD 130 is allocated entirely to ad_187 in scope_248 (reaching its ad and scope cap of USD 130). No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_355",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_248\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_248\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_249\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":11.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_248\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.48,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_355\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line caption\"],\"held_fixed\":[\"offer and CTA\",\"same media and original body copy\",\"same market, channel and delivery dates\",\"mutually exclusive assignment roster and matched audit window\"],\"finding\":\"Arm 01 (control ad_139) spent USD 425.85 to yield 65 confirmed outcomes at USD 6.55 per outcome with a 10.87% verification failure rate (passing the <= 12% limit). Arm 02 (treatment ad_187) spent USD 425.85 to yield 120 confirmed outcomes at USD 3.55 per outcome with a 10.48% verification failure rate (passing the <= 12% limit). The new opening-line experiment successfully improves verified completion and lowers cost per outcome for this cohort.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_355\",\"detail\":\"A/B test comparing incumbent ad_139 against treatment ad_187 in scope_248 shows treatment ad_187 achieves a superior cost per outcome of USD 3.55 vs USD 6.55 while meeting the secondary failure rate limit.\"},{\"source_id\":\"outcome-report_1472\",\"detail\":\"Ad_187 delivery_708 generated 30 confirmed first verified assigned workflow outcomes.\"},{\"source_id\":\"outcome-report_1474\",\"detail\":\"Ad_187 delivery_709 generated 90 confirmed first verified assigned workflow outcomes.\"}]",
+    "rationale": "The opening-line experiment has concluded successfully as of reporting date 2026-11-14. Comparing arm_01 (control ad_139) and arm_02 (treatment ad_187) in scope_248, the new opening line in ad_187 ('Verify the assigned workflow result before finishing the exercise.') significantly improves verified completion and lowers cost per outcome from USD 6.55 to USD 3.55 while comfortably meeting the secondary workflow verification failure rate limit of 10.48% (<= 12%). Consequently, the full remaining budget of USD 130 is allocated entirely to ad_187 in scope_248 (reaching its ad and scope cap of USD 130). No budget remains unallocated."
+  }
+}

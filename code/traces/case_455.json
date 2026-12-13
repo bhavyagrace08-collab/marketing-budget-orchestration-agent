@@ -1,0 +1,246 @@
+{
+  "case_id": "case_455",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "timestamp_utc": "2026-12-13T08:12:07.324429+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Loaded brief flipkart.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_455",
+        "as_of": "2026-11-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_455",
+        "ad-limit_917",
+        "ad-limit_919",
+        "ad-limit_921",
+        "ad-limit_922",
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "apparel-first-order-2747340085716616.jpg",
+        "campaign_19",
+        "case_455",
+        "delivery_2265",
+        "delivery_2266",
+        "delivery_2267",
+        "first-order-offer-953573607005202.jpg",
+        "flipkart",
+        "flipkart.md",
+        "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "media/meesho/first-order-offer-953573607005202.jpg",
+        "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "outcome-report_4758",
+        "outcome-report_4759",
+        "outcome-report_4760",
+        "outcome-report_4761",
+        "outcome-report_4762",
+        "outcome-report_4763",
+        "outcome-report_5268",
+        "outcome-report_5269",
+        "pet-accessory-first-order-4829636330599991.jpg",
+        "returning-shopper-offer-1452758810354364.jpg",
+        "scope_1301",
+        "scope_1302",
+        "secondary-report_2290",
+        "secondary-report_2291",
+        "secondary-report_2292"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Attached cached VLM analysis for 13/13 ads",
+      "ads_with_media_analysis": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:12:07.321197+00:00",
+        "case_id": "case_455",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10985,
+        "output_tokens": 1319,
+        "thinking_tokens": 0,
+        "total_tokens": 12304,
+        "estimated_cost_usd": 0.006593,
+        "latency_sec": 4.12,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_90', 'scope_1302')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_216\",\n      \"scope\": {\n        \"scope_id\": \"scope_1301\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_216\",\n      \"scope\": {\n        \"scope_id\": \"scope_1301\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.47,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 7.46,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_90', 'scope_1302')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_455",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad caption language (English body copy for ad_216 vs Telugu body copy for ad_217)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer and destination"
+        ],
+        "finding": "Arm 01 (ad_216 with English caption) delivered 93 confirmed outcomes out of 1,897 clicks on USD 509.04 spend, achieving a lower cost per outcome of USD 5.47 and a first-order delivery failure rate of 7.46% (passing the <= 10% limit). Arm 02 (ad_217 with Telugu caption) delivered 69 confirmed outcomes out of 2,090 clicks on USD 509.04 spend, resulting in a higher cost per outcome of USD 7.38 and a delivery failure rate of 7.81% (passing the limit)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_216 with Shop Now CTA",
+          "ad_216 with Learn More CTA"
+        ],
+        "varied": [
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "English body copy",
+          "Creative asset",
+          "Offer"
+        ],
+        "decision_rule": "Switch rollout budget to the CTA arm achieving a lower cost per outcome while keeping first_order_delivery_failure_rate <= 10% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2290",
+        "detail": "ad_216 in scope_1301 achieved a confirmed first_order_delivery_failure_rate of 7.46% (numerator 35, denominator 469), meeting the limit of <= 10%."
+      },
+      {
+        "source_id": "secondary-report_2291",
+        "detail": "ad_217 in scope_1301 achieved a confirmed first_order_delivery_failure_rate of 7.81% (numerator 35, denominator 448), meeting the limit of <= 10%."
+      },
+      {
+        "source_id": "ab-test_455",
+        "detail": "Completed A/B test comparison between ad_216 (English copy) and ad_217 (Telugu copy) demonstrating superior cost per outcome for ad_216 (USD 5.47 vs USD 7.38)."
+      }
+    ],
+    "rationale": "The campaign request for Hyderabad (scope_1301) specifies cost_per_outcome as the objective with a USD 120 budget. Both variant ad_216 and ad_217 are fully qualified, having confirmed primary metrics and secondary failure rates meeting the 10% limit. Ranking by cost per outcome favors ad_216 (USD 5.47 per outcome) over ad_217 (USD 7.38 per outcome). Consequently, the entire USD 120 budget is allocated to ad_216. No budget remains unallocated. The completed A/B test confirms ad_216 outperforms ad_217 under the current signed handoff."
+  },
+  "csv_row": {
+    "case_id": "case_455",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_455\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad caption language (English body copy for ad_216 vs Telugu body copy for ad_217)\"],\"held_fixed\":[\"Same eligible randomized audience\",\"Placement\",\"Delivery dates\",\"Qualifying cohort\",\"Offer and destination\"],\"finding\":\"Arm 01 (ad_216 with English caption) delivered 93 confirmed outcomes out of 1,897 clicks on USD 509.04 spend, achieving a lower cost per outcome of USD 5.47 and a first-order delivery failure rate of 7.46% (passing the <= 10% limit). Arm 02 (ad_217 with Telugu caption) delivered 69 confirmed outcomes out of 2,090 clicks on USD 509.04 spend, resulting in a higher cost per outcome of USD 7.38 and a delivery failure rate of 7.81% (passing the limit).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_216 with Shop Now CTA\",\"ad_216 with Learn More CTA\"],\"varied\":[\"CTA button text\"],\"held_fixed\":[\"Audience\",\"Placement\",\"English body copy\",\"Creative asset\",\"Offer\"],\"decision_rule\":\"Switch rollout budget to the CTA arm achieving a lower cost per outcome while keeping first_order_delivery_failure_rate <= 10% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2290\",\"detail\":\"ad_216 in scope_1301 achieved a confirmed first_order_delivery_failure_rate of 7.46% (numerator 35, denominator 469), meeting the limit of <= 10%.\"},{\"source_id\":\"secondary-report_2291\",\"detail\":\"ad_217 in scope_1301 achieved a confirmed first_order_delivery_failure_rate of 7.81% (numerator 35, denominator 448), meeting the limit of <= 10%.\"},{\"source_id\":\"ab-test_455\",\"detail\":\"Completed A/B test comparison between ad_216 (English copy) and ad_217 (Telugu copy) demonstrating superior cost per outcome for ad_216 (USD 5.47 vs USD 7.38).\"}]",
+    "rationale": "The campaign request for Hyderabad (scope_1301) specifies cost_per_outcome as the objective with a USD 120 budget. Both variant ad_216 and ad_217 are fully qualified, having confirmed primary metrics and secondary failure rates meeting the 10% limit. Ranking by cost per outcome favors ad_216 (USD 5.47 per outcome) over ad_217 (USD 7.38 per outcome). Consequently, the entire USD 120 budget is allocated to ad_216. No budget remains unallocated. The completed A/B test confirms ad_216 outperforms ad_217 under the current signed handoff."
+  }
+}

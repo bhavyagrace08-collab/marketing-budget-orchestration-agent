@@ -1,0 +1,172 @@
+{
+  "case_id": "case_498",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-13T08:15:49.705189+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "result_summary": "Loaded brief red-bull.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_115",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_498",
+        "delivery_1201",
+        "delivery_1202",
+        "festive-plans-1-1141689365129194.mp4",
+        "festive-plans-2-4732549503647523.mp4",
+        "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "outcome-report_2511",
+        "outcome-report_2512",
+        "outcome-report_2513",
+        "outcome-report_2514",
+        "red-bull",
+        "red-bull.md",
+        "scope_583",
+        "secondary-report_1270",
+        "secondary-report_1271"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:15:49.703244+00:00",
+        "case_id": "case_498",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6710,
+        "output_tokens": 801,
+        "thinking_tokens": 0,
+        "total_tokens": 7511,
+        "estimated_cost_usd": 0.004015,
+        "latency_sec": 2.47,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_68\",\n      \"scope\": {\n        \"scope_id\": \"scope_583\"\n      },\n      \"allocation_usd\": 72\n    }\n  ],\n  \"unallocated_budget_usd\": 73,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_583\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"stock_related_cancellation_rate\",\n        \"value\": 6.25,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2513",
+        "detail": "Ad ad_68 generated 13 confirmed fulfilled featured multipack orders in scope_583 with a confirmed cost per outcome of $8.60."
+      },
+      {
+        "source_id": "outcome-report_2514",
+        "detail": "Ad ad_67 has a pending outcome count (settles on 2026-12-20, after the as_of date) and does not meet the requirement of 13 confirmed outcomes."
+      },
+      {
+        "source_id": "secondary-report_1271",
+        "detail": "Ad ad_68 meets the secondary limit with a stock-related cancellation rate of 5.41% (below the 8% limit)."
+      }
+    ],
+    "rationale": "Ad ad_68 is fully qualified with a confirmed primary cost per outcome of $8.60, 13 confirmed outcomes exceeding the minimum requirement, and a passing secondary cancellation rate of 5.41%. Accordingly, it receives its full ad cap allocation of $72. Ad ad_67 remains pending with its outcome report settling on 2026-12-20 (after as_of 2026-12-16) and thus cannot be funded. The remaining $73 of the $145 request budget is left unallocated because ad_68 has reached its ad limit cap of $72 and no other qualified options are available."
+  },
+  "csv_row": {
+    "case_id": "case_498",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_583\"},\"allocation_usd\":72}]",
+    "unallocated_budget_usd": "73",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_583\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_583\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2513\",\"detail\":\"Ad ad_68 generated 13 confirmed fulfilled featured multipack orders in scope_583 with a confirmed cost per outcome of $8.60.\"},{\"source_id\":\"outcome-report_2514\",\"detail\":\"Ad ad_67 has a pending outcome count (settles on 2026-12-20, after the as_of date) and does not meet the requirement of 13 confirmed outcomes.\"},{\"source_id\":\"secondary-report_1271\",\"detail\":\"Ad ad_68 meets the secondary limit with a stock-related cancellation rate of 5.41% (below the 8% limit).\"}]",
+    "rationale": "Ad ad_68 is fully qualified with a confirmed primary cost per outcome of $8.60, 13 confirmed outcomes exceeding the minimum requirement, and a passing secondary cancellation rate of 5.41%. Accordingly, it receives its full ad cap allocation of $72. Ad ad_67 remains pending with its outcome report settling on 2026-12-20 (after as_of 2026-12-16) and thus cannot be funded. The remaining $73 of the $145 request budget is left unallocated because ad_68 has reached its ad limit cap of $72 and no other qualified options are available."
+  }
+}

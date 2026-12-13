@@ -1,0 +1,180 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "timestamp_utc": "2026-12-13T08:30:35.408076+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "result_summary": "Loaded brief red-bull.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_312",
+        "as_of": "2026-12-17"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_268",
+        "ad-limit_269",
+        "ad-limit_270",
+        "ad-limit_271",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_312",
+        "delivery_1602",
+        "delivery_1603",
+        "festive-plans-1-1141689365129194.mp4",
+        "festive-plans-2-4732549503647523.mp4",
+        "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "outcome-report_3368",
+        "outcome-report_3369",
+        "outcome-report_3370",
+        "outcome-report_3371",
+        "red-bull",
+        "red-bull.md",
+        "scope_838",
+        "scope_839",
+        "secondary-report_1671",
+        "secondary-report_1672"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:30:35.407103+00:00",
+        "case_id": "case_312",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7356,
+        "output_tokens": 841,
+        "thinking_tokens": 0,
+        "total_tokens": 8197,
+        "estimated_cost_usd": 0.004309,
+        "latency_sec": 2.62,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_838\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_838\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.75,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"stock_related_cancellation_rate\",\n        \"value\": 5.56,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Ad ad_67 in scope_838 has an approved max spend of USD 145 effective on 2026-12-16, which is active by the 2026-12-17 cutoff."
+      },
+      {
+        "source_id": "ad-limit_270",
+        "detail": "Ad-limit_270 for ad_67 has an effective date of 2021-12-21 (reported on 2026-12-17), making it not effective by the cutoff."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_67 in scope_838 achieved a confirmed cost per outcome of USD 4.75 with a stock-related cancellation rate of 5.56%, satisfying the <= 8% secondary limit."
+      }
+    ],
+    "rationale": "We allocated the full budget of USD 145 to ad_67 in scope_838 because it is fully qualified, meets the secondary cancellation rate limit (5.56% <= 8%), and matches the approved ad limit of USD 145 effective by the cutoff date (ad-limit_269). Ad_68 in scope_839 was excluded from receiving current allocation because the requested budget of USD 145 was entirely exhausted by the higher-ranked ad_67 (which has a lower cost per outcome of USD 4.75 versus USD 7.13). All allocated funds perfectly match the deterministic budget baseline."
+  },
+  "csv_row": {
+    "case_id": "case_312",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_839\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_269\",\"detail\":\"Ad ad_67 in scope_838 has an approved max spend of USD 145 effective on 2026-12-16, which is active by the 2026-12-17 cutoff.\"},{\"source_id\":\"ad-limit_270\",\"detail\":\"Ad-limit_270 for ad_67 has an effective date of 2021-12-21 (reported on 2026-12-17), making it not effective by the cutoff.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_67 in scope_838 achieved a confirmed cost per outcome of USD 4.75 with a stock-related cancellation rate of 5.56%, satisfying the <= 8% secondary limit.\"}]",
+    "rationale": "We allocated the full budget of USD 145 to ad_67 in scope_838 because it is fully qualified, meets the secondary cancellation rate limit (5.56% <= 8%), and matches the approved ad limit of USD 145 effective by the cutoff date (ad-limit_269). Ad_68 in scope_839 was excluded from receiving current allocation because the requested budget of USD 145 was entirely exhausted by the higher-ranked ad_67 (which has a lower cost per outcome of USD 4.75 versus USD 7.13). All allocated funds perfectly match the deterministic budget baseline."
+  }
+}

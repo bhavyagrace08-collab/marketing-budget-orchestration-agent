@@ -1,0 +1,223 @@
+{
+  "case_id": "case_353",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "timestamp_utc": "2026-12-13T08:04:01.139855+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Loaded brief stripe.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_353",
+        "as_of": "2026-10-22"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_290",
+        "ad-limit_291",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_353",
+        "delivery_1645",
+        "delivery_1646",
+        "delivery_1647",
+        "get-paid-without-code-956203527035969.mp4",
+        "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "merchant-payment-setup-1430259711995845.jpg",
+        "outcome-report_3459",
+        "outcome-report_3460",
+        "outcome-report_3461",
+        "outcome-report_3462",
+        "outcome-report_3463",
+        "outcome-report_3464",
+        "outcome-report_3465",
+        "scope_867",
+        "scope_868",
+        "secondary-report_1714",
+        "secondary-report_1715",
+        "secondary-report_1716",
+        "share-a-payment-link-1683921193299585.mp4",
+        "stored-card-invoice-workflow-1035355455972728.jpg",
+        "stripe",
+        "stripe.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Attached cached VLM analysis for 11/11 ads",
+      "ads_with_media_analysis": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:04:01.137697+00:00",
+        "case_id": "case_353",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 15044,
+        "output_tokens": 1035,
+        "thinking_tokens": 0,
+        "total_tokens": 16079,
+        "estimated_cost_usd": 0.007101,
+        "latency_sec": 3.01,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_867\"\n      },\n      \"allocation_usd\": 70\n    },\n    {\n      \"ad_variant_id\": \"ad_108\",\n      \"scope\": {\n        \"scope_id\": \"scope_868\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 35,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_867\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.36,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1714",
+        "detail": "Ad ad_107 in scope scope_867 met the live mode misrouting rate secondary limit of <= 2.0% with 0% misrouting."
+      },
+      {
+        "source_id": "secondary-report_1715",
+        "detail": "Ad ad_108 in scope scope_867 met the live mode misrouting rate secondary limit of <= 2.0% with 0% misrouting."
+      },
+      {
+        "source_id": "secondary-report_1716",
+        "detail": "Ad ad_108 in scope scope_868 met the live mode misrouting rate secondary limit of <= 2.0% with 0% misrouting."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline derived from campaign performance and available capacity across approved scopes. Ad ad_107 in scope_867 achieved the lowest cost per confirmed outcome ($6.36) and is fully funded up to its $70 ad limit and scope maximum. Ad ad_108 in scope_868 is funded up to its maximum capacity of $35. Ad ad_108 in scope_867 ($10.17 cost per outcome) is skipped because scope_867's $70 spend cap is entirely exhausted by ad_107. The remaining $35 of the requested $140 budget is left unallocated due to scope spend caps."
+  },
+  "csv_row": {
+    "case_id": "case_353",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_867\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_868\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "35",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_867\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_867\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_868\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1714\",\"detail\":\"Ad ad_107 in scope scope_867 met the live mode misrouting rate secondary limit of <= 2.0% with 0% misrouting.\"},{\"source_id\":\"secondary-report_1715\",\"detail\":\"Ad ad_108 in scope scope_867 met the live mode misrouting rate secondary limit of <= 2.0% with 0% misrouting.\"},{\"source_id\":\"secondary-report_1716\",\"detail\":\"Ad ad_108 in scope scope_868 met the live mode misrouting rate secondary limit of <= 2.0% with 0% misrouting.\"}]",
+    "rationale": "Allocations follow the deterministic baseline derived from campaign performance and available capacity across approved scopes. Ad ad_107 in scope_867 achieved the lowest cost per confirmed outcome ($6.36) and is fully funded up to its $70 ad limit and scope maximum. Ad ad_108 in scope_868 is funded up to its maximum capacity of $35. Ad ad_108 in scope_867 ($10.17 cost per outcome) is skipped because scope_867's $70 spend cap is entirely exhausted by ad_107. The remaining $35 of the requested $140 budget is left unallocated due to scope spend caps."
+  }
+}

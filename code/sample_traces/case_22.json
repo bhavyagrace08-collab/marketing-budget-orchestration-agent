@@ -1,0 +1,301 @@
+{
+  "case_id": "case_22",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "timestamp_utc": "2026-12-12T18:42:33.682074+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Loaded brief puma.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_22",
+        "as_of": "2026-10-16"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "app-early-access-1829335934289583.jpg",
+        "app-exclusive-drops-1080446293931056.jpg",
+        "campaign_21",
+        "case_22",
+        "delivery_353",
+        "delivery_354",
+        "delivery_355",
+        "delivery_356",
+        "delivery_357",
+        "delivery_358",
+        "delivery_359",
+        "delivery_360",
+        "delivery_361",
+        "delivery_362",
+        "delivery_363",
+        "delivery_364",
+        "delivery_365",
+        "delivery_366",
+        "delivery_367",
+        "delivery_368",
+        "media/puma/app-early-access-1829335934289583.jpg",
+        "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "outcome-report_705",
+        "outcome-report_706",
+        "outcome-report_707",
+        "outcome-report_708",
+        "outcome-report_709",
+        "outcome-report_710",
+        "outcome-report_711",
+        "outcome-report_712",
+        "outcome-report_713",
+        "outcome-report_714",
+        "outcome-report_715",
+        "outcome-report_716",
+        "outcome-report_717",
+        "outcome-report_718",
+        "outcome-report_719",
+        "outcome-report_720",
+        "outcome-report_721",
+        "outcome-report_722",
+        "outcome-report_723",
+        "outcome-report_724",
+        "outcome-report_725",
+        "outcome-report_726",
+        "outcome-report_727",
+        "outcome-report_728",
+        "outcome-report_729",
+        "outcome-report_730",
+        "outcome-report_731",
+        "outcome-report_732",
+        "outcome-report_733",
+        "outcome-report_734",
+        "outcome-report_735",
+        "outcome-report_736",
+        "puma",
+        "puma.md",
+        "scope_106",
+        "scope_109",
+        "scope_23",
+        "scope_87",
+        "secondary-report_394",
+        "secondary-report_395",
+        "secondary-report_396",
+        "secondary-report_398",
+        "secondary-report_399",
+        "secondary-report_400",
+        "secondary-report_401",
+        "secondary-report_402",
+        "secondary-report_403",
+        "secondary-report_404",
+        "secondary-report_405",
+        "secondary-report_407",
+        "secondary-report_408",
+        "secondary-report_409",
+        "secondary-report_410",
+        "secondary-report_411"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:42:33.678362+00:00",
+        "case_id": "case_22",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 16449,
+        "output_tokens": 1103,
+        "thinking_tokens": 0,
+        "total_tokens": 17552,
+        "estimated_cost_usd": 0.007692,
+        "latency_sec": 3.3,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_100', 'scope_106').",
+        "decision_metrics omitted ran pair ('ad_100', 'scope_23').",
+        "decision_metrics omitted ran pair ('ad_100', 'scope_87').",
+        "decision_metrics omitted ran pair ('ad_97', 'scope_106').",
+        "decision_metrics omitted ran pair ('ad_97', 'scope_109').",
+        "decision_metrics omitted ran pair ('ad_97', 'scope_23').",
+        "decision_metrics omitted ran pair ('ad_97', 'scope_87').",
+        "decision_metrics omitted ran pair ('ad_98', 'scope_106').",
+        "decision_metrics omitted ran pair ('ad_98', 'scope_109').",
+        "decision_metrics omitted ran pair ('ad_98', 'scope_87').",
+        "decision_metrics omitted ran pair ('ad_99', 'scope_106').",
+        "decision_metrics omitted ran pair ('ad_99', 'scope_87')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_99\",\n      \"scope\": {\n        \"scope_id\": \"scope_23\"\n      },\n      \"allocation_usd\": 78\n    },\n    {\n      \"ad_variant_id\": \"ad_100\",\n      \"scope\": {\n        \"scope_id\": \"scope_109\"\n      },\n      \"allocation_usd\": 78\n    }\n  ],\n  \"unallocated_budget_usd\": 44,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_99\",\n      \"scope\": {\n        \"scope_id\": \"scope_23\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.88,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_100', 'scope_106').",
+    "decision_metrics omitted ran pair ('ad_100', 'scope_23').",
+    "decision_metrics omitted ran pair ('ad_100', 'scope_87').",
+    "decision_metrics omitted ran pair ('ad_97', 'scope_106').",
+    "decision_metrics omitted ran pair ('ad_97', 'scope_109').",
+    "decision_metrics omitted ran pair ('ad_97', 'scope_23').",
+    "decision_metrics omitted ran pair ('ad_97', 'scope_87').",
+    "decision_metrics omitted ran pair ('ad_98', 'scope_106').",
+    "decision_metrics omitted ran pair ('ad_98', 'scope_109').",
+    "decision_metrics omitted ran pair ('ad_98', 'scope_87').",
+    "decision_metrics omitted ran pair ('ad_99', 'scope_106').",
+    "decision_metrics omitted ran pair ('ad_99', 'scope_87')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "allocation_usd": 78
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 44,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_395",
+        "detail": "Confirmed seven_day_uninstall_rate for ad_100 in Colorado (scope_109) is 2.56%, meeting the <=8% limit."
+      },
+      {
+        "source_id": "secondary-report_404",
+        "detail": "Confirmed seven_day_uninstall_rate for ad_99 in Texas (scope_23) is 3.12%, meeting the <=8% limit."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic budget baseline and priority rules. Ad_99 in Texas (scope_23) and ad_100 in Colorado (scope_109) are fully qualified, confirmed on primary and secondary metrics (uninstall rate <= 8%), and ranked best by cost per fulfilled first app order. Each receives their full scope max spend cap of USD 78. Remaining qualified pairs are evaluated, but budget is exhausted after allocating USD 156 total, leaving USD 44 unallocated. Other pairs either violated secondary uninstall rate limits (>8%) or lacked settled secondary reports as of the cutoff date."
+  },
+  "csv_row": {
+    "case_id": "case_22",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_23\"},\"allocation_usd\":78},{\"ad_variant_id\":\"ad_100\",\"scope\":{\"scope_id\":\"scope_109\"},\"allocation_usd\":78}]",
+    "unallocated_budget_usd": "44",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_23\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":3.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_100\",\"scope\":{\"scope_id\":\"scope_109\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_109\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":2.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_23\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":1.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_395\",\"detail\":\"Confirmed seven_day_uninstall_rate for ad_100 in Colorado (scope_109) is 2.56%, meeting the <=8% limit.\"},{\"source_id\":\"secondary-report_404\",\"detail\":\"Confirmed seven_day_uninstall_rate for ad_99 in Texas (scope_23) is 3.12%, meeting the <=8% limit.\"}]",
+    "rationale": "Allocations follow the deterministic budget baseline and priority rules. Ad_99 in Texas (scope_23) and ad_100 in Colorado (scope_109) are fully qualified, confirmed on primary and secondary metrics (uninstall rate <= 8%), and ranked best by cost per fulfilled first app order. Each receives their full scope max spend cap of USD 78. Remaining qualified pairs are evaluated, but budget is exhausted after allocating USD 156 total, leaving USD 44 unallocated. Other pairs either violated secondary uninstall rate limits (>8%) or lacked settled secondary reports as of the cutoff date."
+  }
+}

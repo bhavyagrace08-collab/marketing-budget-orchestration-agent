@@ -1,0 +1,207 @@
+{
+  "case_id": "case_526",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "timestamp_utc": "2026-12-13T08:17:45.583234+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Loaded brief puma.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_406",
+        "ad-limit_407",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "app-early-access-1829335934289583.jpg",
+        "app-exclusive-drops-1080446293931056.jpg",
+        "campaign_21",
+        "case_526",
+        "delivery_1821",
+        "delivery_1822",
+        "delivery_1823",
+        "media/puma/app-early-access-1829335934289583.jpg",
+        "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "outcome-report_3825",
+        "outcome-report_3826",
+        "outcome-report_3827",
+        "outcome-report_3828",
+        "outcome-report_3829",
+        "outcome-report_3830",
+        "outcome-report_3831",
+        "puma",
+        "puma.md",
+        "scope_990",
+        "scope_991",
+        "secondary-report_1890",
+        "secondary-report_1891",
+        "secondary-report_1892"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:17:45.580890+00:00",
+        "case_id": "case_526",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7231,
+        "output_tokens": 1057,
+        "thinking_tokens": 0,
+        "total_tokens": 8288,
+        "estimated_cost_usd": 0.004812,
+        "latency_sec": 2.88,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_97\",\n      \"scope\": {\n        \"scope_id\": \"scope_990\"\n      },\n      \"allocation_usd\": 65\n    },\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_991\"\n      },\n      \"allocation_usd\": 35\n    }\n  ],\n  \"unallocated_budget_usd\": 30,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_97\",\n      \"scope\": {\n        \"scope_id\": \"scope_990\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.87,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1890",
+        "detail": "Ad_98 in scope_990 achieved a 7-day uninstall rate of 7.91% (66/834), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1891",
+        "detail": "Ad_97 in scope_990 achieved a 7-day uninstall rate of 5.88% (33/561), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1892",
+        "detail": "Ad_98 in scope_991 achieved a 7-day uninstall rate of 6.25% (22/352), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic budget baseline by prioritizing qualified ad-scope pairs based on cost_per_outcome while respecting ad and scope spending caps. Ad_97 in scope_990 achieves the best cost per fulfilled first app order ($5.87) and is funded up to its $65 ad cap. Ad_98 in scope_991 is funded up to its $35 cap with a cost per outcome of $17.46. Ad_98 in scope_990 is excluded from allocation because scope_990's maximum spend cap of $65 is fully utilized by ad_97. The remaining $30 of the $130 budget is left unallocated due to these segment and variant capacity limits."
+  },
+  "csv_row": {
+    "case_id": "case_526",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_990\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.91,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":17.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1890\",\"detail\":\"Ad_98 in scope_990 achieved a 7-day uninstall rate of 7.91% (66/834), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_1891\",\"detail\":\"Ad_97 in scope_990 achieved a 7-day uninstall rate of 5.88% (33/561), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_1892\",\"detail\":\"Ad_98 in scope_991 achieved a 7-day uninstall rate of 6.25% (22/352), meeting the <=10% limit.\"}]",
+    "rationale": "Allocations follow the deterministic budget baseline by prioritizing qualified ad-scope pairs based on cost_per_outcome while respecting ad and scope spending caps. Ad_97 in scope_990 achieves the best cost per fulfilled first app order ($5.87) and is funded up to its $65 ad cap. Ad_98 in scope_991 is funded up to its $35 cap with a cost per outcome of $17.46. Ad_98 in scope_990 is excluded from allocation because scope_990's maximum spend cap of $65 is fully utilized by ad_97. The remaining $30 of the $130 budget is left unallocated due to these segment and variant capacity limits."
+  }
+}

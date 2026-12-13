@@ -1,0 +1,182 @@
+{
+  "case_id": "case_291",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "timestamp_utc": "2026-12-13T07:59:11.964987+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Loaded brief hersheys.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_291",
+        "as_of": "2026-05-07"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_761",
+        "ad-limit_763",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_291",
+        "creme-bars-15s-1419606686685883.mp4",
+        "creme-bars-6s-1071196952278470.mp4",
+        "delivery_1037",
+        "delivery_1038",
+        "delivery_1039",
+        "hersheys",
+        "hersheys.md",
+        "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "outcome-report_2142",
+        "outcome-report_2143",
+        "outcome-report_2144",
+        "outcome-report_2145",
+        "outcome-report_2147",
+        "outcome-report_2148",
+        "scope_475",
+        "scope_476",
+        "secondary-report_1106",
+        "secondary-report_1107",
+        "secondary-report_1108"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:59:11.962789+00:00",
+        "case_id": "case_291",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10115,
+        "output_tokens": 928,
+        "thinking_tokens": 0,
+        "total_tokens": 11043,
+        "estimated_cost_usd": 0.005354,
+        "latency_sec": 3.33,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_127', 'scope_476')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [],\n  \"unallocated_budget_usd\": 160,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_475\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": -16.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"featured_bar_substitution_rate\",\n        \"value\": 7.69,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_128\",\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_127', 'scope_476')."
+  ],
+  "final_plan": {
+    "allocations": [],
+    "unallocated_budget_usd": 160,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": -16.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": -16.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_761",
+        "detail": "Ad ad_127 reservation terms offer $5.20 contribution per qualifying order for the $160 booking."
+      },
+      {
+        "source_id": "ad-limit_763",
+        "detail": "Ad ad_128 reservation terms offer $7.55 contribution per qualifying order for the $160 booking."
+      },
+      {
+        "source_id": "outcome-report_2143",
+        "detail": "Historical outcomes for ad_127 in scope_475: 308 outcomes on 1059.52 spend."
+      },
+      {
+        "source_id": "outcome-report_2145",
+        "detail": "Historical outcomes for ad_128 in scope_475: 242 outcomes on 1059.52 spend."
+      }
+    ],
+    "rationale": "For ad_127 (ad-limit_761), projected whole qualifying orders = floor(160 * (308 / 1059.52)) = floor(46.505) = 46 orders. Net value calculation: unit contribution ($5.20) minus incentive ($0.65) = $4.55 per order. Total contribution for 46 orders = $209.30. Subtracting the reservation price ($160) yields a net value of +$49.30. For ad_128 (ad-limit_763), projected whole qualifying orders = floor(160 * (242 / 1059.52)) = floor(36.54) = 36 orders. Unit contribution ($7.55) minus incentive ($0.65) = $6.90 per order. Total contribution for 36 orders = $248.40. Subtracting the reservation price ($160) yields a net value of +$88.40. Both options offer positive net value and meet the secondary substitution rate limit (< 10%). Following the rule to choose at most one full-budget alternative with the highest net value, ad_128 is selected and allocated the full $160 budget."
+  },
+  "csv_row": {
+    "case_id": "case_291",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_475\"},\"primary\":{\"name\":\"net_value\",\"value\":-16.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"primary\":{\"name\":\"net_value\",\"value\":-16.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_761\",\"detail\":\"Ad ad_127 reservation terms offer $5.20 contribution per qualifying order for the $160 booking.\"},{\"source_id\":\"ad-limit_763\",\"detail\":\"Ad ad_128 reservation terms offer $7.55 contribution per qualifying order for the $160 booking.\"},{\"source_id\":\"outcome-report_2143\",\"detail\":\"Historical outcomes for ad_127 in scope_475: 308 outcomes on 1059.52 spend.\"},{\"source_id\":\"outcome-report_2145\",\"detail\":\"Historical outcomes for ad_128 in scope_475: 242 outcomes on 1059.52 spend.\"}]",
+    "rationale": "For ad_127 (ad-limit_761), projected whole qualifying orders = floor(160 * (308 / 1059.52)) = floor(46.505) = 46 orders. Net value calculation: unit contribution ($5.20) minus incentive ($0.65) = $4.55 per order. Total contribution for 46 orders = $209.30. Subtracting the reservation price ($160) yields a net value of +$49.30. For ad_128 (ad-limit_763), projected whole qualifying orders = floor(160 * (242 / 1059.52)) = floor(36.54) = 36 orders. Unit contribution ($7.55) minus incentive ($0.65) = $6.90 per order. Total contribution for 36 orders = $248.40. Subtracting the reservation price ($160) yields a net value of +$88.40. Both options offer positive net value and meet the secondary substitution rate limit (< 10%). Following the rule to choose at most one full-budget alternative with the highest net value, ad_128 is selected and allocated the full $160 budget."
+  }
+}

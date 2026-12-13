@@ -1,0 +1,212 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "timestamp_utc": "2026-12-13T07:47:55.704611+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Loaded brief lovable.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_143",
+        "as_of": "2026-02-04"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_497",
+        "ad-limit_498",
+        "ad-limit_499",
+        "ad-limit_500",
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_143",
+        "delivery_2381",
+        "delivery_2382",
+        "lovable",
+        "lovable.md",
+        "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "outcome-report_4997",
+        "outcome-report_4998",
+        "outcome-report_4999",
+        "outcome-report_5000",
+        "scope_1385",
+        "scope_1386",
+        "secondary-report_2392",
+        "secondary-report_2393",
+        "tools-that-fit-15s-2671352843267916.mp4",
+        "tools-that-fit-35s-1553684446562893.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:47:55.701936+00:00",
+        "case_id": "case_143",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11309,
+        "output_tokens": 1073,
+        "thinking_tokens": 0,
+        "total_tokens": 12382,
+        "estimated_cost_usd": 0.006075,
+        "latency_sec": 2.7,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1385\"\n      },\n      \"allocation_usd\": 82\n    },\n    {\n      \"ad_variant_id\": \"ad_114\",\n      \"scope\": {\n        \"scope_id\": \"scope_1386\"\n      },\n      \"allocation_usd\": 63\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1385\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.08,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "workflow check placement",
+        "reference": "00:03–00:05",
+        "proposed_change": "Introduce the workflow check indicator earlier in the prompt typing sequence or ensure it matches the verification requirement explicitly.",
+        "reason": "Addresses the client's draft creative question regarding when the workflow check should appear in the ad.",
+        "source_id": "ad_113"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_113 (standard workflow check)",
+          "ad_198 (revised workflow check timing)"
+        ],
+        "varied": [
+          "timing and placement of the workflow check in the ad copy/video"
+        ],
+        "held_fixed": [
+          "target audience",
+          "starter brief",
+          "platform"
+        ],
+        "decision_rule": "Switch budget to the variant yielding lower cost per verified first published working project while maintaining a post_publish_verification_failure_rate <= 10% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_498",
+        "detail": "Ad ad_113 in scope scope_1385 has an active spend clearance cap of USD 82 effective on 2026-02-03."
+      },
+      {
+        "source_id": "ad-limit_499",
+        "detail": "Ad ad_114 in scope scope_1386 has an active spend clearance cap of USD 63 effective on 2026-02-03."
+      }
+    ],
+    "rationale": "The client requested an allocation for the remaining budget of USD 145. Both ad_113 (scope_1385) and ad_114 (scope_1386) are fully qualified, meeting their primary and secondary metric limits. Ad ad_113 is allocated USD 82 up to its ad limit cap, and ad_114 is allocated USD 63 up to its ad limit cap. The combined allocation exactly equals the USD 145 budget, leaving USD 0 unallocated. A proposed comparison is included to test draft creative variations regarding workflow check timing as requested."
+  },
+  "csv_row": {
+    "case_id": "case_143",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"allocation_usd\":63}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"element\":\"workflow check placement\",\"reference\":\"00:03–00:05\",\"proposed_change\":\"Introduce the workflow check indicator earlier in the prompt typing sequence or ensure it matches the verification requirement explicitly.\",\"reason\":\"Addresses the client's draft creative question regarding when the workflow check should appear in the ad.\",\"source_id\":\"ad_113\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_113 (standard workflow check)\",\"ad_198 (revised workflow check timing)\"],\"varied\":[\"timing and placement of the workflow check in the ad copy/video\"],\"held_fixed\":[\"target audience\",\"starter brief\",\"platform\"],\"decision_rule\":\"Switch budget to the variant yielding lower cost per verified first published working project while maintaining a post_publish_verification_failure_rate <= 10% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_498\",\"detail\":\"Ad ad_113 in scope scope_1385 has an active spend clearance cap of USD 82 effective on 2026-02-03.\"},{\"source_id\":\"ad-limit_499\",\"detail\":\"Ad ad_114 in scope scope_1386 has an active spend clearance cap of USD 63 effective on 2026-02-03.\"}]",
+    "rationale": "The client requested an allocation for the remaining budget of USD 145. Both ad_113 (scope_1385) and ad_114 (scope_1386) are fully qualified, meeting their primary and secondary metric limits. Ad ad_113 is allocated USD 82 up to its ad limit cap, and ad_114 is allocated USD 63 up to its ad limit cap. The combined allocation exactly equals the USD 145 budget, leaving USD 0 unallocated. A proposed comparison is included to test draft creative variations regarding workflow check timing as requested."
+  }
+}

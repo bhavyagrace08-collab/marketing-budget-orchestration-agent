@@ -1,0 +1,234 @@
+{
+  "case_id": "case_274",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "timestamp_utc": "2026-12-13T07:58:08.410484+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Loaded brief ikea.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_274",
+        "as_of": "2026-01-31"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_274",
+        "delivery_2129",
+        "delivery_2130",
+        "delivery_2131",
+        "delivery_2132",
+        "free-kit-family-context-1336231831609815.jpg",
+        "ikea",
+        "ikea.md",
+        "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "outcome-report_4471",
+        "outcome-report_4472",
+        "outcome-report_4473",
+        "outcome-report_4474",
+        "outcome-report_4475",
+        "outcome-report_4476",
+        "outcome-report_4477",
+        "outcome-report_4478",
+        "scope_1201",
+        "scope_1202",
+        "scope_1203",
+        "secondary-report_2176",
+        "secondary-report_2177",
+        "secondary-report_2178",
+        "wall-anchoring-dresser-1642332730796213.jpg",
+        "wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:58:08.409382+00:00",
+        "case_id": "case_274",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8856,
+        "output_tokens": 1183,
+        "thinking_tokens": 0,
+        "total_tokens": 10039,
+        "estimated_cost_usd": 0.005614,
+        "latency_sec": 3.1,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_1202\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_1201\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"unavailab"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1201"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1203"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2132",
+        "detail": "Delivery 2132 in scope_1201 (NYC Facebook iOS) has unavailable outcomes and is ineligible (eligible = 0), so it provides no usable benchmark for rollout allocation."
+      },
+      {
+        "source_id": "delivery_2129",
+        "detail": "Delivery 2129 in scope_1202 (NYC Facebook iOS, eligible = 1) for ad_01 produced 80 confirmed outcomes at $6.30 cost per outcome with a 9.09% rejection rate, meeting the secondary limit of <=12%."
+      },
+      {
+        "source_id": "delivery_2130",
+        "detail": "Delivery 2130 in scope_1202 for ad_05 produced 60 confirmed outcomes at $8.40 cost per outcome with a 9.23% rejection rate."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and explicit allocation rules, scope_1202 is the only eligible target scope in New York City with confirmed performance. Within scope_1202, ad_01 achieved a superior cost per outcome ($6.30) compared to ad_05 ($8.40) while meeting the secondary kit eligibility rejection rate limit. The entire budget of $120.00 is allocated to ad_01 in scope_1202 up to its ad and scope caps. Other scopes such as scope_1201 (using reference delivery_2132) and scope_1203 are marked ineligible (eligible = 0) and thus excluded from immediate rollout allocation."
+  },
+  "csv_row": {
+    "case_id": "case_274",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1201\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1202\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1203\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2132\",\"detail\":\"Delivery 2132 in scope_1201 (NYC Facebook iOS) has unavailable outcomes and is ineligible (eligible = 0), so it provides no usable benchmark for rollout allocation.\"},{\"source_id\":\"delivery_2129\",\"detail\":\"Delivery 2129 in scope_1202 (NYC Facebook iOS, eligible = 1) for ad_01 produced 80 confirmed outcomes at $6.30 cost per outcome with a 9.09% rejection rate, meeting the secondary limit of <=12%.\"},{\"source_id\":\"delivery_2130\",\"detail\":\"Delivery 2130 in scope_1202 for ad_05 produced 60 confirmed outcomes at $8.40 cost per outcome with a 9.23% rejection rate.\"}]",
+    "rationale": "Following the deterministic budget baseline and explicit allocation rules, scope_1202 is the only eligible target scope in New York City with confirmed performance. Within scope_1202, ad_01 achieved a superior cost per outcome ($6.30) compared to ad_05 ($8.40) while meeting the secondary kit eligibility rejection rate limit. The entire budget of $120.00 is allocated to ad_01 in scope_1202 up to its ad and scope caps. Other scopes such as scope_1201 (using reference delivery_2132) and scope_1203 are marked ineligible (eligible = 0) and thus excluded from immediate rollout allocation."
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "timestamp_utc": "2026-12-13T08:00:23.386951+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Loaded brief ikea.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_305",
+        "as_of": "2026-01-29"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_305",
+        "ad-limit_887",
+        "ad-limit_889",
+        "ad-limit_891",
+        "ad-limit_892",
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_305",
+        "delivery_2166",
+        "delivery_2167",
+        "delivery_2168",
+        "free-kit-family-context-1336231831609815.jpg",
+        "ikea",
+        "ikea.md",
+        "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "outcome-report_4549",
+        "outcome-report_4550",
+        "outcome-report_4551",
+        "outcome-report_4552",
+        "outcome-report_4553",
+        "outcome-report_4554",
+        "outcome-report_5258",
+        "outcome-report_5259",
+        "scope_1229",
+        "scope_1230",
+        "secondary-report_2206",
+        "secondary-report_2207",
+        "secondary-report_2208",
+        "wall-anchoring-dresser-1642332730796213.jpg",
+        "wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:00:23.385691+00:00",
+        "case_id": "case_305",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10149,
+        "output_tokens": 1739,
+        "thinking_tokens": 0,
+        "total_tokens": 11888,
+        "estimated_cost_usd": 0.007392,
+        "latency_sec": 4.78,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_213\",\n      \"scope\": {\n        \"scope_id\": \"scope_1229\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_213\",\n      \"scope\": {\n        \"scope_id\": \"scope_1229\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 14.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.82,\n        \"unit\": \"percent\",\n        \"status\": \"confirme"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1230"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "visual_elements",
+        "reference": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "proposed_change": "Incorporate the active demonstration visual featuring the tipping white dresser and open drawers (as seen in ad_04) while retaining the approved safety headline and model-check caption.",
+        "reason": "The current asset uses family context, but the trafficking notes and slot specs indicate demonstration inventory showing the tilted dresser is available and improves engagement when paired with model-check education.",
+        "source_id": "ad-limit_891"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad variant (ad_213 vs ad_212)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_213) achieved 49 confirmed outcomes with $689.43 spend, yielding a cost per outcome of $14.07 and an 8.82% rejection rate (meeting the <=12% limit). Arm 02 (ad_212) achieved 36 confirmed outcomes with $689.43 spend, yielding a cost per outcome of $19.15 and a 9.80% rejection rate (meeting the <=12% limit). Ad_213 outperformed ad_212 with a lower cost per outcome."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_213 (existing family context visual)",
+          "ad_213_variant (tipping dresser demonstration visual)"
+        ],
+        "varied": [
+          "media asset (family context image vs. tipping dresser demonstration image)"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "CTA",
+          "audience scope_1229",
+          "offer",
+          "destination"
+        ],
+        "decision_rule": "Switch rollout entirely to the winning creative variant if cost per outcome is lower and the kit eligibility rejection rate remains at or below 12% after both arms settle.",
+        "estimated_cost_usd": 120,
+        "available_for_test_usd": 300,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5258",
+        "detail": "Confirmed 49 eligible kit requests for delivery_2166 (ad_213) deduplicated and counted under the campaign qualifying outcome rule."
+      },
+      {
+        "source_id": "outcome-report_5259",
+        "detail": "Confirmed 36 eligible kit requests for delivery_2167 (ad_212) deduplicated and counted under the campaign qualifying outcome rule."
+      },
+      {
+        "source_id": "secondary-report_2206",
+        "detail": "Kit eligibility rejection rate for delivery_2166 (ad_213) is 8.82% (42/476), meeting the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_2207",
+        "detail": "Kit eligibility rejection rate for delivery_2167 (ad_212) is 9.80% (35/357), meeting the <=12% limit."
+      }
+    ],
+    "rationale": "Based on the deterministic budget baseline and objective of cost_per_outcome, ad_213 in scope_1229 is the top-performing qualified pair with a confirmed cost per outcome of $14.07 and a secondary rejection rate of 8.82% (well within the 12% limit). Ad_212 in scope_1229 is less efficient at $19.15 per outcome. Scope_1230 is ineligible for this campaign run. The full budget of $120 is allocated to ad_213 in scope_1229 up to its ad and scope caps, leaving $0 unallocated. A follow-up A/B test is proposed to evaluate incorporating the tipping dresser demonstration visual against the family context visual."
+  },
+  "csv_row": {
+    "case_id": "case_305",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1229\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_02\",\"scope\":{\"scope_id\":\"scope_1230\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.1,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"visual_elements\",\"reference\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"proposed_change\":\"Incorporate the active demonstration visual featuring the tipping white dresser and open drawers (as seen in ad_04) while retaining the approved safety headline and model-check caption.\",\"reason\":\"The current asset uses family context, but the trafficking notes and slot specs indicate demonstration inventory showing the tilted dresser is available and improves engagement when paired with model-check education.\",\"source_id\":\"ad-limit_891\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_305\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad variant (ad_213 vs ad_212)\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Arm 01 (ad_213) achieved 49 confirmed outcomes with $689.43 spend, yielding a cost per outcome of $14.07 and an 8.82% rejection rate (meeting the <=12% limit). Arm 02 (ad_212) achieved 36 confirmed outcomes with $689.43 spend, yielding a cost per outcome of $19.15 and a 9.80% rejection rate (meeting the <=12% limit). Ad_213 outperformed ad_212 with a lower cost per outcome.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_213 (existing family context visual)\",\"ad_213_variant (tipping dresser demonstration visual)\"],\"varied\":[\"media asset (family context image vs. tipping dresser demonstration image)\"],\"held_fixed\":[\"ad copy\",\"CTA\",\"audience scope_1229\",\"offer\",\"destination\"],\"decision_rule\":\"Switch rollout entirely to the winning creative variant if cost per outcome is lower and the kit eligibility rejection rate remains at or below 12% after both arms settle.\",\"estimated_cost_usd\":120,\"available_for_test_usd\":300,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5258\",\"detail\":\"Confirmed 49 eligible kit requests for delivery_2166 (ad_213) deduplicated and counted under the campaign qualifying outcome rule.\"},{\"source_id\":\"outcome-report_5259\",\"detail\":\"Confirmed 36 eligible kit requests for delivery_2167 (ad_212) deduplicated and counted under the campaign qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2206\",\"detail\":\"Kit eligibility rejection rate for delivery_2166 (ad_213) is 8.82% (42/476), meeting the <=12% limit.\"},{\"source_id\":\"secondary-report_2207\",\"detail\":\"Kit eligibility rejection rate for delivery_2167 (ad_212) is 9.80% (35/357), meeting the <=12% limit.\"}]",
+    "rationale": "Based on the deterministic budget baseline and objective of cost_per_outcome, ad_213 in scope_1229 is the top-performing qualified pair with a confirmed cost per outcome of $14.07 and a secondary rejection rate of 8.82% (well within the 12% limit). Ad_212 in scope_1229 is less efficient at $19.15 per outcome. Scope_1230 is ineligible for this campaign run. The full budget of $120 is allocated to ad_213 in scope_1229 up to its ad and scope caps, leaving $0 unallocated. A follow-up A/B test is proposed to evaluate incorporating the tipping dresser demonstration visual against the family context visual."
+  }
+}

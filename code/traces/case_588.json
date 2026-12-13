@@ -1,0 +1,249 @@
+{
+  "case_id": "case_588",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "timestamp_utc": "2026-12-13T08:22:19.381650+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_588",
+        "as_of": "2026-09-25"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_588",
+        "ad-limit_929",
+        "ad-limit_931",
+        "ad-limit_933",
+        "ad-limit_934",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_588",
+        "delivery_2336",
+        "delivery_2337",
+        "delivery_2338",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_4905",
+        "outcome-report_4906",
+        "outcome-report_4907",
+        "outcome-report_4908",
+        "outcome-report_4909",
+        "outcome-report_4910",
+        "outcome-report_5272",
+        "outcome-report_5273",
+        "scope_1353",
+        "scope_1354",
+        "secondary-report_2350",
+        "secondary-report_2351",
+        "secondary-report_2352"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:22:19.379272+00:00",
+        "case_id": "case_588",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9650,
+        "output_tokens": 1284,
+        "thinking_tokens": 0,
+        "total_tokens": 10934,
+        "estimated_cost_usd": 0.006105,
+        "latency_sec": 3.54,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_219\",\n      \"scope\": {\n        \"scope_id\": \"scope_1353\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_219\",\n      \"scope\": {\n        \"scope_id\": \"scope_1353\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.57,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.02,\n        \"unit\": \"percent\",\n        \"status\": \"conf"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_1354"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_588",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_variant_id"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Completed A/B test ab-test_588 compared ad_218 (arm_01, spend USD 518.14, 69 confirmed outcomes, return rate 7.14%) against ad_219 (arm_02, spend USD 518.14, 93 confirmed outcomes, return rate 7.02%). Both met the secondary return rate limit of <=10%. ad_219 won on cost per outcome (USD 5.57 vs USD 7.51)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_219 baseline copy",
+          "ad_219 refined copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "ad_219 creative media",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Switch rollout budget to the winning arm if it achieves a lower cost per retained Air Monarch IV order while maintaining a return rate <= 10% after settlement."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_588",
+        "detail": "Completed A/B test showing ad_219 superior performance over ad_218 in scope_1353."
+      },
+      {
+        "source_id": "ad-limit_933",
+        "detail": "Signed trafficking handoff confirming ad_219 is authorized for placement in scope_1353."
+      }
+    ],
+    "rationale": "Ad variant ad_219 in scope_1353 is fully qualified with confirmed primary and secondary metrics meeting limits, and an active ad limit. It outperformed ad_218 in the completed A/B test (ab-test_588) with a lower cost per outcome of USD 5.57 vs USD 7.51 and a 7.02% return rate. The full budget of USD 125 is allocated to ad_219 up to its cap, leaving zero unallocated budget. Other scopes were ineligible."
+  },
+  "csv_row": {
+    "case_id": "case_588",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1353\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1353\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1353\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_173\",\"scope\":{\"scope_id\":\"scope_1354\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.64,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_588\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_variant_id\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Completed A/B test ab-test_588 compared ad_218 (arm_01, spend USD 518.14, 69 confirmed outcomes, return rate 7.14%) against ad_219 (arm_02, spend USD 518.14, 93 confirmed outcomes, return rate 7.02%). Both met the secondary return rate limit of <=10%. ad_219 won on cost per outcome (USD 5.57 vs USD 7.51).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_219 baseline copy\",\"ad_219 refined copy\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"ad_219 creative media\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"decision_rule\":\"Switch rollout budget to the winning arm if it achieves a lower cost per retained Air Monarch IV order while maintaining a return rate <= 10% after settlement.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_588\",\"detail\":\"Completed A/B test showing ad_219 superior performance over ad_218 in scope_1353.\"},{\"source_id\":\"ad-limit_933\",\"detail\":\"Signed trafficking handoff confirming ad_219 is authorized for placement in scope_1353.\"}]",
+    "rationale": "Ad variant ad_219 in scope_1353 is fully qualified with confirmed primary and secondary metrics meeting limits, and an active ad limit. It outperformed ad_218 in the completed A/B test (ab-test_588) with a lower cost per outcome of USD 5.57 vs USD 7.51 and a 7.02% return rate. The full budget of USD 125 is allocated to ad_219 up to its cap, leaving zero unallocated budget. Other scopes were ineligible."
+  }
+}

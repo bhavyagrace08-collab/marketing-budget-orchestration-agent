@@ -1,0 +1,238 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "timestamp_utc": "2026-12-13T08:30:30.777791+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Loaded brief ikea.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_88",
+        "as_of": "2026-01-27"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_12",
+        "ad-limit_13",
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_88",
+        "delivery_753",
+        "delivery_754",
+        "delivery_755",
+        "free-kit-family-context-1336231831609815.jpg",
+        "ikea",
+        "ikea.md",
+        "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "outcome-report_1505",
+        "outcome-report_1506",
+        "outcome-report_1507",
+        "outcome-report_1508",
+        "outcome-report_1509",
+        "outcome-report_1510",
+        "scope_289",
+        "scope_290",
+        "secondary-report_822",
+        "secondary-report_823",
+        "secondary-report_824",
+        "wall-anchoring-dresser-1642332730796213.jpg",
+        "wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:30:30.776561+00:00",
+        "case_id": "case_88",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8410,
+        "output_tokens": 1222,
+        "thinking_tokens": 0,
+        "total_tokens": 9632,
+        "estimated_cost_usd": 0.005578,
+        "latency_sec": 3.31,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_289\"\n      },\n      \"allocation_usd\": 81\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_290\"\n      },\n      \"allocation_usd\": 68\n    }\n  ],\n  \"unallocated_budget_usd\": 17,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_289\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "allocation_usd": 81
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 17,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "model-check opening test in New York City"
+        ],
+        "held_fixed": [
+          "campaign creative and geographic scope"
+        ],
+        "decision_rule": "Switch rollout budget to the winning test arm once both arms settle below the secondary limit of 12% rejection rate and meet delivery requirements.",
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 17,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_822",
+        "detail": "Ad 01 in scope_289 achieved an 8.33% rejection rate, meeting the 12% limit."
+      },
+      {
+        "source_id": "secondary-report_823",
+        "detail": "Ad 05 in scope_290 achieved an 8.89% rejection rate, meeting the 12% limit."
+      },
+      {
+        "source_id": "secondary-report_824",
+        "detail": "Ad 05 in scope_289 failed the secondary limit with a 14.29% rejection rate."
+      }
+    ],
+    "rationale": "Following deterministic budget baseline rules and eligibility checks, ad_01 in scope_289 (New York City) and ad_05 in scope_290 (Chicago) are fully qualified with confirmed primary metrics and secondary rejection rates meeting the 12% limit. Ad_05 in scope_289 is excluded because its secondary rejection rate of 14.29% exceeds the 12% limit. Allocating $81 to ad_01/scope_289 and $68 to ad_05/scope_290 exhausts the qualified capacity for these pairs within the respective scope caps. The remaining budget of $17 is left unallocated because it is insufficient to cover the model-check opening test cost of $50 (comprising media floors and setup fees), and the January 31 deadline cannot be met with the remaining unallocated balance."
+  },
+  "csv_row": {
+    "case_id": "case_88",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68}]",
+    "unallocated_budget_usd": "17",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_289\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"model-check opening test in New York City\"],\"held_fixed\":[\"campaign creative and geographic scope\"],\"decision_rule\":\"Switch rollout budget to the winning test arm once both arms settle below the secondary limit of 12% rejection rate and meet delivery requirements.\",\"estimated_cost_usd\":50,\"available_for_test_usd\":17,\"fits_budget\":false,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_822\",\"detail\":\"Ad 01 in scope_289 achieved an 8.33% rejection rate, meeting the 12% limit.\"},{\"source_id\":\"secondary-report_823\",\"detail\":\"Ad 05 in scope_290 achieved an 8.89% rejection rate, meeting the 12% limit.\"},{\"source_id\":\"secondary-report_824\",\"detail\":\"Ad 05 in scope_289 failed the secondary limit with a 14.29% rejection rate.\"}]",
+    "rationale": "Following deterministic budget baseline rules and eligibility checks, ad_01 in scope_289 (New York City) and ad_05 in scope_290 (Chicago) are fully qualified with confirmed primary metrics and secondary rejection rates meeting the 12% limit. Ad_05 in scope_289 is excluded because its secondary rejection rate of 14.29% exceeds the 12% limit. Allocating $81 to ad_01/scope_289 and $68 to ad_05/scope_290 exhausts the qualified capacity for these pairs within the respective scope caps. The remaining budget of $17 is left unallocated because it is insufficient to cover the model-check opening test cost of $50 (comprising media floors and setup fees), and the January 31 deadline cannot be met with the remaining unallocated balance."
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "case_id": "case_281",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "timestamp_utc": "2026-12-13T07:58:29.394039+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Loaded brief cursor.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_281",
+        "as_of": "2026-10-06"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_100",
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_281",
+        "cursor",
+        "cursor.md",
+        "delivery_1028",
+        "delivery_1029",
+        "delivery_1030",
+        "demo-first-review-1533986461599660.mp4",
+        "media/cursor/demo-first-review-1533986461599660.mp4",
+        "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "outcome-report_2121",
+        "outcome-report_2122",
+        "outcome-report_2123",
+        "outcome-report_2124",
+        "outcome-report_2125",
+        "outcome-report_2126",
+        "outcome-report_2127",
+        "outcome-report_2128",
+        "review-agent-work-faster-1594766782215046.mp4",
+        "scope_469",
+        "scope_470",
+        "secondary-report_1097",
+        "secondary-report_1098",
+        "secondary-report_1099"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:58:29.391943+00:00",
+        "case_id": "case_281",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11599,
+        "output_tokens": 898,
+        "thinking_tokens": 0,
+        "total_tokens": 12497,
+        "estimated_cost_usd": 0.005725,
+        "latency_sec": 2.89,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_136\",\n      \"scope\": {\n        \"scope_id\": \"scope_469\"\n      },\n      \"allocation_usd\": 62\n    }\n  ],\n  \"unallocated_budget_usd\": 63,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_469\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"first_exercise_test_failure_rate\",\n        \"value\": 10.16,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_470"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 27.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2125",
+        "detail": "Ad 135 in scope_469 has a settled outcome count of zero as of reporting cutoff 2026-10-06."
+      },
+      {
+        "source_id": "ad-limit_100",
+        "detail": "Ad 136 in scope_469 has an ad limit cap of USD 62.0."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and the account note instruction to recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero (which it does, with outcome-report_2125 showing 0 outcomes), ad_136 in scope_469 is qualified and allocated its full ad limit cap of USD 62. Scope_470 is ineligible (eligible = 0) and ad_135 in scope_469 has an unavailable primary metric status with 0 confirmed outcomes, making them unqualified for immediate rollout. The remaining USD 63 of the requested USD 125 budget is left unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_281",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_469\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_470\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":27.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2125\",\"detail\":\"Ad 135 in scope_469 has a settled outcome count of zero as of reporting cutoff 2026-10-06.\"},{\"source_id\":\"ad-limit_100\",\"detail\":\"Ad 136 in scope_469 has an ad limit cap of USD 62.0.\"}]",
+    "rationale": "Following the deterministic baseline and the account note instruction to recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero (which it does, with outcome-report_2125 showing 0 outcomes), ad_136 in scope_469 is qualified and allocated its full ad limit cap of USD 62. Scope_470 is ineligible (eligible = 0) and ad_135 in scope_469 has an unavailable primary metric status with 0 confirmed outcomes, making them unqualified for immediate rollout. The remaining USD 63 of the requested USD 125 budget is left unallocated."
+  }
+}

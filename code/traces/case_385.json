@@ -1,0 +1,176 @@
+{
+  "case_id": "case_385",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "timestamp_utc": "2026-12-13T08:06:14.047781+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Loaded brief puma.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_385",
+        "as_of": "2026-10-15"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_314",
+        "ad-limit_315",
+        "ad-limit_316",
+        "ad-limit_317",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "app-early-access-1829335934289583.jpg",
+        "app-exclusive-drops-1080446293931056.jpg",
+        "campaign_21",
+        "case_385",
+        "delivery_1679",
+        "delivery_1680",
+        "media/puma/app-early-access-1829335934289583.jpg",
+        "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "outcome-report_3529",
+        "outcome-report_3530",
+        "outcome-report_3531",
+        "outcome-report_3532",
+        "puma",
+        "puma.md",
+        "scope_890",
+        "scope_891",
+        "secondary-report_1748",
+        "secondary-report_1749"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:06:14.045762+00:00",
+        "case_id": "case_385",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6421,
+        "output_tokens": 833,
+        "thinking_tokens": 0,
+        "total_tokens": 7254,
+        "estimated_cost_usd": 0.004009,
+        "latency_sec": 3.08,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_98\",\n      \"scope\": {\n        \"scope_id\": \"scope_891\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 65,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_97\",\n      \"scope\": {\n        \"scope_id\": \"scope_890\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.7,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 6.12,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_891"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_890"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_891"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1749",
+        "detail": "Ad ad_98 in scope scope_891 achieved a confirmed seven_day_uninstall_rate of 6.45%, meeting the <= 10.0% threshold."
+      },
+      {
+        "source_id": "ad-limit_315",
+        "detail": "Ad ad_97 in scope scope_890 has max_spend_usd = 0.0 and remaining_capacity = 0 as of 2026-10-14, preventing rollout allocation."
+      },
+      {
+        "source_id": "ad-limit_317",
+        "detail": "Ad ad_98 in scope scope_891 has an approved local backup capacity max_spend_usd of 65.0 USD effective by cutoff."
+      }
+    ],
+    "rationale": "Ad ad_97 in scope scope_890 is excluded from immediate rollout because its ad_limit (ad-limit_315) sets remaining_capacity and max_spend_usd to 0.0 as of 2026-10-14 due to local stock constraints. Ad ad_98 in scope scope_891 is fully qualified with a confirmed cost per outcome of 7.98 USD and a seven-day uninstall rate of 6.45%, meeting the secondary limit. We allocate the maximum available cap of 65.00 USD to ad_98. The remaining 65.00 USD of the 130.00 USD budget is left unallocated because no other qualified capacity is currently available."
+  },
+  "csv_row": {
+    "case_id": "case_385",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_890\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1749\",\"detail\":\"Ad ad_98 in scope scope_891 achieved a confirmed seven_day_uninstall_rate of 6.45%, meeting the <= 10.0% threshold.\"},{\"source_id\":\"ad-limit_315\",\"detail\":\"Ad ad_97 in scope scope_890 has max_spend_usd = 0.0 and remaining_capacity = 0 as of 2026-10-14, preventing rollout allocation.\"},{\"source_id\":\"ad-limit_317\",\"detail\":\"Ad ad_98 in scope scope_891 has an approved local backup capacity max_spend_usd of 65.0 USD effective by cutoff.\"}]",
+    "rationale": "Ad ad_97 in scope scope_890 is excluded from immediate rollout because its ad_limit (ad-limit_315) sets remaining_capacity and max_spend_usd to 0.0 as of 2026-10-14 due to local stock constraints. Ad ad_98 in scope scope_891 is fully qualified with a confirmed cost per outcome of 7.98 USD and a seven-day uninstall rate of 6.45%, meeting the secondary limit. We allocate the maximum available cap of 65.00 USD to ad_98. The remaining 65.00 USD of the 130.00 USD budget is left unallocated because no other qualified capacity is currently available."
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "case_id": "case_44",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-13T05:29:58.326938+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_44",
+        "delivery_2374",
+        "delivery_2375",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_4983",
+        "outcome-report_4984",
+        "outcome-report_4985",
+        "outcome-report_4986",
+        "scope_1380",
+        "secondary-report_2385",
+        "secondary-report_2386"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:29:58.324206+00:00",
+        "case_id": "case_44",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9159,
+        "output_tokens": 920,
+        "thinking_tokens": 0,
+        "total_tokens": 10079,
+        "estimated_cost_usd": 0.005048,
+        "latency_sec": 3.24,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_1380\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_1380\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 3224.9,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_delivery_rate\",\n        \"value\": 4.29,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"op"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3224.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3224.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_4984",
+        "detail": "Ad_50 generated 200 confirmed retained eligible playset orders under delivery_2374."
+      },
+      {
+        "source_id": "outcome-report_4986",
+        "detail": "Ad_51 generated 160 confirmed retained eligible playset orders under delivery_2375."
+      },
+      {
+        "source_id": "secondary-report_2385",
+        "detail": "Ad_50 achieved a late gift delivery rate of 4.29% (18/420), meeting the <=8% limit."
+      },
+      {
+        "source_id": "secondary-report_2386",
+        "detail": "Ad_51 achieved a late gift delivery rate of 4.84% (24/496), meeting the <=8% limit."
+      }
+    ],
+    "rationale": "We evaluate the two qualified ad variants for scope_1380 under the objective of maximizing net value using the signed contribution per qualifying unit ($22 for ad_50 and $25 for ad_51). For ad_50 (Cozy Cottage), 200 retained units at $22/unit minus $775.10 spend yields a net value of $3,624.90. For ad_51 (Country Home), 160 retained units at $25/unit minus $775.10 spend yields a net value of $3,224.90. Both ads comfortably meet the secondary limit for late gift delivery rate (4.29% and 4.84% respectively against an 8% ceiling). Ranking by net value places ad_50 first ($3,624.90 vs $3,224.90). Therefore, the entire $125 rollout block is allocated to ad_50 in scope_1380, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_44",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1380\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1380\"},\"primary\":{\"name\":\"net_value\",\"value\":3224.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1380\"},\"primary\":{\"name\":\"net_value\",\"value\":3224.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_4984\",\"detail\":\"Ad_50 generated 200 confirmed retained eligible playset orders under delivery_2374.\"},{\"source_id\":\"outcome-report_4986\",\"detail\":\"Ad_51 generated 160 confirmed retained eligible playset orders under delivery_2375.\"},{\"source_id\":\"secondary-report_2385\",\"detail\":\"Ad_50 achieved a late gift delivery rate of 4.29% (18/420), meeting the <=8% limit.\"},{\"source_id\":\"secondary-report_2386\",\"detail\":\"Ad_51 achieved a late gift delivery rate of 4.84% (24/496), meeting the <=8% limit.\"}]",
+    "rationale": "We evaluate the two qualified ad variants for scope_1380 under the objective of maximizing net value using the signed contribution per qualifying unit ($22 for ad_50 and $25 for ad_51). For ad_50 (Cozy Cottage), 200 retained units at $22/unit minus $775.10 spend yields a net value of $3,624.90. For ad_51 (Country Home), 160 retained units at $25/unit minus $775.10 spend yields a net value of $3,224.90. Both ads comfortably meet the secondary limit for late gift delivery rate (4.29% and 4.84% respectively against an 8% ceiling). Ranking by net value places ad_50 first ($3,624.90 vs $3,224.90). Therefore, the entire $125 rollout block is allocated to ad_50 in scope_1380, leaving $0 unallocated."
+  }
+}

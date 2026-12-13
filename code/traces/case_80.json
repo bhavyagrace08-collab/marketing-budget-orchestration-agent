@@ -1,0 +1,216 @@
+{
+  "case_id": "case_80",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "timestamp_utc": "2026-12-13T07:43:39.469991+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Loaded brief stripe.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_80",
+        "as_of": "2026-10-24"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_80",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_80",
+        "delivery_666",
+        "delivery_667",
+        "delivery_668",
+        "get-paid-without-code-956203527035969.mp4",
+        "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "merchant-payment-setup-1430259711995845.jpg",
+        "outcome-report_1387",
+        "outcome-report_1388",
+        "outcome-report_1389",
+        "outcome-report_1390",
+        "outcome-report_1391",
+        "outcome-report_1392",
+        "scope_221",
+        "scope_222",
+        "secondary-report_761",
+        "secondary-report_762",
+        "secondary-report_763",
+        "share-a-payment-link-1683921193299585.mp4",
+        "stored-card-invoice-workflow-1035355455972728.jpg",
+        "stripe",
+        "stripe.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Attached cached VLM analysis for 11/11 ads",
+      "ads_with_media_analysis": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:43:39.468519+00:00",
+        "case_id": "case_80",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 15548,
+        "output_tokens": 1028,
+        "thinking_tokens": 0,
+        "total_tokens": 16576,
+        "estimated_cost_usd": 0.007234,
+        "latency_sec": 3.58,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_108', 'scope_222')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_178\",\n      \"scope\": {\n        \"scope_id\": \"scope_221\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_221\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.81,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"live_mode_misrouting_rate\",\n        \"value\": 0.99,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_108', 'scope_222')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_80",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line",
+          "call to action (CTA)"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 01 (ad_107) achieved 42 confirmed outcomes with $369.90 spend, yielding a cost per outcome of $8.81 and a live-mode misrouting rate of 0.99% (meeting the <=2% limit). Arm 02 (ad_178) achieved 84 confirmed outcomes with $369.90 spend, yielding a cost per outcome of $4.40 and a live-mode misrouting rate of 0.95% (meeting the <=2% limit). Arm 02 significantly outperformed Arm 01 by halving the cost per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_762",
+        "detail": "Live-mode misrouting rate for ad_178 in scope_221 is 0.95% (numerator 3, denominator 315), which meets the limit of <=2%."
+      },
+      {
+        "source_id": "outcome-report_1390",
+        "detail": "Ad_178 in scope_221 achieved 84 confirmed first completed test mode checkouts with $369.90 spend, resulting in a cost per outcome of $4.40."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and objective rules for cost_per_outcome, ad_178 in scope_221 is ranked best with a confirmed cost per outcome of $4.40 and a meeting secondary limit (live_mode_misrouting_rate of 0.95%). The full budget of $140.00 is allocated to ad_178 in scope_221 up to its scope and ad limits. Ad_107 is qualified but ranked lower ($8.81 cost per outcome), so no budget remains for it. Unallocated budget is $0.00."
+  },
+  "csv_row": {
+    "case_id": "case_80",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_178\",\"scope\":{\"scope_id\":\"scope_221\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_221\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.99,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_178\",\"scope\":{\"scope_id\":\"scope_221\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_80\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\",\"call to action (CTA)\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm 01 (ad_107) achieved 42 confirmed outcomes with $369.90 spend, yielding a cost per outcome of $8.81 and a live-mode misrouting rate of 0.99% (meeting the <=2% limit). Arm 02 (ad_178) achieved 84 confirmed outcomes with $369.90 spend, yielding a cost per outcome of $4.40 and a live-mode misrouting rate of 0.95% (meeting the <=2% limit). Arm 02 significantly outperformed Arm 01 by halving the cost per outcome.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_762\",\"detail\":\"Live-mode misrouting rate for ad_178 in scope_221 is 0.95% (numerator 3, denominator 315), which meets the limit of <=2%.\"},{\"source_id\":\"outcome-report_1390\",\"detail\":\"Ad_178 in scope_221 achieved 84 confirmed first completed test mode checkouts with $369.90 spend, resulting in a cost per outcome of $4.40.\"}]",
+    "rationale": "Following the deterministic budget baseline and objective rules for cost_per_outcome, ad_178 in scope_221 is ranked best with a confirmed cost per outcome of $4.40 and a meeting secondary limit (live_mode_misrouting_rate of 0.95%). The full budget of $140.00 is allocated to ad_178 in scope_221 up to its scope and ad limits. Ad_107 is qualified but ranked lower ($8.81 cost per outcome), so no budget remains for it. Unallocated budget is $0.00."
+  }
+}

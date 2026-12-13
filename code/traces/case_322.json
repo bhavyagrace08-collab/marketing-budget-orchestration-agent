@@ -1,0 +1,206 @@
+{
+  "case_id": "case_322",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "timestamp_utc": "2026-12-13T08:01:43.873383+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Loaded brief chagee.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_322",
+        "as_of": "2026-07-26"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_322",
+        "chagee",
+        "chagee.md",
+        "delivery_1058",
+        "delivery_1059",
+        "delivery_1060",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "mint-series-drinks-preview-1803877917548951.jpg",
+        "outcome-report_2190",
+        "outcome-report_2191",
+        "outcome-report_2192",
+        "outcome-report_2193",
+        "outcome-report_2194",
+        "outcome-report_2195",
+        "scope_488",
+        "scope_489",
+        "secondary-report_1127",
+        "secondary-report_1128",
+        "secondary-report_1129",
+        "tiramisu-teas-1-1714832280077078-01.jpg",
+        "tiramisu-teas-1-1714832280077078-02.jpg",
+        "tiramisu-teas-1-1714832280077078-03.jpg",
+        "tiramisu-teas-2-1891550318706123-03.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/8 ads",
+      "ads_with_media_analysis": [
+        "ad_101",
+        "ad_102",
+        "ad_105",
+        "ad_175",
+        "ad_176"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:01:43.871947+00:00",
+        "case_id": "case_322",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7984,
+        "output_tokens": 975,
+        "thinking_tokens": 0,
+        "total_tokens": 8959,
+        "estimated_cost_usd": 0.004833,
+        "latency_sec": 2.88,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_102\",\n      \"scope\": {\n        \"scope_id\": \"scope_488\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_488\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.69,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"paid_pickup_cancellation_rate\",\n        \"value\": 6.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_489"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2191",
+        "detail": "Ad 102 in scope_488 achieved 231 confirmed fulfilled paid featured tiramisu drink orders."
+      },
+      {
+        "source_id": "secondary-report_1127",
+        "detail": "Ad 102 in scope_488 recorded a paid pickup cancellation rate of 8.0% (70/875), meeting the <=8% limit."
+      },
+      {
+        "source_id": "outcome-report_2193",
+        "detail": "Ad 101 in scope_488 achieved 176 confirmed fulfilled paid featured tiramisu drink orders at a cost per outcome of $5.69."
+      }
+    ],
+    "rationale": "Based on the campaign objective to minimize the cost per fulfilled featured-drink order while keeping the paid pickup cancellation rate at or below 8%, ad_102 in scope_488 is the best performing qualified variant with a cost per outcome of $4.34 and an 8.0% cancellation rate (meeting the limit). Ad_101 also qualifies with a cost per outcome of $5.69 and a 6.0% cancellation rate, but ranks behind ad_102 due to higher cost per outcome. Following the deterministic baseline and ranking rules, the full $135 budget is allocated to ad_102 in scope_488, reaching its scope and ad cap. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_322",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_488\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_489\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2191\",\"detail\":\"Ad 102 in scope_488 achieved 231 confirmed fulfilled paid featured tiramisu drink orders.\"},{\"source_id\":\"secondary-report_1127\",\"detail\":\"Ad 102 in scope_488 recorded a paid pickup cancellation rate of 8.0% (70/875), meeting the <=8% limit.\"},{\"source_id\":\"outcome-report_2193\",\"detail\":\"Ad 101 in scope_488 achieved 176 confirmed fulfilled paid featured tiramisu drink orders at a cost per outcome of $5.69.\"}]",
+    "rationale": "Based on the campaign objective to minimize the cost per fulfilled featured-drink order while keeping the paid pickup cancellation rate at or below 8%, ad_102 in scope_488 is the best performing qualified variant with a cost per outcome of $4.34 and an 8.0% cancellation rate (meeting the limit). Ad_101 also qualifies with a cost per outcome of $5.69 and a 6.0% cancellation rate, but ranks behind ad_102 due to higher cost per outcome. Following the deterministic baseline and ranking rules, the full $135 budget is allocated to ad_102 in scope_488, reaching its scope and ad cap. No budget remains unallocated."
+  }
+}

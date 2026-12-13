@@ -1,0 +1,223 @@
+{
+  "case_id": "case_314",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "timestamp_utc": "2026-12-13T08:01:06.660427+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Loaded brief github.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_314",
+        "as_of": "2026-11-15"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=9, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "automate-release-notes-1123269653856922.mp4",
+        "campaign_30",
+        "case_314",
+        "delivery_2173",
+        "delivery_2174",
+        "delivery_2175",
+        "delivery_2176",
+        "github",
+        "github.md",
+        "media/github/automate-release-notes-1123269653856922.mp4",
+        "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "one-patch-every-repo-1029248403561261.mp4",
+        "outcome-report_4563",
+        "outcome-report_4564",
+        "outcome-report_4565",
+        "outcome-report_4566",
+        "outcome-report_4567",
+        "outcome-report_4568",
+        "outcome-report_4569",
+        "outcome-report_4570",
+        "outcome-report_4571",
+        "scope_1234",
+        "scope_1235",
+        "scope_1236",
+        "secondary-report_2212",
+        "secondary-report_2213",
+        "secondary-report_2214"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:01:06.658292+00:00",
+        "case_id": "case_314",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11934,
+        "output_tokens": 1103,
+        "thinking_tokens": 0,
+        "total_tokens": 13037,
+        "estimated_cost_usd": 0.006338,
+        "latency_sec": 3.06,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_1235\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_1234\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"workflow_verification_failure_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"una"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1234"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1236"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2212",
+        "detail": "Ad ad_139 in scope_1235 achieved a workflow verification failure rate of 10.53% (16/152), meeting the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_2213",
+        "detail": "Ad ad_140 in scope_1235 achieved a workflow verification failure rate of 9.38% (21/224), meeting the <=12% limit."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and campaign objectives, the USD 130 budget is allocated entirely to ad_139 in scope_1235. This pair is fully qualified, confirmed, meets the secondary limit of a <=12% workflow verification failure rate (actual 10.53%), and has a confirmed cost per outcome of USD 4.53. Other scopes (scope_1234 and scope_1236) are ineligible (eligible = 0) for this campaign run. Ad ad_140 in scope_1235 has a higher cost per outcome (USD 6.04) and is thus ranked lower under the cost_per_outcome objective, leaving no remaining unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_314",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1235\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1234\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1235\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1235\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1236\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2212\",\"detail\":\"Ad ad_139 in scope_1235 achieved a workflow verification failure rate of 10.53% (16/152), meeting the <=12% limit.\"},{\"source_id\":\"secondary-report_2213\",\"detail\":\"Ad ad_140 in scope_1235 achieved a workflow verification failure rate of 9.38% (21/224), meeting the <=12% limit.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and campaign objectives, the USD 130 budget is allocated entirely to ad_139 in scope_1235. This pair is fully qualified, confirmed, meets the secondary limit of a <=12% workflow verification failure rate (actual 10.53%), and has a confirmed cost per outcome of USD 4.53. Other scopes (scope_1234 and scope_1236) are ineligible (eligible = 0) for this campaign run. Ad ad_140 in scope_1235 has a higher cost per outcome (USD 6.04) and is thus ranked lower under the cost_per_outcome objective, leaving no remaining unallocated budget."
+  }
+}

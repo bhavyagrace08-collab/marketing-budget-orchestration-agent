@@ -1,0 +1,180 @@
+{
+  "case_id": "case_522",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "timestamp_utc": "2026-12-13T08:17:29.740948+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_116",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_522",
+        "delivery_1227",
+        "delivery_1228",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_2567",
+        "outcome-report_2568",
+        "outcome-report_2569",
+        "outcome-report_2570",
+        "scope_600",
+        "secondary-report_1296",
+        "secondary-report_1297"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:17:29.739443+00:00",
+        "case_id": "case_522",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6690,
+        "output_tokens": 797,
+        "thinking_tokens": 0,
+        "total_tokens": 7487,
+        "estimated_cost_usd": 0.003999,
+        "latency_sec": 2.85,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_600\"\n      },\n      \"allocation_usd\": 62\n    }\n  ],\n  \"unallocated_budget_usd\": 63,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_600\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2569",
+        "detail": "ad_93 in scope_600 achieved 10 confirmed retained Air Monarch IV orders with a confirmed cost per outcome of $8.20 and a secondary return rate of 7.69%."
+      },
+      {
+        "source_id": "outcome-report_2570",
+        "detail": "ad_92 in scope_600 has a pending outcome count (settles on 2026-09-27, after the as_of date)."
+      },
+      {
+        "source_id": "ad-limit_116",
+        "detail": "ad_93 has an active maximum spend limit of $62.00 in scope_600."
+      }
+    ],
+    "rationale": "Ad ad_93 in scope_600 is fully qualified with confirmed primary and secondary metrics, achieving 10 confirmed outcomes (surpassing the minimum requirement of 8) at a cost per outcome of $8.20 and a return rate of 7.69% (meeting the limit of <=10%). It is allocated its maximum allowed budget cap of $62. Ad ad_92 is excluded from immediate rollout allocation because its outcome count is pending with a settlement date after the as_of cutoff. The remaining $63 of the $125 requested budget is left unallocated because all qualified pairs have reached their ad spend caps."
+  },
+  "csv_row": {
+    "case_id": "case_522",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_600\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_600\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_600\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2569\",\"detail\":\"ad_93 in scope_600 achieved 10 confirmed retained Air Monarch IV orders with a confirmed cost per outcome of $8.20 and a secondary return rate of 7.69%.\"},{\"source_id\":\"outcome-report_2570\",\"detail\":\"ad_92 in scope_600 has a pending outcome count (settles on 2026-09-27, after the as_of date).\"},{\"source_id\":\"ad-limit_116\",\"detail\":\"ad_93 has an active maximum spend limit of $62.00 in scope_600.\"}]",
+    "rationale": "Ad ad_93 in scope_600 is fully qualified with confirmed primary and secondary metrics, achieving 10 confirmed outcomes (surpassing the minimum requirement of 8) at a cost per outcome of $8.20 and a return rate of 7.69% (meeting the limit of <=10%). It is allocated its maximum allowed budget cap of $62. Ad ad_92 is excluded from immediate rollout allocation because its outcome count is pending with a settlement date after the as_of cutoff. The remaining $63 of the $125 requested budget is left unallocated because all qualified pairs have reached their ad spend caps."
+  }
+}

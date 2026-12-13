@@ -1,0 +1,262 @@
+{
+  "case_id": "case_627",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "timestamp_utc": "2026-12-13T08:25:27.390987+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Loaded brief github.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_627",
+        "ad-limit_833",
+        "ad-limit_835",
+        "ad-limit_837",
+        "ad-limit_838",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "automate-release-notes-1123269653856922.mp4",
+        "campaign_30",
+        "case_627",
+        "delivery_2369",
+        "delivery_2370",
+        "delivery_2371",
+        "github",
+        "github.md",
+        "media/github/automate-release-notes-1123269653856922.mp4",
+        "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "one-patch-every-repo-1029248403561261.mp4",
+        "outcome-report_4973",
+        "outcome-report_4974",
+        "outcome-report_4975",
+        "outcome-report_4976",
+        "outcome-report_4977",
+        "outcome-report_4978",
+        "outcome-report_5240",
+        "outcome-report_5241",
+        "scope_1377",
+        "scope_1378",
+        "secondary-report_2380",
+        "secondary-report_2381",
+        "secondary-report_2382",
+        "video-segment_573",
+        "video-segment_574",
+        "video-segment_575",
+        "video-segment_576",
+        "video-segment_577",
+        "video-segment_578"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:25:27.388445+00:00",
+        "case_id": "case_627",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 13945,
+        "output_tokens": 1471,
+        "thinking_tokens": 0,
+        "total_tokens": 15416,
+        "estimated_cost_usd": 0.007861,
+        "latency_sec": 4.15,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_203\",\n      \"scope\": {\n        \"scope_id\": \"scope_1377\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_141\",\n      \"scope\": {\n        \"scope_id\": \"scope_1378\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.06,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"workflow_verification_failure_rate\",\n        \"value\": 10.09,\n        \"unit\": \"percent\",\n        \"status\": \"conf"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_141",
+        "scope": {
+          "scope_id": "scope_1378"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "on_screen_text",
+        "reference": "00:09–00:11",
+        "proposed_change": "Ensure the release notes draft final screen displays the required 'Highlights' section clearly alongside the verification status prompt.",
+        "reason": "Meets the signed handoff requirement for output verification while retaining the winning automation presentation.",
+        "source_id": "ad-limit_838"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_627",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad presentation and automated release-notes workflow variation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_202) achieved USD 8.92 cost per outcome with 47 confirmed outcomes and an 8.20% failure rate. Arm 02 (ad_203) achieved a superior USD 6.55 cost per outcome with 64 confirmed outcomes and an 8.16% failure rate. Both arms met the secondary failure rate limit of <=12.0%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_203 with standard release notes draft",
+          "Treatment: ad_203 with optimized final highlights layout"
+        ],
+        "varied": [
+          "highlights section visibility and call-to-action prominence at 00:09–00:11"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "targeting",
+          "scheduling"
+        ],
+        "decision_rule": "Switch rollout entirely to the winning arm if cost per outcome is lower and verification failure rate remains <=12.0% after both arms settle.",
+        "estimated_cost_usd": 130,
+        "available_for_test_usd": 260,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_5241",
+        "detail": "Ad_203 in scope_1377 generated 64 confirmed outcomes at a total spend of USD 419.46, resulting in a cost per outcome of USD 6.55."
+      },
+      {
+        "source_id": "secondary-report_2381",
+        "detail": "Ad_203 in scope_1377 recorded a workflow verification failure rate of 8.16%, meeting the <=12% requirement."
+      }
+    ],
+    "rationale": "Ad_203 (scope_1377) is fully qualified, confirmed, meets the secondary failure rate limit of 8.16% (below the 12% cap), and outperforms ad_202 with a lower cost per outcome of USD 6.55 vs USD 8.92. The entire USD 130 budget is allocated to ad_203 up to its ad limit and scope cap. Scope_1378 is ineligible for this request. Unallocated budget is USD 0. A follow-up A/B test is proposed on the rollout-ready creative."
+  },
+  "csv_row": {
+    "case_id": "case_627",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_141\",\"scope\":{\"scope_id\":\"scope_1378\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_202\",\"scope\":{\"scope_id\":\"scope_1377\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_203\",\"element\":\"on_screen_text\",\"reference\":\"00:09–00:11\",\"proposed_change\":\"Ensure the release notes draft final screen displays the required 'Highlights' section clearly alongside the verification status prompt.\",\"reason\":\"Meets the signed handoff requirement for output verification while retaining the winning automation presentation.\",\"source_id\":\"ad-limit_838\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_627\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad presentation and automated release-notes workflow variation\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Arm 01 (ad_202) achieved USD 8.92 cost per outcome with 47 confirmed outcomes and an 8.20% failure rate. Arm 02 (ad_203) achieved a superior USD 6.55 cost per outcome with 64 confirmed outcomes and an 8.16% failure rate. Both arms met the secondary failure rate limit of <=12.0%.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: ad_203 with standard release notes draft\",\"Treatment: ad_203 with optimized final highlights layout\"],\"varied\":[\"highlights section visibility and call-to-action prominence at 00:09–00:11\"],\"held_fixed\":[\"audience\",\"placement\",\"targeting\",\"scheduling\"],\"decision_rule\":\"Switch rollout entirely to the winning arm if cost per outcome is lower and verification failure rate remains <=12.0% after both arms settle.\",\"estimated_cost_usd\":130,\"available_for_test_usd\":260,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_5241\",\"detail\":\"Ad_203 in scope_1377 generated 64 confirmed outcomes at a total spend of USD 419.46, resulting in a cost per outcome of USD 6.55.\"},{\"source_id\":\"secondary-report_2381\",\"detail\":\"Ad_203 in scope_1377 recorded a workflow verification failure rate of 8.16%, meeting the <=12% requirement.\"}]",
+    "rationale": "Ad_203 (scope_1377) is fully qualified, confirmed, meets the secondary failure rate limit of 8.16% (below the 12% cap), and outperforms ad_202 with a lower cost per outcome of USD 6.55 vs USD 8.92. The entire USD 130 budget is allocated to ad_203 up to its ad limit and scope cap. Scope_1378 is ineligible for this request. Unallocated budget is USD 0. A follow-up A/B test is proposed on the rollout-ready creative."
+  }
+}

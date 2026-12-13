@@ -1,0 +1,199 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "timestamp_utc": "2026-12-13T08:17:50.329428+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Loaded brief puma.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_528",
+        "as_of": "2026-10-17"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_528",
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99",
+        "app-early-access-1829335934289583.jpg",
+        "app-exclusive-drops-1080446293931056.jpg",
+        "campaign_21",
+        "case_528",
+        "delivery_651",
+        "delivery_652",
+        "delivery_653",
+        "media/puma/app-early-access-1829335934289583.jpg",
+        "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "outcome-report_1357",
+        "outcome-report_1358",
+        "outcome-report_1359",
+        "outcome-report_1360",
+        "outcome-report_1361",
+        "outcome-report_1362",
+        "puma",
+        "puma.md",
+        "scope_211",
+        "scope_212",
+        "secondary-report_745",
+        "secondary-report_746",
+        "secondary-report_747"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_100",
+        "ad_174",
+        "ad_97",
+        "ad_98",
+        "ad_99"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:17:50.327393+00:00",
+        "case_id": "case_528",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7751,
+        "output_tokens": 960,
+        "thinking_tokens": 0,
+        "total_tokens": 8711,
+        "estimated_cost_usd": 0.004725,
+        "latency_sec": 2.73,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_98', 'scope_212')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_174\",\n      \"scope\": {\n        \"scope_id\": \"scope_211\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_174\",\n      \"scope\": {\n        \"scope_id\": \"scope_211\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.31,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 8.85,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_98', 'scope_212')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_174) achieved 147 confirmed outcomes at a cost of $3.31 per fulfilled first app order and a 7-day uninstall rate of 8.85% (meeting the <=10% limit). Arm A (ad_97) achieved 84 confirmed outcomes at a cost of $5.80 per outcome and a 9.47% uninstall rate (also meeting the limit). Both arms spent $486.92. Arm B outperformed Arm A significantly on cost per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_746",
+        "detail": "ad_174 in scope_211 achieved a confirmed seven_day_uninstall_rate of 8.85% (70/791), meeting the <=10% limit."
+      },
+      {
+        "source_id": "outcome-report_1360",
+        "detail": "ad_174 in scope_211 generated 147 confirmed fulfilled first app orders from new installs."
+      }
+    ],
+    "rationale": "Based on the A/B test results in Colorado (scope_211), the proposed creative edit represented by ad_174 successfully outperforms the control ad_97 with a lower cost per outcome ($3.31 vs $5.80) while comfortably meeting the secondary seven-day uninstall rate limit of 10.0% (8.85% vs 9.47%). Therefore, the full remaining budget of $130 is allocated to ad_174 in scope_211. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_528",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_211\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_211\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_211\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":9.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_528\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_174) achieved 147 confirmed outcomes at a cost of $3.31 per fulfilled first app order and a 7-day uninstall rate of 8.85% (meeting the <=10% limit). Arm A (ad_97) achieved 84 confirmed outcomes at a cost of $5.80 per outcome and a 9.47% uninstall rate (also meeting the limit). Both arms spent $486.92. Arm B outperformed Arm A significantly on cost per outcome.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_746\",\"detail\":\"ad_174 in scope_211 achieved a confirmed seven_day_uninstall_rate of 8.85% (70/791), meeting the <=10% limit.\"},{\"source_id\":\"outcome-report_1360\",\"detail\":\"ad_174 in scope_211 generated 147 confirmed fulfilled first app orders from new installs.\"}]",
+    "rationale": "Based on the A/B test results in Colorado (scope_211), the proposed creative edit represented by ad_174 successfully outperforms the control ad_97 with a lower cost per outcome ($3.31 vs $5.80) while comfortably meeting the secondary seven-day uninstall rate limit of 10.0% (8.85% vs 9.47%). Therefore, the full remaining budget of $130 is allocated to ad_174 in scope_211. No budget remains unallocated."
+  }
+}

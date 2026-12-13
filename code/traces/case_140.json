@@ -1,0 +1,229 @@
+{
+  "case_id": "case_140",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "timestamp_utc": "2026-12-13T07:47:40.831488+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Loaded brief lovable.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_140",
+        "as_of": "2026-02-08"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=9, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199",
+        "campaign_24",
+        "case_140",
+        "delivery_2032",
+        "delivery_2033",
+        "delivery_2034",
+        "delivery_2035",
+        "lovable",
+        "lovable.md",
+        "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "outcome-report_4269",
+        "outcome-report_4270",
+        "outcome-report_4271",
+        "outcome-report_4272",
+        "outcome-report_4273",
+        "outcome-report_4274",
+        "outcome-report_4275",
+        "outcome-report_4276",
+        "outcome-report_4277",
+        "scope_1132",
+        "scope_1133",
+        "scope_1134",
+        "secondary-report_2092",
+        "secondary-report_2093",
+        "secondary-report_2094",
+        "tools-that-fit-15s-2671352843267916.mp4",
+        "tools-that-fit-35s-1553684446562893.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_113",
+        "ad_114",
+        "ad_115",
+        "ad_116",
+        "ad_179",
+        "ad_180",
+        "ad_198",
+        "ad_199"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:47:40.828958+00:00",
+        "case_id": "case_140",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12298,
+        "output_tokens": 1055,
+        "thinking_tokens": 0,
+        "total_tokens": 13353,
+        "estimated_cost_usd": 0.006327,
+        "latency_sec": 2.98,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1133\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_113\",\n      \"scope\": {\n        \"scope_id\": \"scope_1132\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"post_publish_verification_failure_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1133"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1132"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1133"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1133"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1134"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2035",
+        "detail": "Reference extract delivery_2035 shows unavailable metrics and ineligible scope status for scope_1132."
+      },
+      {
+        "source_id": "scope_1133",
+        "detail": "Scope scope_1133 is eligible with max spend USD 145."
+      },
+      {
+        "source_id": "delivery_2032",
+        "detail": "Ad ad_113 in scope_1133 achieved a confirmed cost per outcome of 4.52 USD with a post-publish verification failure rate of 7.32% meeting the 10% limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, budget is allocated to the highest-ranking qualified pair (ad_113 in scope_1133) up to its maximum spend limit of USD 145. Other scopes such as scope_1132 and scope_1134 are ineligible for this campaign run, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_140",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1133\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1132\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1133\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1133\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1134\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2035\",\"detail\":\"Reference extract delivery_2035 shows unavailable metrics and ineligible scope status for scope_1132.\"},{\"source_id\":\"scope_1133\",\"detail\":\"Scope scope_1133 is eligible with max spend USD 145.\"},{\"source_id\":\"delivery_2032\",\"detail\":\"Ad ad_113 in scope_1133 achieved a confirmed cost per outcome of 4.52 USD with a post-publish verification failure rate of 7.32% meeting the 10% limit.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, budget is allocated to the highest-ranking qualified pair (ad_113 in scope_1133) up to its maximum spend limit of USD 145. Other scopes such as scope_1132 and scope_1134 are ineligible for this campaign run, leaving zero unallocated budget."
+  }
+}

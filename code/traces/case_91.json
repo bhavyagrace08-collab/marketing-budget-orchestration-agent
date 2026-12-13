@@ -1,0 +1,229 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "timestamp_utc": "2026-12-13T07:44:34.358513+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Loaded brief fanout.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_48",
+        "ad-limit_49",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_91",
+        "delivery_789",
+        "delivery_790",
+        "delivery_791",
+        "fanout",
+        "fanout.md",
+        "outcome-report_1577",
+        "outcome-report_1578",
+        "outcome-report_1579",
+        "outcome-report_1580",
+        "outcome-report_1581",
+        "outcome-report_1582",
+        "scope_313",
+        "scope_314",
+        "secondary-report_858",
+        "secondary-report_859",
+        "secondary-report_860"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Attached cached VLM analysis for 0/7 ads",
+      "ads_with_media_analysis": []
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:44:34.355933+00:00",
+        "case_id": "case_91",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6055,
+        "output_tokens": 1301,
+        "thinking_tokens": 0,
+        "total_tokens": 7356,
+        "estimated_cost_usd": 0.005069,
+        "latency_sec": 3.37,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_58\",\n      \"scope\": {\n        \"scope_id\": \"scope_313\"\n      },\n      \"allocation_usd\": 83\n    },\n    {\n      \"ad_variant_id\": \"ad_61\",\n      \"scope\": {\n        \"scope_id\": \"scope_314\"\n      },\n      \"allocation_usd\": 64\n    }\n  ],\n  \"unallocated_budget_usd\": 27,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_58\",\n      \"scope\": {\n        \"scope_id\": \"scope_313\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.19,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_162",
+        "element": "ad_copy",
+        "reference": "ad_162 vs ad_58/ad_61",
+        "proposed_change": "Test text-only variations comparing prompt wording for workspace publication.",
+        "reason": "Request asks to assess a text-only A/B test for the workspace prompt using available test budget balance.",
+        "source_id": "campaign_13"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_162",
+          "ad_163"
+        ],
+        "varied": [
+          "CTA and prompt phrasing"
+        ],
+        "held_fixed": [
+          "Channel",
+          "Scope US Eastern",
+          "Platform"
+        ],
+        "decision_rule": "Select variant with lower cost per confirmed two-channel cross-post and failure rate <= 12% after both arms accumulate at least $24 in media spend.",
+        "estimated_cost_usd": 48.0,
+        "available_for_test_usd": 27.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_858",
+        "detail": "Ad 58 in US Eastern (scope_313) meets the secondary limit with a failure rate of 9.43%."
+      },
+      {
+        "source_id": "secondary-report_859",
+        "detail": "Ad 61 in US Pacific (scope_314) meets the secondary limit with a failure rate of 10.0%."
+      },
+      {
+        "source_id": "secondary-report_860",
+        "detail": "Ad 61 in US Eastern (scope_313) fails the secondary limit with a failure rate of 14.75%."
+      }
+    ],
+    "rationale": "Allocated USD 83 to ad_58 in scope_313 and USD 64 to ad_61 in scope_314 based on confirmed primary performance and compliance with the secondary failure rate limit (<= 12%). Ad_61 in scope_313 was disqualified because its failure rate of 14.75% violated the secondary limit. The remaining unallocated budget of USD 27 is insufficient to fund a new A/B test requiring a minimum of $24 per arm ($48 total), so the test slot cannot be fully executed within the remaining balance."
+  },
+  "csv_row": {
+    "case_id": "case_91",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"allocation_usd\":83},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"allocation_usd\":64}]",
+    "unallocated_budget_usd": "27",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_313\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":14.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_162\",\"element\":\"ad_copy\",\"reference\":\"ad_162 vs ad_58/ad_61\",\"proposed_change\":\"Test text-only variations comparing prompt wording for workspace publication.\",\"reason\":\"Request asks to assess a text-only A/B test for the workspace prompt using available test budget balance.\",\"source_id\":\"campaign_13\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_162\",\"ad_163\"],\"varied\":[\"CTA and prompt phrasing\"],\"held_fixed\":[\"Channel\",\"Scope US Eastern\",\"Platform\"],\"decision_rule\":\"Select variant with lower cost per confirmed two-channel cross-post and failure rate <= 12% after both arms accumulate at least $24 in media spend.\",\"estimated_cost_usd\":48.0,\"available_for_test_usd\":27.0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_858\",\"detail\":\"Ad 58 in US Eastern (scope_313) meets the secondary limit with a failure rate of 9.43%.\"},{\"source_id\":\"secondary-report_859\",\"detail\":\"Ad 61 in US Pacific (scope_314) meets the secondary limit with a failure rate of 10.0%.\"},{\"source_id\":\"secondary-report_860\",\"detail\":\"Ad 61 in US Eastern (scope_313) fails the secondary limit with a failure rate of 14.75%.\"}]",
+    "rationale": "Allocated USD 83 to ad_58 in scope_313 and USD 64 to ad_61 in scope_314 based on confirmed primary performance and compliance with the secondary failure rate limit (<= 12%). Ad_61 in scope_313 was disqualified because its failure rate of 14.75% violated the secondary limit. The remaining unallocated budget of USD 27 is insufficient to fund a new A/B test requiring a minimum of $24 per arm ($48 total), so the test slot cannot be fully executed within the remaining balance."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "case_id": "case_76",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "timestamp_utc": "2026-12-13T07:43:20.908899+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded brief cadbury.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_76",
+        "as_of": "2026-12-11"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=5, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "cadbury",
+        "cadbury.md",
+        "campaign_04",
+        "case_76",
+        "christmas-gifts-delivered-1155160400293009.jpg",
+        "delivery_850",
+        "delivery_851",
+        "delivery_852",
+        "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "outcome-report_1709",
+        "outcome-report_1710",
+        "outcome-report_1711",
+        "outcome-report_1712",
+        "outcome-report_1714",
+        "outcome-report_1715",
+        "scope_353",
+        "scope_354",
+        "secondary-report_2511",
+        "secondary-report_2512",
+        "secondary-report_919",
+        "secondary-report_920",
+        "secondary-report_921",
+        "secret-santa-jeff-15s-1869056634436699.mp4",
+        "secret-santa-jeff-6s-1654608049659933.mp4",
+        "secret-santa-shushing-santa-10s-4489686971290814.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:43:20.907883+00:00",
+        "case_id": "case_76",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10843,
+        "output_tokens": 1128,
+        "thinking_tokens": 0,
+        "total_tokens": 11971,
+        "estimated_cost_usd": 0.006073,
+        "latency_sec": 3.35,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_353\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_353\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.29,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"approved_poster_share_of_qr_entries\",\n        \"value\": 83.33,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_354"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "disclaimer_or_fine_print",
+        "reference": "media_analysis.potential_issues",
+        "proposed_change": "Update the promotional end date in the disclaimer from 20/12/2020 to 20/12/2026 to match current campaign requirements.",
+        "reason": "The current disclaimer displays an expired promotional year (2020), which can cause compliance issues and customer confusion.",
+        "source_id": "ad_23"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2511",
+        "detail": "Ad ad_21 in scope_353 achieved an approved poster share of QR entries of 83.33% (90/108), failing the 88% minimum limit."
+      },
+      {
+        "source_id": "secondary-report_2512",
+        "detail": "Ad ad_23 in scope_353 achieved an approved poster share of QR entries of 88.18% (97/110), meeting the >=88% limit."
+      },
+      {
+        "source_id": "secondary-report_921",
+        "detail": "Scope_354 is ineligible for the campaign (eligible = 0), preventing allocation to ad_21 there."
+      }
+    ],
+    "rationale": "The full budget of USD 135 was allocated to ad_23 in scope_353 because it is the only qualified pair meeting all primary confirmation criteria and satisfying the secondary metric limit of an 88% approved poster share of QR entries (achieving 88.18%). Ad_21 in scope_353 was disqualified because its secondary metric was only 83.33%, failing the 88% threshold. Ad_21 in scope_354 was disqualified because its scope is ineligible for the campaign (eligible = 0) and its secondary metric status is unavailable. No budget remains unallocated as the single qualified pair absorbed the full request budget up to its cap."
+  },
+  "csv_row": {
+    "case_id": "case_76",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_354\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":88.18,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"disclaimer_or_fine_print\",\"reference\":\"media_analysis.potential_issues\",\"proposed_change\":\"Update the promotional end date in the disclaimer from 20/12/2020 to 20/12/2026 to match current campaign requirements.\",\"reason\":\"The current disclaimer displays an expired promotional year (2020), which can cause compliance issues and customer confusion.\",\"source_id\":\"ad_23\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2511\",\"detail\":\"Ad ad_21 in scope_353 achieved an approved poster share of QR entries of 83.33% (90/108), failing the 88% minimum limit.\"},{\"source_id\":\"secondary-report_2512\",\"detail\":\"Ad ad_23 in scope_353 achieved an approved poster share of QR entries of 88.18% (97/110), meeting the >=88% limit.\"},{\"source_id\":\"secondary-report_921\",\"detail\":\"Scope_354 is ineligible for the campaign (eligible = 0), preventing allocation to ad_21 there.\"}]",
+    "rationale": "The full budget of USD 135 was allocated to ad_23 in scope_353 because it is the only qualified pair meeting all primary confirmation criteria and satisfying the secondary metric limit of an 88% approved poster share of QR entries (achieving 88.18%). Ad_21 in scope_353 was disqualified because its secondary metric was only 83.33%, failing the 88% threshold. Ad_21 in scope_354 was disqualified because its scope is ineligible for the campaign (eligible = 0) and its secondary metric status is unavailable. No budget remains unallocated as the single qualified pair absorbed the full request budget up to its cap."
+  }
+}

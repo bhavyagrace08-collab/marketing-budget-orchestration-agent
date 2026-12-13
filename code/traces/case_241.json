@@ -1,0 +1,243 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "timestamp_utc": "2026-12-13T07:55:37.995861+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Loaded brief postman.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_241",
+        "as_of": "2026-02-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_241",
+        "ad-limit_875",
+        "ad-limit_877",
+        "ad-limit_879",
+        "ad-limit_880",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "api-platform-finserv-guide-4126846444292440.jpg",
+        "api-platform-guide-908447204974668.jpg",
+        "campaign_05",
+        "case_241",
+        "delivery_2107",
+        "delivery_2108",
+        "delivery_2109",
+        "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "media/postman/api-platform-guide-908447204974668.jpg",
+        "outcome-report_4426",
+        "outcome-report_4427",
+        "outcome-report_4428",
+        "outcome-report_4429",
+        "outcome-report_4430",
+        "outcome-report_4431",
+        "outcome-report_5254",
+        "outcome-report_5255",
+        "postman",
+        "postman.md",
+        "scope_1186",
+        "scope_1187",
+        "secondary-report_2155",
+        "secondary-report_2156",
+        "secondary-report_2157"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:55:37.993450+00:00",
+        "case_id": "case_241",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10087,
+        "output_tokens": 1466,
+        "thinking_tokens": 0,
+        "total_tokens": 11553,
+        "estimated_cost_usd": 0.006691,
+        "latency_sec": 4.33,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_26', 'scope_1187')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_210\",\n      \"scope\": {\n        \"scope_id\": \"scope_1186\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_210\",\n      \"scope\": {\n        \"scope_id\": \"scope_1186\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.88,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_26', 'scope_1187')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "ad_copy",
+        "reference": "Download the assigned Postman guide to managing API sprawl.",
+        "proposed_change": "Test a descriptive copy variant highlighting specific API ownership and developer governance points (e.g., matching ad_149 style copy) while keeping the winning general engineering cover asset fixed.",
+        "reason": "To evaluate if more detailed audience-specific copy can further improve conversion efficiency on top of the winning ad_210 general guide creative.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant / Guide PDF edition and cover art (ad_211 general edition vs. ad_210 financial services edition)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized US engineering audience",
+          "LinkedIn feed mobile iOS placement",
+          "Delivery dates",
+          "Qualifying cohort rule"
+        ],
+        "finding": "Comparison ab-test_241 evaluated ad_211 (arm_01, spend USD 558.46, 31,402 impressions, 821 clicks, 68 confirmed outcomes, cost per outcome USD 8.21, failed guide delivery rate 5.56% meeting the <=8% limit) against ad_210 (arm_02, spend USD 558.46, 25,901 impressions, 638 clicks, 92 confirmed outcomes, cost per outcome USD 6.07, failed guide delivery rate 5.88% meeting the <=8% limit). Both arms successfully met secondary limits, but ad_210 delivered superior cost efficiency ($6.07 vs $8.21 per outcome)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_210 (Control: current winning general guide creative)",
+          "ad_210-variant (Test: copy variation focusing on developer governance)"
+        ],
+        "varied": [
+          "Ad copy text"
+        ],
+        "held_fixed": [
+          "Audience scope scope_1186",
+          "Visual creative asset / cover art",
+          "Placement",
+          "Destination"
+        ],
+        "decision_rule": "Switch rollout budget to the winning arm if it achieves a lower cost per unique confirmed guide download while maintaining a failed guide delivery rate <= 8.0% after both arms settle.",
+        "estimated_cost_usd": 140.0,
+        "available_for_test_usd": 280.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_241",
+        "detail": "Arm_02 (ad_210) achieved 92 confirmed outcomes at $6.07 cost per outcome, whereas arm_01 (ad_211) achieved 68 confirmed outcomes at $8.21 cost per outcome in scope_1186."
+      },
+      {
+        "source_id": "outcome-report_5254",
+        "detail": "Confirmed outcome count for delivery_2107 (ad_211) settled at 68."
+      },
+      {
+        "source_id": "outcome-report_5255",
+        "detail": "Confirmed outcome count for delivery_2108 (ad_210) settled at 92."
+      }
+    ],
+    "rationale": "Following the objective of cost_per_outcome, ad_210 in scope_1186 achieved the best confirmed efficiency at $6.07 per outcome (with a failed guide delivery rate of 5.88%, satisfying the <=8% secondary limit), outperforming ad_211 ($8.21 per outcome). Both qualified pairs met all eligibility and secondary criteria. Allocating the full $140 budget to ad_210 maximizes performance within the deterministic baseline and scope cap."
+  },
+  "csv_row": {
+    "case_id": "case_241",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_210\",\"element\":\"ad_copy\",\"reference\":\"Download the assigned Postman guide to managing API sprawl.\",\"proposed_change\":\"Test a descriptive copy variant highlighting specific API ownership and developer governance points (e.g., matching ad_149 style copy) while keeping the winning general engineering cover asset fixed.\",\"reason\":\"To evaluate if more detailed audience-specific copy can further improve conversion efficiency on top of the winning ad_210 general guide creative.\",\"source_id\":\"ad_210\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_241\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad variant / Guide PDF edition and cover art (ad_211 general edition vs. ad_210 financial services edition)\"],\"held_fixed\":[\"Same eligible randomized US engineering audience\",\"LinkedIn feed mobile iOS placement\",\"Delivery dates\",\"Qualifying cohort rule\"],\"finding\":\"Comparison ab-test_241 evaluated ad_211 (arm_01, spend USD 558.46, 31,402 impressions, 821 clicks, 68 confirmed outcomes, cost per outcome USD 8.21, failed guide delivery rate 5.56% meeting the <=8% limit) against ad_210 (arm_02, spend USD 558.46, 25,901 impressions, 638 clicks, 92 confirmed outcomes, cost per outcome USD 6.07, failed guide delivery rate 5.88% meeting the <=8% limit). Both arms successfully met secondary limits, but ad_210 delivered superior cost efficiency ($6.07 vs $8.21 per outcome).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_210 (Control: current winning general guide creative)\",\"ad_210-variant (Test: copy variation focusing on developer governance)\"],\"varied\":[\"Ad copy text\"],\"held_fixed\":[\"Audience scope scope_1186\",\"Visual creative asset / cover art\",\"Placement\",\"Destination\"],\"decision_rule\":\"Switch rollout budget to the winning arm if it achieves a lower cost per unique confirmed guide download while maintaining a failed guide delivery rate <= 8.0% after both arms settle.\",\"estimated_cost_usd\":140.0,\"available_for_test_usd\":280.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_241\",\"detail\":\"Arm_02 (ad_210) achieved 92 confirmed outcomes at $6.07 cost per outcome, whereas arm_01 (ad_211) achieved 68 confirmed outcomes at $8.21 cost per outcome in scope_1186.\"},{\"source_id\":\"outcome-report_5254\",\"detail\":\"Confirmed outcome count for delivery_2107 (ad_211) settled at 68.\"},{\"source_id\":\"outcome-report_5255\",\"detail\":\"Confirmed outcome count for delivery_2108 (ad_210) settled at 92.\"}]",
+    "rationale": "Following the objective of cost_per_outcome, ad_210 in scope_1186 achieved the best confirmed efficiency at $6.07 per outcome (with a failed guide delivery rate of 5.88%, satisfying the <=8% secondary limit), outperforming ad_211 ($8.21 per outcome). Both qualified pairs met all eligibility and secondary criteria. Allocating the full $140 budget to ad_210 maximizes performance within the deterministic baseline and scope cap."
+  }
+}

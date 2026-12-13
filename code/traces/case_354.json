@@ -1,0 +1,220 @@
+{
+  "case_id": "case_354",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "timestamp_utc": "2026-12-13T08:04:06.212150+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Loaded brief ramp.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_354",
+        "as_of": "2026-01-17"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "ai-cost-ownership-2699190287187759.jpg",
+        "ai-spend-visibility-29895819873336825.jpg",
+        "campaign_12",
+        "case_354",
+        "delivery_2196",
+        "delivery_2197",
+        "delivery_2198",
+        "delivery_2199",
+        "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "outcome-report_4613",
+        "outcome-report_4614",
+        "outcome-report_4615",
+        "outcome-report_4616",
+        "outcome-report_4617",
+        "outcome-report_4618",
+        "outcome-report_4619",
+        "outcome-report_4620",
+        "ramp",
+        "ramp.md",
+        "scope_1251",
+        "scope_1252",
+        "scope_1253",
+        "secondary-report_2230",
+        "secondary-report_2231",
+        "secondary-report_2232"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:04:06.209687+00:00",
+        "case_id": "case_354",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8635,
+        "output_tokens": 1048,
+        "thinking_tokens": 0,
+        "total_tokens": 9683,
+        "estimated_cost_usd": 0.00521,
+        "latency_sec": 3.05,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_1252\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_1251\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"qualified_demo_no_show_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"unavailable\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1251"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1253"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2196",
+        "detail": "Ad ad_54 in scope_1252 achieved a confirmed cost per attended qualified demo of $4.93 with an 18.42% no-show rate."
+      },
+      {
+        "source_id": "delivery_2199",
+        "detail": "Ad ad_54 in scope_1251 is ineligible (eligible = 0) and has unavailable outcome metrics."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and campaign constraints, budget of USD 130 is fully allocated to ad_54 in eligible scope_1252, which meets all qualification rules with a confirmed cost per outcome of $4.93 and a secondary no-show rate of 18.42% (passing the <= 20% limit). Other scopes such as scope_1251 and scope_1253 are marked as ineligible (eligible = 0) for this review or reference extract delivery_2199. There is zero unallocated budget remaining."
+  },
+  "csv_row": {
+    "case_id": "case_354",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1252\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1251\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1252\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.42,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1252\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":15.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1253\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2196\",\"detail\":\"Ad ad_54 in scope_1252 achieved a confirmed cost per attended qualified demo of $4.93 with an 18.42% no-show rate.\"},{\"source_id\":\"delivery_2199\",\"detail\":\"Ad ad_54 in scope_1251 is ineligible (eligible = 0) and has unavailable outcome metrics.\"}]",
+    "rationale": "Following the deterministic baseline and campaign constraints, budget of USD 130 is fully allocated to ad_54 in eligible scope_1252, which meets all qualification rules with a confirmed cost per outcome of $4.93 and a secondary no-show rate of 18.42% (passing the <= 20% limit). Other scopes such as scope_1251 and scope_1253 are marked as ineligible (eligible = 0) for this review or reference extract delivery_2199. There is zero unallocated budget remaining."
+  }
+}

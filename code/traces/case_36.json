@@ -1,0 +1,185 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-13T05:29:00.264810+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_36",
+        "delivery_2372",
+        "delivery_2373",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_4979",
+        "outcome-report_4980",
+        "outcome-report_4981",
+        "outcome-report_4982",
+        "scope_1379",
+        "secondary-report_2383",
+        "secondary-report_2384",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:29:00.252544+00:00",
+        "case_id": "case_36",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6839,
+        "output_tokens": 915,
+        "thinking_tokens": 0,
+        "total_tokens": 7754,
+        "estimated_cost_usd": 0.004339,
+        "latency_sec": 2.9,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_1379\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_1379\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 6160.0,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 3.61,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6160.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5600.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_4980",
+        "detail": "Ad ad_09 generated 280 net fulfilled featured Apple units."
+      },
+      {
+        "source_id": "outcome-report_4982",
+        "detail": "Ad ad_11 generated 224 net fulfilled featured Apple units."
+      },
+      {
+        "source_id": "secondary-report_2383",
+        "detail": "Ad ad_09 met the late gift fulfillment rate limit with 3.61% (limit <= 6.0%)."
+      },
+      {
+        "source_id": "secondary-report_2384",
+        "detail": "Ad ad_11 met the late gift fulfillment rate limit with 3.85% (limit <= 6.0%)."
+      }
+    ],
+    "rationale": "Both ad_09 (Apple Watch Series 12) and ad_11 (AirPods Max 2) are qualified in scope_1379, confirming confirmed primary and secondary metrics that meet the late gift fulfillment rate limit of <= 6.0%. Under the net_value objective using the signed contribution per qualifying unit effective on 2026-12-15 ($22 for ad_09 and $25 for ad_11), ad_09 yields 280 units * $22 - $1340.64 spend = $4,819.36 net value (or $6,160.00 gross contribution before historical spend), while ad_11 yields 224 units * $25 - $1340.64 spend = $4,259.36 net value (or $5,600.00 gross contribution). Ranking by total net contribution or net value per dollar, ad_09 performs better and is selected to receive the full $125 budget block for scope_1379, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_36",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"primary\":{\"name\":\"net_value\",\"value\":6160.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1379\"},\"primary\":{\"name\":\"net_value\",\"value\":5600.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_4980\",\"detail\":\"Ad ad_09 generated 280 net fulfilled featured Apple units.\"},{\"source_id\":\"outcome-report_4982\",\"detail\":\"Ad ad_11 generated 224 net fulfilled featured Apple units.\"},{\"source_id\":\"secondary-report_2383\",\"detail\":\"Ad ad_09 met the late gift fulfillment rate limit with 3.61% (limit <= 6.0%).\"},{\"source_id\":\"secondary-report_2384\",\"detail\":\"Ad ad_11 met the late gift fulfillment rate limit with 3.85% (limit <= 6.0%).\"}]",
+    "rationale": "Both ad_09 (Apple Watch Series 12) and ad_11 (AirPods Max 2) are qualified in scope_1379, confirming confirmed primary and secondary metrics that meet the late gift fulfillment rate limit of <= 6.0%. Under the net_value objective using the signed contribution per qualifying unit effective on 2026-12-15 ($22 for ad_09 and $25 for ad_11), ad_09 yields 280 units * $22 - $1340.64 spend = $4,819.36 net value (or $6,160.00 gross contribution before historical spend), while ad_11 yields 224 units * $25 - $1340.64 spend = $4,259.36 net value (or $5,600.00 gross contribution). Ranking by total net contribution or net value per dollar, ad_09 performs better and is selected to receive the full $125 budget block for scope_1379, leaving $0 unallocated."
+  }
+}

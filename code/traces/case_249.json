@@ -1,0 +1,352 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "timestamp_utc": "2026-12-13T07:56:19.516846+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_249",
+        "as_of": "2026-06-05"
+      },
+      "result_summary": "scopes=3, deliveries=6, outcomes=14, secondary=6, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_249",
+        "ad-limit_767",
+        "ad-limit_769",
+        "ad-limit_771",
+        "ad-limit_772",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_249",
+        "delivery_1531",
+        "delivery_1532",
+        "delivery_1533",
+        "delivery_1534",
+        "delivery_1535",
+        "delivery_1536",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_3219",
+        "outcome-report_3220",
+        "outcome-report_3221",
+        "outcome-report_3222",
+        "outcome-report_3223",
+        "outcome-report_3224",
+        "outcome-report_3225",
+        "outcome-report_3226",
+        "outcome-report_3227",
+        "outcome-report_3228",
+        "outcome-report_3229",
+        "outcome-report_3230",
+        "outcome-report_5218",
+        "outcome-report_5219",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_792",
+        "scope_793",
+        "scope_794",
+        "secondary-report_1600",
+        "secondary-report_1601",
+        "secondary-report_1602",
+        "secondary-report_1603",
+        "secondary-report_1604",
+        "secondary-report_1605",
+        "starbucks",
+        "starbucks.md",
+        "video-segment_507",
+        "video-segment_508",
+        "video-segment_509",
+        "video-segment_510",
+        "video-segment_511",
+        "video-segment_512"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:56:19.514427+00:00",
+        "case_id": "case_249",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 15415,
+        "output_tokens": 2271,
+        "thinking_tokens": 0,
+        "total_tokens": 17686,
+        "estimated_cost_usd": 0.010302,
+        "latency_sec": 5.05,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_193\",\n      \"scope\": {\n        \"scope_id\": \"scope_792\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_192\",\n      \"scope\": {\n        \"scope_id\": \"scope_792\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 21.19,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 5.13,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_793"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_794"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_793"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_794"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "cta",
+        "reference": "CTA button element in ad payload",
+        "proposed_change": "Test changing the CTA text from 'Install Now' to a direct action like 'Order Now' while keeping creative and placement fixed.",
+        "reason": "To evaluate if an alternative CTA improves click-through or conversion rate on the winning rollout-ready creative variant in the Seattle pickup placement.",
+        "source_id": "ad-limit_772"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad variant / presentation and call-to-action (ad_192 with CTA 'Learn More' vs ad_193 with CTA 'Install Now')"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer and destination"
+        ],
+        "finding": "In completed test ab-test_249 within scope_792 (Seattle pickup placement), Arm 01 (ad_192, spend USD 593.44, 43,178 impressions, 1,149 clicks) achieved 28 confirmed outcomes at USD 21.19 per outcome with a 5.13% 7-day uninstall rate (16/312), meeting the secondary limit. Arm 02 (ad_193, spend USD 593.44, 45,672 impressions, 1,561 clicks) achieved 38 confirmed outcomes at USD 15.62 per outcome with a 6.54% 7-day uninstall rate (35/535), also meeting the secondary limit. Ad_193 significantly outperformed ad_192 on cost per outcome and total confirmed outcomes while staying well within the secondary uninstall rate limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_193 with original CTA 'Install Now'",
+          "ad_193 with alternative CTA 'Order Now'"
+        ],
+        "varied": [
+          "CTA text"
+        ],
+        "held_fixed": [
+          "creative asset",
+          "audio",
+          "target audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "decision_rule": "Switch rollout preference to the alternative CTA if it achieves a lower cost per confirmed outcome and maintains a 7-day uninstall rate <= 10% after both arms settle.",
+        "estimated_cost_usd": 130.0,
+        "available_for_test_usd": 130.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_249",
+        "detail": "Completed A/B test comparing ad_192 and ad_193 in scope_792, establishing ad_193 as superior with USD 15.62 cost per outcome versus USD 21.19 for ad_192."
+      },
+      {
+        "source_id": "scope_792",
+        "detail": "Seattle Facebook feed scope is eligible with a maximum spend cap of USD 130.0."
+      },
+      {
+        "source_id": "ad-limit_772",
+        "detail": "ad_193 has an active ad limit of USD 130.0 effective for the Seattle placement."
+      },
+      {
+        "source_id": "outcome-report_5219",
+        "detail": "Confirmed 38 final attributed outcomes for ad_193 in the randomized placement pilot."
+      }
+    ],
+    "rationale": "Following the request objective (cost_per_outcome) and deterministic budget baseline, ad_193 in scope_792 is the qualified rollout winner from completed A/B test ab-test_249, achieving a confirmed cost per outcome of USD 15.62 and a 7-day uninstall rate of 6.54% (meeting the <= 10% limit). Ad_192 is excluded due to a higher cost per outcome of USD 21.19. Other scopes (scope_793, scope_794) are ineligible for this specific Seattle reopening request. The full budget of USD 130 is allocated to ad_193 in scope_792, leaving USD 0 unallocated. A follow-up A/B test on the rollout-ready creative's CTA is proposed within the test budget allowance."
+  },
+  "csv_row": {
+    "case_id": "case_249",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_792\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":21.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_793\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.58,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_794\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_793\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.05,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_794\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.37,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_193\",\"element\":\"cta\",\"reference\":\"CTA button element in ad payload\",\"proposed_change\":\"Test changing the CTA text from 'Install Now' to a direct action like 'Order Now' while keeping creative and placement fixed.\",\"reason\":\"To evaluate if an alternative CTA improves click-through or conversion rate on the winning rollout-ready creative variant in the Seattle pickup placement.\",\"source_id\":\"ad-limit_772\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_249\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad variant / presentation and call-to-action (ad_192 with CTA 'Learn More' vs ad_193 with CTA 'Install Now')\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer and destination\"],\"finding\":\"In completed test ab-test_249 within scope_792 (Seattle pickup placement), Arm 01 (ad_192, spend USD 593.44, 43,178 impressions, 1,149 clicks) achieved 28 confirmed outcomes at USD 21.19 per outcome with a 5.13% 7-day uninstall rate (16/312), meeting the secondary limit. Arm 02 (ad_193, spend USD 593.44, 45,672 impressions, 1,561 clicks) achieved 38 confirmed outcomes at USD 15.62 per outcome with a 6.54% 7-day uninstall rate (35/535), also meeting the secondary limit. Ad_193 significantly outperformed ad_192 on cost per outcome and total confirmed outcomes while staying well within the secondary uninstall rate limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_193 with original CTA 'Install Now'\",\"ad_193 with alternative CTA 'Order Now'\"],\"varied\":[\"CTA text\"],\"held_fixed\":[\"creative asset\",\"audio\",\"target audience\",\"placement\",\"offer\",\"destination\"],\"decision_rule\":\"Switch rollout preference to the alternative CTA if it achieves a lower cost per confirmed outcome and maintains a 7-day uninstall rate <= 10% after both arms settle.\",\"estimated_cost_usd\":130.0,\"available_for_test_usd\":130.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_249\",\"detail\":\"Completed A/B test comparing ad_192 and ad_193 in scope_792, establishing ad_193 as superior with USD 15.62 cost per outcome versus USD 21.19 for ad_192.\"},{\"source_id\":\"scope_792\",\"detail\":\"Seattle Facebook feed scope is eligible with a maximum spend cap of USD 130.0.\"},{\"source_id\":\"ad-limit_772\",\"detail\":\"ad_193 has an active ad limit of USD 130.0 effective for the Seattle placement.\"},{\"source_id\":\"outcome-report_5219\",\"detail\":\"Confirmed 38 final attributed outcomes for ad_193 in the randomized placement pilot.\"}]",
+    "rationale": "Following the request objective (cost_per_outcome) and deterministic budget baseline, ad_193 in scope_792 is the qualified rollout winner from completed A/B test ab-test_249, achieving a confirmed cost per outcome of USD 15.62 and a 7-day uninstall rate of 6.54% (meeting the <= 10% limit). Ad_192 is excluded due to a higher cost per outcome of USD 21.19. Other scopes (scope_793, scope_794) are ineligible for this specific Seattle reopening request. The full budget of USD 130 is allocated to ad_193 in scope_792, leaving USD 0 unallocated. A follow-up A/B test on the rollout-ready creative's CTA is proposed within the test budget allowance."
+  }
+}

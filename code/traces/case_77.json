@@ -1,0 +1,219 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "timestamp_utc": "2026-12-13T07:43:27.308012+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Loaded brief nvidia.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_77",
+        "as_of": "2026-08-22"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_77",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "ai-factory-build-1713723466935127.jpg",
+        "ai-factory-roi-1124811817134233.jpg",
+        "campaign_10",
+        "case_77",
+        "delivery_584",
+        "delivery_585",
+        "delivery_586",
+        "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "nvidia",
+        "nvidia.md",
+        "outcome-report_1223",
+        "outcome-report_1224",
+        "outcome-report_1225",
+        "outcome-report_1226",
+        "outcome-report_1227",
+        "outcome-report_1228",
+        "scope_167",
+        "scope_168",
+        "secondary-report_675",
+        "secondary-report_676",
+        "secondary-report_677"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:43:27.306176+00:00",
+        "case_id": "case_77",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8005,
+        "output_tokens": 1190,
+        "thinking_tokens": 0,
+        "total_tokens": 9195,
+        "estimated_cost_usd": 0.005377,
+        "latency_sec": 4.39,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_158\",\n      \"scope\": {\n        \"scope_id\": \"scope_167\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_158\",\n      \"scope\": {\n        \"scope_id\": \"scope_167\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.45,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 7.14,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_168"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_77",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line",
+          "CTA text"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 01 (ad_46) spent USD 720.12, generated 2,110 clicks and 78 confirmed outcomes at USD 9.23 per outcome, with a failed guide delivery rate of 7.14% (36/504), meeting the <= 8% limit. Arm 02 (ad_158) spent USD 720.12, generated 2,182 clicks and 162 confirmed outcomes at USD 4.45 per outcome, with a failed guide delivery rate of 7.14% (48/672), meeting the <= 8% limit. Arm 02 significantly outperformed Arm 01, proving the creative edit effective."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_676",
+        "detail": "Ad ad_158 in scope_167 achieved a confirmed failed guide delivery rate of 7.14% (numerator 48, denominator 672), which satisfies the limit of <= 8%."
+      },
+      {
+        "source_id": "outcome-report_1226",
+        "detail": "Ad ad_158 in scope_167 generated 162 confirmed unique confirmed AI factory guide downloads."
+      }
+    ],
+    "rationale": "Ad variant ad_158 in scope_167 is fully qualified, confirmed, and ranks best among eligible options with a cost per outcome of USD 4.45 and a failed guide delivery rate of 7.14% (meeting the <= 8% limit). The full request budget of USD 120 is allocated to ad_158 up to its scope and ad spend cap. No budget remains unallocated. Ad ad_46 is excluded due to a higher cost per outcome (USD 9.23), and scope_168 is ineligible."
+  },
+  "csv_row": {
+    "case_id": "case_77",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_167\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_168\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_77\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\",\"CTA text\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm 01 (ad_46) spent USD 720.12, generated 2,110 clicks and 78 confirmed outcomes at USD 9.23 per outcome, with a failed guide delivery rate of 7.14% (36/504), meeting the <= 8% limit. Arm 02 (ad_158) spent USD 720.12, generated 2,182 clicks and 162 confirmed outcomes at USD 4.45 per outcome, with a failed guide delivery rate of 7.14% (48/672), meeting the <= 8% limit. Arm 02 significantly outperformed Arm 01, proving the creative edit effective.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_676\",\"detail\":\"Ad ad_158 in scope_167 achieved a confirmed failed guide delivery rate of 7.14% (numerator 48, denominator 672), which satisfies the limit of <= 8%.\"},{\"source_id\":\"outcome-report_1226\",\"detail\":\"Ad ad_158 in scope_167 generated 162 confirmed unique confirmed AI factory guide downloads.\"}]",
+    "rationale": "Ad variant ad_158 in scope_167 is fully qualified, confirmed, and ranks best among eligible options with a cost per outcome of USD 4.45 and a failed guide delivery rate of 7.14% (meeting the <= 8% limit). The full request budget of USD 120 is allocated to ad_158 up to its scope and ad spend cap. No budget remains unallocated. Ad ad_46 is excluded due to a higher cost per outcome (USD 9.23), and scope_168 is ineligible."
+  }
+}

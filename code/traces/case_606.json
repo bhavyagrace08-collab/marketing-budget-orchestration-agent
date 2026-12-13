@@ -1,0 +1,218 @@
+{
+  "case_id": "case_606",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "timestamp_utc": "2026-12-13T08:23:53.482248+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_606",
+        "as_of": "2026-12-20"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_606",
+        "delivery_2349",
+        "delivery_2350",
+        "delivery_2351",
+        "delivery_2352",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_4932",
+        "outcome-report_4933",
+        "outcome-report_4934",
+        "outcome-report_4935",
+        "outcome-report_4936",
+        "outcome-report_4937",
+        "outcome-report_4938",
+        "outcome-report_4939",
+        "scope_1363",
+        "scope_1364",
+        "scope_1365",
+        "secondary-report_2362",
+        "secondary-report_2363",
+        "secondary-report_2364"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:23:53.480989+00:00",
+        "case_id": "case_606",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11043,
+        "output_tokens": 1112,
+        "thinking_tokens": 0,
+        "total_tokens": 12155,
+        "estimated_cost_usd": 0.006093,
+        "latency_sec": 3.08,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_1364\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_1363\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_delivery_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"unavailable\",\n        \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1363"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3359.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1364"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2319.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1365"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5724.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2349",
+        "detail": "Ad ad_50 in scope_1364 achieved a confirmed net value of 3359.5 USD and a late gift delivery rate of 4.44%, meeting the secondary limit of <=8%."
+      },
+      {
+        "source_id": "delivery_2350",
+        "detail": "Ad ad_51 in scope_1364 achieved a confirmed net value of 2319.5 USD and a late gift delivery rate of 6.52%, meeting the secondary limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and critical allocation rules, ad_50 in scope_1364 is fully qualified as its scope is eligible (eligible=1), primary and secondary metrics are confirmed, and the secondary limit is met with a late gift delivery rate of 4.44% (well below the 8% limit). Ranking by net value places ad_50 ahead of ad_51 in scope_1364 (3359.5 USD vs. 2319.5 USD). Accordingly, the entire budget of 125 USD is allocated to (ad_50, scope_1364), fully exhausting the ad and scope caps with zero unallocated budget remaining. Other scopes such as scope_1363 and scope_1365 are ineligible for rollout (eligible=0)."
+  },
+  "csv_row": {
+    "case_id": "case_606",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1364\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1363\"},\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1364\"},\"primary\":{\"name\":\"net_value\",\"value\":3359.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.44,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1364\"},\"primary\":{\"name\":\"net_value\",\"value\":2319.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1365\"},\"primary\":{\"name\":\"net_value\",\"value\":5724.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2349\",\"detail\":\"Ad ad_50 in scope_1364 achieved a confirmed net value of 3359.5 USD and a late gift delivery rate of 4.44%, meeting the secondary limit of <=8%.\"},{\"source_id\":\"delivery_2350\",\"detail\":\"Ad ad_51 in scope_1364 achieved a confirmed net value of 2319.5 USD and a late gift delivery rate of 6.52%, meeting the secondary limit.\"}]",
+    "rationale": "Following the deterministic budget baseline and critical allocation rules, ad_50 in scope_1364 is fully qualified as its scope is eligible (eligible=1), primary and secondary metrics are confirmed, and the secondary limit is met with a late gift delivery rate of 4.44% (well below the 8% limit). Ranking by net value places ad_50 ahead of ad_51 in scope_1364 (3359.5 USD vs. 2319.5 USD). Accordingly, the entire budget of 125 USD is allocated to (ad_50, scope_1364), fully exhausting the ad and scope caps with zero unallocated budget remaining. Other scopes such as scope_1363 and scope_1365 are ineligible for rollout (eligible=0)."
+  }
+}

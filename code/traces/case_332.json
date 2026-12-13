@@ -1,0 +1,197 @@
+{
+  "case_id": "case_332",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "timestamp_utc": "2026-12-13T08:02:28.915303+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Loaded brief nvidia.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_332",
+        "as_of": "2026-08-19"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_545",
+        "ad-limit_546",
+        "ad-limit_547",
+        "ad-limit_548",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "ai-factory-build-1713723466935127.jpg",
+        "ai-factory-roi-1124811817134233.jpg",
+        "campaign_10",
+        "case_332",
+        "delivery_2416",
+        "delivery_2417",
+        "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "nvidia",
+        "nvidia.md",
+        "outcome-report_5067",
+        "outcome-report_5068",
+        "outcome-report_5069",
+        "outcome-report_5070",
+        "scope_1411",
+        "scope_1412",
+        "secondary-report_2427",
+        "secondary-report_2428"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:02:28.912931+00:00",
+        "case_id": "case_332",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6890,
+        "output_tokens": 950,
+        "thinking_tokens": 0,
+        "total_tokens": 7840,
+        "estimated_cost_usd": 0.004442,
+        "latency_sec": 2.79,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_1411\"\n      },\n      \"allocation_usd\": 70\n    },\n    {\n      \"ad_variant_id\": \"ad_47\",\n      \"scope\": {\n        \"scope_id\": \"scope_1412\"\n      },\n      \"allocation_usd\": 50\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_1411\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.83,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46",
+          "ad_47"
+        ],
+        "varied": [
+          "Ad copy and audience scope/region (Northeast vs. West Coast)"
+        ],
+        "held_fixed": [
+          "Campaign objective and success criteria (unique confirmed AI factory guide download)"
+        ],
+        "decision_rule": "Test ad_47 against ad_46 under a controlled split once the test is approved, comparing cost per unique confirmed AI factory guide download while keeping failed guide delivery rate at or below 8.0%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2427",
+        "detail": "Ad 46 in scope 1411 achieved a confirmed failed guide delivery rate of 3.03% (4/132), meeting the <=8% limit."
+      },
+      {
+        "source_id": "secondary-report_2428",
+        "detail": "Ad 47 in scope 1412 achieved a confirmed failed guide delivery rate of 5.26% (20/380), meeting the <=8% limit."
+      }
+    ],
+    "rationale": "Both ad_46 (scope_1411) and ad_47 (scope_1412) are fully qualified with confirmed primary and secondary metrics meeting all limits. Ad_46 has a lower cost per outcome ($4.83) compared to ad_47 ($6.45). Following the requested budget of $120 and the deterministic baseline, ad_46 is allocated its full current ad limit of $70, and ad_47 is allocated the remaining $50 up to its ad limit of $50, leaving $0 unallocated. A test comparing the variants can be deployed once approval is granted."
+  },
+  "csv_row": {
+    "case_id": "case_332",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":3.03,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_46\",\"ad_47\"],\"varied\":[\"Ad copy and audience scope/region (Northeast vs. West Coast)\"],\"held_fixed\":[\"Campaign objective and success criteria (unique confirmed AI factory guide download)\"],\"decision_rule\":\"Test ad_47 against ad_46 under a controlled split once the test is approved, comparing cost per unique confirmed AI factory guide download while keeping failed guide delivery rate at or below 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2427\",\"detail\":\"Ad 46 in scope 1411 achieved a confirmed failed guide delivery rate of 3.03% (4/132), meeting the <=8% limit.\"},{\"source_id\":\"secondary-report_2428\",\"detail\":\"Ad 47 in scope 1412 achieved a confirmed failed guide delivery rate of 5.26% (20/380), meeting the <=8% limit.\"}]",
+    "rationale": "Both ad_46 (scope_1411) and ad_47 (scope_1412) are fully qualified with confirmed primary and secondary metrics meeting all limits. Ad_46 has a lower cost per outcome ($4.83) compared to ad_47 ($6.45). Following the requested budget of $120 and the deterministic baseline, ad_46 is allocated its full current ad limit of $70, and ad_47 is allocated the remaining $50 up to its ad limit of $50, leaving $0 unallocated. A test comparing the variants can be deployed once approval is granted."
+  }
+}

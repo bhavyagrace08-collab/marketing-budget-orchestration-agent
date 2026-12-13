@@ -1,0 +1,175 @@
+{
+  "case_id": "case_421",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "timestamp_utc": "2026-12-13T08:09:12.941054+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Loaded brief postman.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_421",
+        "as_of": "2026-02-18"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=5, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_110",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "api-platform-finserv-guide-4126846444292440.jpg",
+        "api-platform-guide-908447204974668.jpg",
+        "campaign_05",
+        "case_421",
+        "delivery_1144",
+        "delivery_1145",
+        "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "media/postman/api-platform-guide-908447204974668.jpg",
+        "outcome-report_2384",
+        "outcome-report_2385",
+        "outcome-report_2386",
+        "outcome-report_2387",
+        "outcome-report_2388",
+        "postman",
+        "postman.md",
+        "scope_546",
+        "secondary-report_1213",
+        "secondary-report_1214"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:09:12.938713+00:00",
+        "case_id": "case_421",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7361,
+        "output_tokens": 703,
+        "thinking_tokens": 0,
+        "total_tokens": 8064,
+        "estimated_cost_usd": 0.003966,
+        "latency_sec": 2.34,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_546\"\n      },\n      \"allocation_usd\": 140\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_546\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.38,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.83,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2388",
+        "detail": "Ad ad_24 achieved 20 confirmed unique guide downloads meeting the minimum 9 confirmed outcome requirement."
+      },
+      {
+        "source_id": "secondary-report_1213",
+        "detail": "Ad ad_24 achieved a 5.83% failed guide delivery rate, meeting the <=8% secondary limit."
+      }
+    ],
+    "rationale": "Ad ad_24 is fully qualified with a confirmed cost per outcome of $5.38 and a secondary failed guide delivery rate of 5.83% (meeting the <=8% limit), comfortably exceeding the requirement of at least 9 confirmed outcomes (20 confirmed downloads). Ad ad_25 also qualifies with 11 confirmed outcomes and a 5.83% delivery rate, but has a higher cost per outcome of $9.79. Following the cost_per_outcome objective and ranking rules, ad_24 is prioritized and receives the full $140 budget allocation up to its scope limit. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_421",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_546\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_546\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_546\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2388\",\"detail\":\"Ad ad_24 achieved 20 confirmed unique guide downloads meeting the minimum 9 confirmed outcome requirement.\"},{\"source_id\":\"secondary-report_1213\",\"detail\":\"Ad ad_24 achieved a 5.83% failed guide delivery rate, meeting the <=8% secondary limit.\"}]",
+    "rationale": "Ad ad_24 is fully qualified with a confirmed cost per outcome of $5.38 and a secondary failed guide delivery rate of 5.83% (meeting the <=8% limit), comfortably exceeding the requirement of at least 9 confirmed outcomes (20 confirmed downloads). Ad ad_25 also qualifies with 11 confirmed outcomes and a 5.83% delivery rate, but has a higher cost per outcome of $9.79. Following the cost_per_outcome objective and ranking rules, ad_24 is prioritized and receives the full $140 budget allocation up to its scope limit. No budget remains unallocated."
+  }
+}

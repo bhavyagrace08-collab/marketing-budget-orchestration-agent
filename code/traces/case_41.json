@@ -1,0 +1,240 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "timestamp_utc": "2026-12-13T05:29:30.976382+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded brief cadbury.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_41",
+        "as_of": "2026-12-12"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_41",
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "cadbury",
+        "cadbury.md",
+        "campaign_04",
+        "case_41",
+        "christmas-gifts-delivered-1155160400293009.jpg",
+        "delivery_543",
+        "delivery_544",
+        "delivery_545",
+        "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "outcome-report_1141",
+        "outcome-report_1142",
+        "outcome-report_1143",
+        "outcome-report_1144",
+        "outcome-report_1145",
+        "outcome-report_1146",
+        "scope_140",
+        "scope_141",
+        "secondary-report_633",
+        "secondary-report_634",
+        "secondary-report_635",
+        "secret-santa-jeff-15s-1869056634436699.mp4",
+        "secret-santa-jeff-6s-1654608049659933.mp4",
+        "secret-santa-shushing-santa-10s-4489686971290814.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:29:30.973269+00:00",
+        "case_id": "case_41",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11720,
+        "output_tokens": 1353,
+        "thinking_tokens": 0,
+        "total_tokens": 13073,
+        "estimated_cost_usd": 0.006899,
+        "latency_sec": 12.04,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_147\",\n      \"scope\": {\n        \"scope_id\": \"scope_140\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_147\",\n      \"scope\": {\n        \"scope_id\": \"scope_140\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.8,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"rejected_eligible_area_claim_rate\",\n        \"value\": 6.86,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_141"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_147",
+        "element": "ad_copy",
+        "reference": "Find a participating Secret Santa poster to start your gift claim.",
+        "proposed_change": "Retain this winning introductory line across active Greater London placements.",
+        "reason": "Adding the opening line to the existing control copy significantly improved confirmed free-gift claims and lowered cost per outcome from USD 8.64 to USD 3.80.",
+        "source_id": "ab-test_41"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm A (ad_21 in scope_140) spent USD 665.35 to generate 77 confirmed outcomes at a cost per outcome of USD 8.64, with a secondary rejected claim rate of 7.27% (passing the <= 8% limit). Arm B (ad_147 in scope_140) spent USD 665.35 to generate 175 confirmed outcomes at a cost per outcome of USD 3.80, with a secondary rejected claim rate of 6.86% (passing the <= 8% limit). Arm B's creative edit successfully improved performance."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_634",
+        "detail": "Ad ad_147 in scope_140 achieved a confirmed rejected claim rate of 6.86%, satisfying the limit of <= 8%."
+      },
+      {
+        "source_id": "secondary-report_633",
+        "detail": "Ad ad_21 in scope_140 achieved a confirmed rejected claim rate of 7.27%, satisfying the limit of <= 8%."
+      },
+      {
+        "source_id": "secondary-report_635",
+        "detail": "Ad ad_23 in scope_141 achieved a confirmed rejected claim rate of 7.23%, satisfying the limit of <= 8%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and ranking criteria, ad_147 in scope_140 is fully qualified with confirmed primary and secondary metrics meeting all limits, yielding a superior cost per outcome of USD 3.80 compared to ad_21 (USD 8.64). Ad_23 in scope_141 is excluded because scope_141 has eligible = 0. The entire request budget of USD 135 is allocated to ad_147 in scope_140 up to its maximum cap, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_41",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.86,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_140\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_141\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":7.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_147\",\"element\":\"ad_copy\",\"reference\":\"Find a participating Secret Santa poster to start your gift claim.\",\"proposed_change\":\"Retain this winning introductory line across active Greater London placements.\",\"reason\":\"Adding the opening line to the existing control copy significantly improved confirmed free-gift claims and lowered cost per outcome from USD 8.64 to USD 3.80.\",\"source_id\":\"ab-test_41\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_41\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm A (ad_21 in scope_140) spent USD 665.35 to generate 77 confirmed outcomes at a cost per outcome of USD 8.64, with a secondary rejected claim rate of 7.27% (passing the <= 8% limit). Arm B (ad_147 in scope_140) spent USD 665.35 to generate 175 confirmed outcomes at a cost per outcome of USD 3.80, with a secondary rejected claim rate of 6.86% (passing the <= 8% limit). Arm B's creative edit successfully improved performance.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_634\",\"detail\":\"Ad ad_147 in scope_140 achieved a confirmed rejected claim rate of 6.86%, satisfying the limit of <= 8%.\"},{\"source_id\":\"secondary-report_633\",\"detail\":\"Ad ad_21 in scope_140 achieved a confirmed rejected claim rate of 7.27%, satisfying the limit of <= 8%.\"},{\"source_id\":\"secondary-report_635\",\"detail\":\"Ad ad_23 in scope_141 achieved a confirmed rejected claim rate of 7.23%, satisfying the limit of <= 8%.\"}]",
+    "rationale": "Following the deterministic budget baseline and ranking criteria, ad_147 in scope_140 is fully qualified with confirmed primary and secondary metrics meeting all limits, yielding a superior cost per outcome of USD 3.80 compared to ad_21 (USD 8.64). Ad_23 in scope_141 is excluded because scope_141 has eligible = 0. The entire request budget of USD 135 is allocated to ad_147 in scope_140 up to its maximum cap, leaving zero unallocated budget."
+  }
+}

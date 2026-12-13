@@ -1,0 +1,225 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "timestamp_utc": "2026-12-13T08:09:37.275459+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded brief cadbury.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_426",
+        "as_of": "2026-12-09"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_24",
+        "ad-limit_25",
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "cadbury",
+        "cadbury.md",
+        "campaign_04",
+        "case_426",
+        "christmas-gifts-delivered-1155160400293009.jpg",
+        "delivery_765",
+        "delivery_766",
+        "delivery_767",
+        "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "outcome-report_1529",
+        "outcome-report_1530",
+        "outcome-report_1531",
+        "outcome-report_1532",
+        "outcome-report_1533",
+        "outcome-report_1534",
+        "scope_297",
+        "scope_298",
+        "secondary-report_834",
+        "secondary-report_835",
+        "secondary-report_836",
+        "secret-santa-jeff-15s-1869056634436699.mp4",
+        "secret-santa-jeff-6s-1654608049659933.mp4",
+        "secret-santa-shushing-santa-10s-4489686971290814.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:09:37.272752+00:00",
+        "case_id": "case_426",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11025,
+        "output_tokens": 1189,
+        "thinking_tokens": 0,
+        "total_tokens": 12214,
+        "estimated_cost_usd": 0.00628,
+        "latency_sec": 3.2,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_297\"\n      },\n      \"allocation_usd\": 58\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_298\"\n      },\n      \"allocation_usd\": 77\n    }\n  ],\n  \"unallocated_budget_usd\": 46,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_297\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.67,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "allocation_usd": 58
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 46,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "disclaimers_or_fine_print",
+        "reference": "00:00-00:01",
+        "proposed_change": "Update the promotional end date in the fine print from 20/12/2020 to 20/12/2026 to reflect the active campaign timeline.",
+        "reason": "The creative currently displays an expired year (2020) in its terms and conditions disclaimer.",
+        "source_id": "ad_23"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_25",
+        "detail": "Ad variant ad_21 in scope_297 has a signed placement clearance capping new rollout spend at USD 58."
+      },
+      {
+        "source_id": "secondary-report_836",
+        "detail": "Ad variant ad_23 in scope_297 exceeded the rejected claim rate limit (10.17% vs <= 8.0% limit), making it disqualified for rollout in that scope."
+      },
+      {
+        "source_id": "secondary-report_835",
+        "detail": "Ad variant ad_23 in scope_298 met all secondary criteria (6.25% vs <= 8.0% limit) and qualified for allocation up to its scope cap of USD 77."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline rules strictly. Ad variant ad_21 in scope_297 is qualified with a confirmed cost per outcome of USD 4.67 and a passing secondary rate of 5.88%, receiving its full ad limit cap of USD 58. Ad variant ad_23 in scope_297 is disqualified because its secondary rejected claim rate of 10.17% exceeded the 8.0% limit. However, ad_23 in scope_298 passed all criteria with a secondary rate of 6.25% and received USD 77 up to its scope cap. The remaining budget of USD 46 is left unallocated as all qualified pairs have reached their respective caps."
+  },
+  "csv_row": {
+    "case_id": "case_426",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "46",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_297\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":10.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"disclaimers_or_fine_print\",\"reference\":\"00:00-00:01\",\"proposed_change\":\"Update the promotional end date in the fine print from 20/12/2020 to 20/12/2026 to reflect the active campaign timeline.\",\"reason\":\"The creative currently displays an expired year (2020) in its terms and conditions disclaimer.\",\"source_id\":\"ad_23\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_25\",\"detail\":\"Ad variant ad_21 in scope_297 has a signed placement clearance capping new rollout spend at USD 58.\"},{\"source_id\":\"secondary-report_836\",\"detail\":\"Ad variant ad_23 in scope_297 exceeded the rejected claim rate limit (10.17% vs <= 8.0% limit), making it disqualified for rollout in that scope.\"},{\"source_id\":\"secondary-report_835\",\"detail\":\"Ad variant ad_23 in scope_298 met all secondary criteria (6.25% vs <= 8.0% limit) and qualified for allocation up to its scope cap of USD 77.\"}]",
+    "rationale": "Allocations follow the deterministic baseline rules strictly. Ad variant ad_21 in scope_297 is qualified with a confirmed cost per outcome of USD 4.67 and a passing secondary rate of 5.88%, receiving its full ad limit cap of USD 58. Ad variant ad_23 in scope_297 is disqualified because its secondary rejected claim rate of 10.17% exceeded the 8.0% limit. However, ad_23 in scope_298 passed all criteria with a secondary rate of 6.25% and received USD 77 up to its scope cap. The remaining budget of USD 46 is left unallocated as all qualified pairs have reached their respective caps."
+  }
+}

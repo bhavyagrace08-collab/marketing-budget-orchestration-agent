@@ -1,0 +1,581 @@
+{
+  "case_id": "case_19",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-07",
+  "timestamp_utc": "2026-12-12T18:42:07.511763+00:00",
+  "final_status": "passed",
+  "attempts_used": 2,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "result_summary": "Loaded brief amazon.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_19",
+        "as_of": "2026-07-07"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=32",
+      "record_ids": [
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "amazon",
+        "amazon.md",
+        "campaign_18",
+        "case_19",
+        "delivery_301",
+        "delivery_302",
+        "delivery_303",
+        "delivery_304",
+        "delivery_305",
+        "delivery_306",
+        "delivery_307",
+        "delivery_308",
+        "delivery_309",
+        "delivery_310",
+        "delivery_311",
+        "delivery_312",
+        "delivery_313",
+        "delivery_314",
+        "delivery_315",
+        "delivery_316",
+        "grocery-feeding-a-household-1075967455322605.mp4",
+        "grocery-fiber-staples-1651592216504856.mp4",
+        "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "outcome-report_601",
+        "outcome-report_602",
+        "outcome-report_603",
+        "outcome-report_604",
+        "outcome-report_605",
+        "outcome-report_606",
+        "outcome-report_607",
+        "outcome-report_608",
+        "outcome-report_609",
+        "outcome-report_610",
+        "outcome-report_611",
+        "outcome-report_612",
+        "outcome-report_613",
+        "outcome-report_614",
+        "outcome-report_615",
+        "outcome-report_616",
+        "outcome-report_617",
+        "outcome-report_618",
+        "outcome-report_619",
+        "outcome-report_620",
+        "outcome-report_621",
+        "outcome-report_622",
+        "outcome-report_623",
+        "outcome-report_624",
+        "outcome-report_625",
+        "outcome-report_626",
+        "outcome-report_627",
+        "outcome-report_628",
+        "outcome-report_629",
+        "outcome-report_630",
+        "outcome-report_631",
+        "outcome-report_632",
+        "scope_28",
+        "scope_43",
+        "scope_72",
+        "scope_74",
+        "secondary-report_336",
+        "secondary-report_337",
+        "secondary-report_338",
+        "secondary-report_340",
+        "secondary-report_341",
+        "secondary-report_342",
+        "secondary-report_343",
+        "secondary-report_344",
+        "secondary-report_345",
+        "secondary-report_346",
+        "secondary-report_347",
+        "secondary-report_349",
+        "secondary-report_350",
+        "secondary-report_351",
+        "secondary-report_352",
+        "secondary-report_353",
+        "video-segment_203",
+        "video-segment_204",
+        "video-segment_205",
+        "video-segment_206",
+        "video-segment_207",
+        "video-segment_208",
+        "video-segment_209",
+        "video-segment_210",
+        "video-segment_211",
+        "video-segment_212",
+        "video-segment_213",
+        "video-segment_214",
+        "video-segment_215",
+        "video-segment_216",
+        "video-segment_217",
+        "video-segment_218",
+        "video-segment_219",
+        "video-segment_220",
+        "video-segment_221",
+        "video-segment_222",
+        "video-segment_223",
+        "video-segment_224",
+        "video-segment_225",
+        "video-segment_226",
+        "video-segment_227",
+        "video-segment_228",
+        "video-segment_229",
+        "video-segment_230",
+        "video-segment_231",
+        "video-segment_232",
+        "video-segment_233",
+        "video-segment_234"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:42:01.123406+00:00",
+        "case_id": "case_19",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 24686,
+        "output_tokens": 3145,
+        "thinking_tokens": 0,
+        "total_tokens": 27831,
+        "estimated_cost_usd": 0.015268,
+        "latency_sec": 6.83,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [
+        "decision_metrics[15]: 'scope' must be {\"scope_id\": \"...\"}.",
+        "decision_metrics[15]: 'primary' missing valid status.",
+        "decision_metrics[15]: 'secondary' missing valid status."
+      ],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_82\",\n      \"scope\": {\n        \"scope_id\": \"scope_74\"\n      },\n      \"allocation_usd\": 81\n    }\n  ],\n  \"unallocated_budget_usd\": 101,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_81\",\n      \"scope\": {\n        \"scope_id\": \"scope_28\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 2.64,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"substitution_rate\",\n        \"value\": 18.52,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"opera"
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:42:07.507688+00:00",
+        "case_id": "case_19",
+        "stage": "agent_attempt_2",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 27918,
+        "output_tokens": 3111,
+        "thinking_tokens": 0,
+        "total_tokens": 31029,
+        "estimated_cost_usd": 0.016153,
+        "latency_sec": 6.38,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_82\",\n      \"scope\": {\n        \"scope_id\": \"scope_74\"\n      },\n      \"allocation_usd\": 81\n    }\n  ],\n  \"unallocated_budget_usd\": 101,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_81\",\n      \"scope\": {\n        \"scope_id\": \"scope_28\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 2.64,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"substitution_rate\",\n        \"value\": 18.52,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"opera"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "allocation_usd": 81
+      }
+    ],
+    "unallocated_budget_usd": 101,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 18.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 18.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_338",
+        "detail": "Substitution rate for delivery_303 (ad_84 in scope_74) is pending with settles_on = 2026-07-08, which is after the as_of date of 2026-07-07."
+      },
+      {
+        "source_id": "secondary-report_347",
+        "detail": "Substitution rate for delivery_311 (ad_84 in scope_28) is pending with settles_on = 2026-07-08, which is after the as_of date of 2026-07-07."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and critical allocation rules, roll-out budget is committed exclusively to qualified pairs where the scope is eligible, ads are non-competitor, and both primary and secondary metrics are confirmed and meeting limits. For Atlanta eligible first-time shoppers (scope_74), ad_82 qualifies with a confirmed cost per outcome of $3.45 and a substitution rate of 4.76% (meeting the <=7% limit), receiving its full ad limit of $81. Ad_83 in scope_74 also qualifies but ranks second. Ad_84 in scope_74 has a pending substitution rate with settles_on date 2026-07-08 (after the as_of cutoff of 2026-07-07), making it pending and ineligible for immediate rollout allocation. Chicago delivery scopes (scope_28, scope_72, scope_43) are either ineligible or restricted per campaign criteria. Consequently, $101 remains unallocated out of the $182 budget."
+  },
+  "csv_row": {
+    "case_id": "case_19",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_74\"},\"allocation_usd\":81}]",
+    "unallocated_budget_usd": "101",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":18.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_43\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":3.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_72\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":18.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_43\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_72\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_83\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_83\",\"scope\":{\"scope_id\":\"scope_43\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":19.05,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_83\",\"scope\":{\"scope_id\":\"scope_72\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":19.05,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_83\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_43\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":3.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_72\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":3.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":7.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_338\",\"detail\":\"Substitution rate for delivery_303 (ad_84 in scope_74) is pending with settles_on = 2026-07-08, which is after the as_of date of 2026-07-07.\"},{\"source_id\":\"secondary-report_347\",\"detail\":\"Substitution rate for delivery_311 (ad_84 in scope_28) is pending with settles_on = 2026-07-08, which is after the as_of date of 2026-07-07.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and critical allocation rules, roll-out budget is committed exclusively to qualified pairs where the scope is eligible, ads are non-competitor, and both primary and secondary metrics are confirmed and meeting limits. For Atlanta eligible first-time shoppers (scope_74), ad_82 qualifies with a confirmed cost per outcome of $3.45 and a substitution rate of 4.76% (meeting the <=7% limit), receiving its full ad limit of $81. Ad_83 in scope_74 also qualifies but ranks second. Ad_84 in scope_74 has a pending substitution rate with settles_on date 2026-07-08 (after the as_of cutoff of 2026-07-07), making it pending and ineligible for immediate rollout allocation. Chicago delivery scopes (scope_28, scope_72, scope_43) are either ineligible or restricted per campaign criteria. Consequently, $101 remains unallocated out of the $182 budget."
+  }
+}

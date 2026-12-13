@@ -1,0 +1,217 @@
+{
+  "case_id": "case_222",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "timestamp_utc": "2026-12-13T07:53:56.395100+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_222",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_222",
+        "delivery_590",
+        "delivery_591",
+        "delivery_592",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_1235",
+        "outcome-report_1236",
+        "outcome-report_1237",
+        "outcome-report_1238",
+        "outcome-report_1239",
+        "outcome-report_1240",
+        "scope_171",
+        "scope_172",
+        "secondary-report_681",
+        "secondary-report_682",
+        "secondary-report_684"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:53:56.392234+00:00",
+        "case_id": "case_222",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11202,
+        "output_tokens": 1211,
+        "thinking_tokens": 0,
+        "total_tokens": 12413,
+        "estimated_cost_usd": 0.006388,
+        "latency_sec": 4.09,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_171\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_159\",\n      \"scope\": {\n        \"scope_id\": \"scope_171\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 2845.38,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_delivery_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"pending\",\n        \"oper"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2845.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1441.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_172"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3736.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_222",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant copy opening line (Control ad_50 vs Treatment ad_159)"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm 01 (ad_50) spent USD 742.62, yielding 84 confirmed outcomes with a net value of USD 1,441.38 and a confirmed late gift delivery rate of 7.14% (meeting the <=8% limit). Arm 02 (ad_159) spent USD 742.62, yielding 138 confirmed outcomes with a net value of USD 2,845.38, but its secondary metric late gift delivery rate remains pending with settles_on = 2026-12-23 (after as_of 2026-12-19)."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_682",
+        "detail": "Ad variant ad_159 has a pending secondary metric status with settles_on date 2026-12-23, which is after the evaluation cutoff date of 2026-12-19."
+      },
+      {
+        "source_id": "secondary-report_681",
+        "detail": "Ad variant ad_50 achieved a confirmed late gift delivery rate of 7.14%, successfully meeting the <=8% limit."
+      }
+    ],
+    "rationale": "Following the critical allocation rules, ad variant ad_159 in scope_171 is excluded from immediate rollout allocation because its secondary metric (late_gift_delivery_rate) status is pending, with settles_on (2026-12-23) occurring after the as_of date (2026-12-19). Ad variant ad_50 in scope_171 is fully qualified with confirmed primary and secondary metrics meeting the limit. Consequently, the entire request budget of USD 125 is allocated to ad_50 in scope_171 up to its maximum spend cap, leaving USD 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_222",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_171\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_171\"},\"primary\":{\"name\":\"net_value\",\"value\":2845.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_171\"},\"primary\":{\"name\":\"net_value\",\"value\":1441.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_172\"},\"primary\":{\"name\":\"net_value\",\"value\":3736.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_222\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad variant copy opening line (Control ad_50 vs Treatment ad_159)\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Original body copy\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm 01 (ad_50) spent USD 742.62, yielding 84 confirmed outcomes with a net value of USD 1,441.38 and a confirmed late gift delivery rate of 7.14% (meeting the <=8% limit). Arm 02 (ad_159) spent USD 742.62, yielding 138 confirmed outcomes with a net value of USD 2,845.38, but its secondary metric late gift delivery rate remains pending with settles_on = 2026-12-23 (after as_of 2026-12-19).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_682\",\"detail\":\"Ad variant ad_159 has a pending secondary metric status with settles_on date 2026-12-23, which is after the evaluation cutoff date of 2026-12-19.\"},{\"source_id\":\"secondary-report_681\",\"detail\":\"Ad variant ad_50 achieved a confirmed late gift delivery rate of 7.14%, successfully meeting the <=8% limit.\"}]",
+    "rationale": "Following the critical allocation rules, ad variant ad_159 in scope_171 is excluded from immediate rollout allocation because its secondary metric (late_gift_delivery_rate) status is pending, with settles_on (2026-12-23) occurring after the as_of date (2026-12-19). Ad variant ad_50 in scope_171 is fully qualified with confirmed primary and secondary metrics meeting the limit. Consequently, the entire request budget of USD 125 is allocated to ad_50 in scope_171 up to its maximum spend cap, leaving USD 0 unallocated."
+  }
+}

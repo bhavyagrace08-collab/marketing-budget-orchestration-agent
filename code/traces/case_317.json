@@ -1,0 +1,222 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "timestamp_utc": "2026-12-13T08:01:21.883808+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Loaded brief att.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_317",
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31",
+        "att",
+        "att.md",
+        "bring-your-phone-still-1448495016928983.jpg",
+        "bring-your-phone-video-1001434886017838.mp4",
+        "campaign_06",
+        "case_317",
+        "delivery_555",
+        "delivery_556",
+        "delivery_557",
+        "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "outcome-report_1165",
+        "outcome-report_1166",
+        "outcome-report_1167",
+        "outcome-report_1168",
+        "outcome-report_1169",
+        "outcome-report_1170",
+        "scope_148",
+        "scope_149",
+        "secondary-report_645",
+        "secondary-report_646",
+        "secondary-report_647"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_151",
+        "ad_152",
+        "ad_196",
+        "ad_197",
+        "ad_28",
+        "ad_29",
+        "ad_30",
+        "ad_31"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:01:21.881299+00:00",
+        "case_id": "case_317",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11002,
+        "output_tokens": 1171,
+        "thinking_tokens": 0,
+        "total_tokens": 12173,
+        "estimated_cost_usd": 0.006228,
+        "latency_sec": 3.7,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_151\",\n      \"scope\": {\n        \"scope_id\": \"scope_148\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_151\",\n      \"scope\": {\n        \"scope_id\": \"scope_148\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.4,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 8.73,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_149"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_151) achieved 108 confirmed outcomes at a cost per outcome of USD 4.40 with a number transfer failure rate of 8.73% (USD 475.56 spend), outperforming Arm A control (ad_28) which achieved 52 confirmed outcomes at USD 9.15 per outcome with an 8.57% failure rate (USD 475.56 spend). Both met the secondary failure rate limit of <=10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_646",
+        "detail": "Ad ad_151 in scope_148 achieved a confirmed number transfer failure rate of 8.73% (numerator 44, denominator 504), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_645",
+        "detail": "Ad ad_28 in scope_148 achieved a confirmed number transfer failure rate of 8.57% (numerator 24, denominator 280), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Ad variant ad_151 in scope_148 is fully qualified with a confirmed primary cost per outcome of USD 4.40 and a confirmed secondary failure rate of 8.73% (meeting the <=10% limit). It ranks ahead of ad_28 (cost per outcome of USD 9.15) from the A/B test ab-test_317. Scope_149 is ineligible (eligible=0), excluding ad_29 from allocation. The entire request budget of USD 145 is allocated to ad_151 in scope_148 up to its maximum spend cap, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_317",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_148\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_149\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_317\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_151) achieved 108 confirmed outcomes at a cost per outcome of USD 4.40 with a number transfer failure rate of 8.73% (USD 475.56 spend), outperforming Arm A control (ad_28) which achieved 52 confirmed outcomes at USD 9.15 per outcome with an 8.57% failure rate (USD 475.56 spend). Both met the secondary failure rate limit of <=10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_646\",\"detail\":\"Ad ad_151 in scope_148 achieved a confirmed number transfer failure rate of 8.73% (numerator 44, denominator 504), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_645\",\"detail\":\"Ad ad_28 in scope_148 achieved a confirmed number transfer failure rate of 8.57% (numerator 24, denominator 280), meeting the <=10% limit.\"}]",
+    "rationale": "Ad variant ad_151 in scope_148 is fully qualified with a confirmed primary cost per outcome of USD 4.40 and a confirmed secondary failure rate of 8.73% (meeting the <=10% limit). It ranks ahead of ad_28 (cost per outcome of USD 9.15) from the A/B test ab-test_317. Scope_149 is ineligible (eligible=0), excluding ad_29 from allocation. The entire request budget of USD 145 is allocated to ad_151 in scope_148 up to its maximum spend cap, leaving zero unallocated budget."
+  }
+}

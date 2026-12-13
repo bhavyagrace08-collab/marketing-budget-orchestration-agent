@@ -1,0 +1,240 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "timestamp_utc": "2026-12-13T07:51:14.536855+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Loaded brief chagee.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_190",
+        "as_of": "2026-07-26"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_190",
+        "chagee",
+        "chagee.md",
+        "delivery_2068",
+        "delivery_2069",
+        "delivery_2070",
+        "delivery_2071",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "mint-series-drinks-preview-1803877917548951.jpg",
+        "outcome-report_4345",
+        "outcome-report_4346",
+        "outcome-report_4347",
+        "outcome-report_4348",
+        "outcome-report_4349",
+        "outcome-report_4350",
+        "outcome-report_4351",
+        "outcome-report_4352",
+        "scope_1158",
+        "scope_1159",
+        "scope_1160",
+        "secondary-report_2122",
+        "secondary-report_2123",
+        "secondary-report_2124",
+        "tiramisu-teas-1-1714832280077078-01.jpg",
+        "tiramisu-teas-1-1714832280077078-02.jpg",
+        "tiramisu-teas-1-1714832280077078-03.jpg",
+        "tiramisu-teas-2-1891550318706123-03.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/8 ads",
+      "ads_with_media_analysis": [
+        "ad_101",
+        "ad_102",
+        "ad_105",
+        "ad_175",
+        "ad_176"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:51:14.533483+00:00",
+        "case_id": "case_190",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8826,
+        "output_tokens": 1352,
+        "thinking_tokens": 0,
+        "total_tokens": 10178,
+        "estimated_cost_usd": 0.006028,
+        "latency_sec": 4.98,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_102\",\n      \"scope\": {\n        \"scope_id\": \"scope_1159\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_1159\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.48,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"paid_pickup_cancellation_rate\",\n        \"value\": 5.56,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1160"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1158"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "Series theme and visual grouping",
+        "reference": "ad_105 (Gong cha Vietnam peer ad featuring 'Mint Series' seasonal collection preview with holiday-themed decorations and crumbled cookie toppings)",
+        "proposed_change": "Introduce a seasonal collection or series title overlay (e.g., 'Tiramisu Series') highlighting flavor pairings with descriptive graphic icons or badges similar to Gong cha's multi-drink seasonal preview.",
+        "reason": "Gong cha Vietnam's peer ad successfully groups seasonal beverage options with clear series branding and toppings, providing a strong structural model to set engagement targets and highlight multiple drink variations effectively.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2068",
+        "detail": "Ad ad_102 ran in scope_1159 with $657.76 spend, yielding 152 confirmed outcomes at a confirmed cost per outcome of $4.33 USD and a secondary paid pickup cancellation rate of 4.35%."
+      },
+      {
+        "source_id": "delivery_2069",
+        "detail": "Ad ad_101 ran in scope_1159 with $657.76 spend, yielding 120 confirmed outcomes at a confirmed cost per outcome of $5.48 USD and a secondary paid pickup cancellation rate of 5.56%."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Scope scope_1159 is eligible with max_spend_usd of 135.0."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and campaign rules, ad_102 in scope_1159 is fully qualified with a confirmed cost per outcome of $4.33 USD (outperforming ad_101 at $5.48 USD in the same eligible scope) and a passing secondary cancellation rate of 4.35% against the 8% limit. The entire budget of $135 is allocated to ad_102 in scope_1159 up to its scope and ad cap. Other scopes (scope_1158 and scope_1160) are ineligible or unavailable. Gong cha Vietnam's peer ad (ad_105) inspires a series-themed creative recommendation to bundle seasonal drink offerings effectively."
+  },
+  "csv_row": {
+    "case_id": "case_190",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1159\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1160\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.05,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1158\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"Series theme and visual grouping\",\"reference\":\"ad_105 (Gong cha Vietnam peer ad featuring 'Mint Series' seasonal collection preview with holiday-themed decorations and crumbled cookie toppings)\",\"proposed_change\":\"Introduce a seasonal collection or series title overlay (e.g., 'Tiramisu Series') highlighting flavor pairings with descriptive graphic icons or badges similar to Gong cha's multi-drink seasonal preview.\",\"reason\":\"Gong cha Vietnam's peer ad successfully groups seasonal beverage options with clear series branding and toppings, providing a strong structural model to set engagement targets and highlight multiple drink variations effectively.\",\"source_id\":\"ad_105\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2068\",\"detail\":\"Ad ad_102 ran in scope_1159 with $657.76 spend, yielding 152 confirmed outcomes at a confirmed cost per outcome of $4.33 USD and a secondary paid pickup cancellation rate of 4.35%.\"},{\"source_id\":\"delivery_2069\",\"detail\":\"Ad ad_101 ran in scope_1159 with $657.76 spend, yielding 120 confirmed outcomes at a confirmed cost per outcome of $5.48 USD and a secondary paid pickup cancellation rate of 5.56%.\"},{\"source_id\":\"scope_1159\",\"detail\":\"Scope scope_1159 is eligible with max_spend_usd of 135.0.\"}]",
+    "rationale": "Following the deterministic baseline and campaign rules, ad_102 in scope_1159 is fully qualified with a confirmed cost per outcome of $4.33 USD (outperforming ad_101 at $5.48 USD in the same eligible scope) and a passing secondary cancellation rate of 4.35% against the 8% limit. The entire budget of $135 is allocated to ad_102 in scope_1159 up to its scope and ad cap. Other scopes (scope_1158 and scope_1160) are ineligible or unavailable. Gong cha Vietnam's peer ad (ad_105) inspires a series-themed creative recommendation to bundle seasonal drink offerings effectively."
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "timestamp_utc": "2026-12-13T08:05:49.144934+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Loaded brief cursor.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_379",
+        "as_of": "2026-10-08"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=6",
+      "record_ids": [
+        "ab-test_379",
+        "ad-limit_857",
+        "ad-limit_859",
+        "ad-limit_861",
+        "ad-limit_862",
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_379",
+        "cursor",
+        "cursor.md",
+        "delivery_2219",
+        "delivery_2220",
+        "delivery_2221",
+        "demo-first-review-1533986461599660.mp4",
+        "media/cursor/demo-first-review-1533986461599660.mp4",
+        "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "outcome-report_4663",
+        "outcome-report_4664",
+        "outcome-report_4665",
+        "outcome-report_4666",
+        "outcome-report_4667",
+        "outcome-report_4668",
+        "outcome-report_5248",
+        "outcome-report_5249",
+        "review-agent-work-faster-1594766782215046.mp4",
+        "scope_1268",
+        "scope_1269",
+        "secondary-report_2248",
+        "secondary-report_2249",
+        "secondary-report_2250",
+        "video-segment_597",
+        "video-segment_598",
+        "video-segment_599",
+        "video-segment_600",
+        "video-segment_601",
+        "video-segment_602"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:05:49.143461+00:00",
+        "case_id": "case_379",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 14267,
+        "output_tokens": 1647,
+        "thinking_tokens": 0,
+        "total_tokens": 15914,
+        "estimated_cost_usd": 0.008398,
+        "latency_sec": 4.23,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_207\",\n      \"scope\": {\n        \"scope_id\": \"scope_1268\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_207\",\n      \"scope\": {\n        \"scope_id\": \"scope_1268\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 11.27,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_exercise_test_failure_rate\",\n        \"value\": 8.7,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_1269"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "cta",
+        "reference": "media/cursor/demo-first-review-1533986461599660.mp4 and CTA button",
+        "proposed_change": "Change CTA from 'Sign Up' to 'Open the starter exercise'",
+        "reason": "ad_207 outperformed ad_206 on cost per outcome ($11.27 vs $15.26) but used the generic 'Sign Up' CTA while ad_206 used 'Open the starter exercise'. Testing alignment of the winning video creative with the specific starter exercise CTA can further improve conversion efficiency.",
+        "source_id": "ab-test_379"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_variant_id (ad_206 vs ad_207)",
+          "media_path",
+          "cta ('Open the starter exercise' vs 'Sign Up')"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_207) achieved 42 confirmed outcomes with $473.16 spend, resulting in a superior cost per outcome of $11.27 and an 8.70% test failure rate (passing the <= 12% secondary limit). Arm 01 (ad_206) achieved 31 confirmed outcomes with $473.16 spend, resulting in a cost per outcome of $15.26 and an 8.96% test failure rate (passing the secondary limit). Both arms met all secondary criteria, but ad_207 is the clear winner on primary performance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_207 with 'Sign Up' CTA",
+          "ad_207 with 'Open the starter exercise' CTA"
+        ],
+        "varied": [
+          "cta"
+        ],
+        "held_fixed": [
+          "creative video (ad_207)",
+          "scope (scope_1268)",
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "decision_rule": "Switch rollout allocation entirely to the variant achieving the lower cost per outcome while maintaining a test failure rate <= 12% after both arms settle.",
+        "estimated_cost_usd": 125,
+        "available_for_test_usd": 330,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_379",
+        "detail": "A/B test comparing ad_206 and ad_207 in scope_1268 confirmed ad_207 delivered 42 outcomes at $11.27 per outcome with an 8.70% failure rate, outperforming ad_206 ($15.26 per outcome)."
+      },
+      {
+        "source_id": "secondary-report_2249",
+        "detail": "ad_207 recorded 36 test failures out of 414 denominator events (8.70%), successfully meeting the <= 12% limit."
+      }
+    ],
+    "rationale": "The completed A/B test (ab-test_379) established ad_207 as the superior performer in scope_1268 with a cost per outcome of $11.27 compared to ad_206's $15.26. Both variants successfully met the secondary failure rate limit of <= 12%. Following the objective of cost_per_outcome and filling the budget from best to worst qualified pairs, the entire request budget of $125 is allocated to ad_207 in scope_1268 up to its ad limit cap. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_379",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_206\",\"scope\":{\"scope_id\":\"scope_1268\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_137\",\"scope\":{\"scope_id\":\"scope_1269\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_207\",\"element\":\"cta\",\"reference\":\"media/cursor/demo-first-review-1533986461599660.mp4 and CTA button\",\"proposed_change\":\"Change CTA from 'Sign Up' to 'Open the starter exercise'\",\"reason\":\"ad_207 outperformed ad_206 on cost per outcome ($11.27 vs $15.26) but used the generic 'Sign Up' CTA while ad_206 used 'Open the starter exercise'. Testing alignment of the winning video creative with the specific starter exercise CTA can further improve conversion efficiency.\",\"source_id\":\"ab-test_379\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_379\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_variant_id (ad_206 vs ad_207)\",\"media_path\",\"cta ('Open the starter exercise' vs 'Sign Up')\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Arm 02 (ad_207) achieved 42 confirmed outcomes with $473.16 spend, resulting in a superior cost per outcome of $11.27 and an 8.70% test failure rate (passing the <= 12% secondary limit). Arm 01 (ad_206) achieved 31 confirmed outcomes with $473.16 spend, resulting in a cost per outcome of $15.26 and an 8.96% test failure rate (passing the secondary limit). Both arms met all secondary criteria, but ad_207 is the clear winner on primary performance.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_207 with 'Sign Up' CTA\",\"ad_207 with 'Open the starter exercise' CTA\"],\"varied\":[\"cta\"],\"held_fixed\":[\"creative video (ad_207)\",\"scope (scope_1268)\",\"audience\",\"placement\",\"offer\",\"destination\"],\"decision_rule\":\"Switch rollout allocation entirely to the variant achieving the lower cost per outcome while maintaining a test failure rate <= 12% after both arms settle.\",\"estimated_cost_usd\":125,\"available_for_test_usd\":330,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_379\",\"detail\":\"A/B test comparing ad_206 and ad_207 in scope_1268 confirmed ad_207 delivered 42 outcomes at $11.27 per outcome with an 8.70% failure rate, outperforming ad_206 ($15.26 per outcome).\"},{\"source_id\":\"secondary-report_2249\",\"detail\":\"ad_207 recorded 36 test failures out of 414 denominator events (8.70%), successfully meeting the <= 12% limit.\"}]",
+    "rationale": "The completed A/B test (ab-test_379) established ad_207 as the superior performer in scope_1268 with a cost per outcome of $11.27 compared to ad_206's $15.26. Both variants successfully met the secondary failure rate limit of <= 12%. Following the objective of cost_per_outcome and filling the budget from best to worst qualified pairs, the entire request budget of $125 is allocated to ad_207 in scope_1268 up to its ad limit cap. No budget remains unallocated."
+  }
+}

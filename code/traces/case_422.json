@@ -1,0 +1,181 @@
+{
+  "case_id": "case_422",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "timestamp_utc": "2026-12-13T08:09:17.334525+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Loaded brief ikea.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_422",
+        "as_of": "2026-01-27"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=5, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_111",
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213",
+        "campaign_01",
+        "case_422",
+        "delivery_1146",
+        "delivery_1147",
+        "free-kit-family-context-1336231831609815.jpg",
+        "ikea",
+        "ikea.md",
+        "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "outcome-report_2389",
+        "outcome-report_2390",
+        "outcome-report_2391",
+        "outcome-report_2392",
+        "outcome-report_2393",
+        "scope_547",
+        "secondary-report_1215",
+        "secondary-report_1216",
+        "wall-anchoring-dresser-1642332730796213.jpg",
+        "wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_01",
+        "ad_02",
+        "ad_03",
+        "ad_04",
+        "ad_05",
+        "ad_143",
+        "ad_144",
+        "ad_212",
+        "ad_213"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:09:17.332182+00:00",
+        "case_id": "case_422",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7411,
+        "output_tokens": 714,
+        "thinking_tokens": 0,
+        "total_tokens": 8125,
+        "estimated_cost_usd": 0.004008,
+        "latency_sec": 2.37,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_547\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_547\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.18,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 9.52,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2393",
+        "detail": "Ad_01 confirmed 20 unique qualifying outcomes after reconciliation."
+      },
+      {
+        "source_id": "outcome-report_2391",
+        "detail": "Ad_05 confirmed 11 unique qualifying outcomes."
+      }
+    ],
+    "rationale": "The request asks to commit the remaining $120 budget for campaign_01 under scope_547, targeting the cost_per_outcome objective while requiring at least 9 confirmed outcomes. Both ad_01 and ad_05 are fully qualified, having confirmed primary metrics and secondary rejection rates meeting the 12% limit (9.52% and 9.88% respectively). Ad_01 ranks best with a lower cost per outcome ($4.18 vs $7.59 for ad_05) and 20 confirmed outcomes (exceeding the 9-outcome threshold). Therefore, the entire $120 budget is allocated to ad_01, reaching its ad limit of $120. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_422",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_547\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2393\",\"detail\":\"Ad_01 confirmed 20 unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"outcome-report_2391\",\"detail\":\"Ad_05 confirmed 11 unique qualifying outcomes.\"}]",
+    "rationale": "The request asks to commit the remaining $120 budget for campaign_01 under scope_547, targeting the cost_per_outcome objective while requiring at least 9 confirmed outcomes. Both ad_01 and ad_05 are fully qualified, having confirmed primary metrics and secondary rejection rates meeting the 12% limit (9.52% and 9.88% respectively). Ad_01 ranks best with a lower cost per outcome ($4.18 vs $7.59 for ad_05) and 20 confirmed outcomes (exceeding the 9-outcome threshold). Therefore, the entire $120 budget is allocated to ad_01, reaching its ad limit of $120. No budget remains unallocated."
+  }
+}

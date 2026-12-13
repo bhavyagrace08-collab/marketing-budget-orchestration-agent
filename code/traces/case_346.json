@@ -1,0 +1,190 @@
+{
+  "case_id": "case_346",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "timestamp_utc": "2026-12-13T08:03:25.138268+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_346",
+        "as_of": "2026-09-25"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_752",
+        "ad-limit_754",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_346",
+        "delivery_1081",
+        "delivery_1082",
+        "delivery_1083",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_2243",
+        "outcome-report_2244",
+        "outcome-report_2245",
+        "outcome-report_2246",
+        "outcome-report_2248",
+        "outcome-report_2249",
+        "scope_504",
+        "scope_505",
+        "secondary-report_1150",
+        "secondary-report_1151",
+        "secondary-report_1152"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:03:25.135569+00:00",
+        "case_id": "case_346",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7768,
+        "output_tokens": 866,
+        "thinking_tokens": 0,
+        "total_tokens": 8634,
+        "estimated_cost_usd": 0.004495,
+        "latency_sec": 2.75,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_92', 'scope_505').",
+        "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list.",
+        "evidence_refs[3]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [],\n  \"unallocated_budget_usd\": 125,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_504\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": -101.44,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 7.14,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_92', 'scope_505').",
+    "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list.",
+    "evidence_refs[3]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [],
+    "unallocated_budget_usd": 125,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": -101.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": -43.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_752",
+        "detail": "Ad ad_92 in scope_504 has a contribution of $17.80 per qualifying order before the $3.00 incentive."
+      },
+      {
+        "source_id": "ad-limit_754",
+        "detail": "Ad ad_93 in scope_504 has a contribution of $27.85 per qualifying order before the $3.00 incentive."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_92 historical performance in scope_504 yielded 207 confirmed outcomes on $899.19 spend (0.2302 outcomes per dollar)."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_93 historical performance in scope_504 yielded 153 confirmed outcomes on $899.19 spend (0.1701 outcomes per dollar)."
+      }
+    ],
+    "rationale": "Both reservation options in scope_504 fail to yield positive net value under the requested parameters. For ad_92, projected whole outcomes for a $125 spend are floor(125 * (207 / 899.19)) = 28 outcomes; net value is 28 * ($17.80 - $3.00) - $125 = -$101.44. For ad_93, projected whole outcomes for a $125 spend are floor(125 * (153 / 899.19)) = 21 outcomes; net value is 21 * ($27.85 - $3.00) - $125 = -$43.79. Because neither reservation offers a positive net value, the instructions require leaving the entire budget unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_346",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_504\"},\"primary\":{\"name\":\"net_value\",\"value\":-101.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"primary\":{\"name\":\"net_value\",\"value\":-43.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_752\",\"detail\":\"Ad ad_92 in scope_504 has a contribution of $17.80 per qualifying order before the $3.00 incentive.\"},{\"source_id\":\"ad-limit_754\",\"detail\":\"Ad ad_93 in scope_504 has a contribution of $27.85 per qualifying order before the $3.00 incentive.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_92 historical performance in scope_504 yielded 207 confirmed outcomes on $899.19 spend (0.2302 outcomes per dollar).\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_93 historical performance in scope_504 yielded 153 confirmed outcomes on $899.19 spend (0.1701 outcomes per dollar).\"}]",
+    "rationale": "Both reservation options in scope_504 fail to yield positive net value under the requested parameters. For ad_92, projected whole outcomes for a $125 spend are floor(125 * (207 / 899.19)) = 28 outcomes; net value is 28 * ($17.80 - $3.00) - $125 = -$101.44. For ad_93, projected whole outcomes for a $125 spend are floor(125 * (153 / 899.19)) = 21 outcomes; net value is 21 * ($27.85 - $3.00) - $125 = -$43.79. Because neither reservation offers a positive net value, the instructions require leaving the entire budget unallocated."
+  }
+}

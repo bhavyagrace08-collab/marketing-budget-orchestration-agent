@@ -1,0 +1,219 @@
+{
+  "case_id": "case_48",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "timestamp_utc": "2026-12-13T05:30:27.212932+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Loaded brief ramp.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_48",
+        "as_of": "2026-01-16"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_48",
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "ai-cost-ownership-2699190287187759.jpg",
+        "ai-spend-visibility-29895819873336825.jpg",
+        "campaign_12",
+        "case_48",
+        "delivery_593",
+        "delivery_594",
+        "delivery_595",
+        "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "outcome-report_1241",
+        "outcome-report_1242",
+        "outcome-report_1243",
+        "outcome-report_1244",
+        "outcome-report_1245",
+        "outcome-report_1246",
+        "ramp",
+        "ramp.md",
+        "scope_173",
+        "scope_174",
+        "secondary-report_685",
+        "secondary-report_686",
+        "secondary-report_687"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:30:27.208413+00:00",
+        "case_id": "case_48",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8894,
+        "output_tokens": 1226,
+        "thinking_tokens": 0,
+        "total_tokens": 10120,
+        "estimated_cost_usd": 0.005733,
+        "latency_sec": 5.8,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_160\",\n      \"scope\": {\n        \"scope_id\": \"scope_173\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_160\",\n      \"scope\": {\n        \"scope_id\": \"scope_173\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.42,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"qualified_demo_no_show_rate\",\n        \"value\": 19.2,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_174"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_48",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line in ad copy added to treatment ad_160 ('See which team owns a charge before your next AI-spend review.') compared to control ad_54 ('Need to know which teams own your AI spend?')."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_160) achieved 100 confirmed attended qualified demos at a cost per outcome of USD 3.42 with a secondary no-show rate of 19.2% (meeting the <=20% limit) on USD 342.36 spend. Arm A (control ad_54) achieved 44 confirmed outcomes at USD 7.78 per outcome with a no-show rate of 18.75% on USD 342.36 spend. The single creative edit in ad_160 successfully improved the cost per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_686",
+        "detail": "Ad ad_160 in scope_173 achieved a confirmed qualified demo no-show rate of 19.2% (numerator 24, denominator 125), meeting the 20% limit."
+      },
+      {
+        "source_id": "outcome-report_1244",
+        "detail": "Ad ad_160 in scope_173 generated 100 confirmed attended qualified token spend demos."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and objective of minimizing cost per outcome, ad_160 in scope_173 is the top-ranked qualified pair with a confirmed cost per outcome of USD 3.42 and a secondary no-show rate of 19.2% (meeting the <=20% limit). The full request budget of USD 130 is allocated to ad_160 in scope_173 up to its limit. Control ad_54 performed worse with a cost of USD 7.78 per outcome, and scope_174 is ineligible for immediate rollout (eligible = 0). There is no unallocated budget remaining."
+  },
+  "csv_row": {
+    "case_id": "case_48",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":19.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_173\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_174\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":19.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_48\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening line in ad copy added to treatment ad_160 ('See which team owns a charge before your next AI-spend review.') compared to control ad_54 ('Need to know which teams own your AI spend?').\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Original body copy\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm B (ad_160) achieved 100 confirmed attended qualified demos at a cost per outcome of USD 3.42 with a secondary no-show rate of 19.2% (meeting the <=20% limit) on USD 342.36 spend. Arm A (control ad_54) achieved 44 confirmed outcomes at USD 7.78 per outcome with a no-show rate of 18.75% on USD 342.36 spend. The single creative edit in ad_160 successfully improved the cost per outcome.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_686\",\"detail\":\"Ad ad_160 in scope_173 achieved a confirmed qualified demo no-show rate of 19.2% (numerator 24, denominator 125), meeting the 20% limit.\"},{\"source_id\":\"outcome-report_1244\",\"detail\":\"Ad ad_160 in scope_173 generated 100 confirmed attended qualified token spend demos.\"}]",
+    "rationale": "Following the deterministic baseline and objective of minimizing cost per outcome, ad_160 in scope_173 is the top-ranked qualified pair with a confirmed cost per outcome of USD 3.42 and a secondary no-show rate of 19.2% (meeting the <=20% limit). The full request budget of USD 130 is allocated to ad_160 in scope_173 up to its limit. Control ad_54 performed worse with a cost of USD 7.78 per outcome, and scope_174 is ineligible for immediate rollout (eligible = 0). There is no unallocated budget remaining."
+  }
+}

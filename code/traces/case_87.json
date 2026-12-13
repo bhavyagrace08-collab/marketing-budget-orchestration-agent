@@ -1,0 +1,181 @@
+{
+  "case_id": "case_87",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "timestamp_utc": "2026-12-13T07:44:12.347270+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_87",
+        "as_of": "2026-06-02"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_77",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_87",
+        "delivery_861",
+        "delivery_862",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_1735",
+        "outcome-report_1736",
+        "outcome-report_1737",
+        "outcome-report_1738",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_360",
+        "secondary-report_930",
+        "secondary-report_931",
+        "starbucks",
+        "starbucks.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:44:12.345883+00:00",
+        "case_id": "case_87",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9203,
+        "output_tokens": 791,
+        "thinking_tokens": 0,
+        "total_tokens": 9994,
+        "estimated_cost_usd": 0.004738,
+        "latency_sec": 2.61,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_360\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 65,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_360\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.99,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"seven_day_uninstall_rate\",\n        \"value\": 7.84,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n       "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1737",
+        "detail": "Ad_12 achieved 13 confirmed first fulfilled attributed app orders under scope_360 with a confirmed cost per outcome of $5.99."
+      },
+      {
+        "source_id": "secondary-report_931",
+        "detail": "Ad_12 met the secondary limit with a seven-day uninstall rate of 7.84% (numerator 8, denominator 102)."
+      },
+      {
+        "source_id": "outcome-report_1738",
+        "detail": "Ad_13 has pending outcomes as its attribution and fulfillment cohort window settles on 2026-06-05, past the as_of date."
+      }
+    ],
+    "rationale": "Ad_12 in scope_360 is fully qualified, having confirmed primary and secondary metrics meeting all criteria with 13 confirmed outcomes (satisfying the requirement of at least 11 confirmed outcomes). It is allocated its full ad limit cap of $65. Ad_13 is excluded from immediate rollout allocation because its primary outcome status is pending (settles_on 2026-06-05, which is after as_of 2026-06-02). Consequently, out of the requested $130 budget, $65 is allocated to ad_12 and the remaining $65 is placed into unallocated_budget_usd."
+  },
+  "csv_row": {
+    "case_id": "case_87",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_360\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1737\",\"detail\":\"Ad_12 achieved 13 confirmed first fulfilled attributed app orders under scope_360 with a confirmed cost per outcome of $5.99.\"},{\"source_id\":\"secondary-report_931\",\"detail\":\"Ad_12 met the secondary limit with a seven-day uninstall rate of 7.84% (numerator 8, denominator 102).\"},{\"source_id\":\"outcome-report_1738\",\"detail\":\"Ad_13 has pending outcomes as its attribution and fulfillment cohort window settles on 2026-06-05, past the as_of date.\"}]",
+    "rationale": "Ad_12 in scope_360 is fully qualified, having confirmed primary and secondary metrics meeting all criteria with 13 confirmed outcomes (satisfying the requirement of at least 11 confirmed outcomes). It is allocated its full ad limit cap of $65. Ad_13 is excluded from immediate rollout allocation because its primary outcome status is pending (settles_on 2026-06-05, which is after as_of 2026-06-02). Consequently, out of the requested $130 budget, $65 is allocated to ad_12 and the remaining $65 is placed into unallocated_budget_usd."
+  }
+}

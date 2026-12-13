@@ -1,0 +1,229 @@
+{
+  "case_id": "case_240",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "timestamp_utc": "2026-12-13T07:55:31.625014+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Loaded brief cursor.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=9, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_240",
+        "cursor",
+        "cursor.md",
+        "delivery_2103",
+        "delivery_2104",
+        "delivery_2105",
+        "delivery_2106",
+        "demo-first-review-1533986461599660.mp4",
+        "media/cursor/demo-first-review-1533986461599660.mp4",
+        "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "outcome-report_4417",
+        "outcome-report_4418",
+        "outcome-report_4419",
+        "outcome-report_4420",
+        "outcome-report_4421",
+        "outcome-report_4422",
+        "outcome-report_4423",
+        "outcome-report_4424",
+        "outcome-report_4425",
+        "review-agent-work-faster-1594766782215046.mp4",
+        "scope_1183",
+        "scope_1184",
+        "scope_1185",
+        "secondary-report_2152",
+        "secondary-report_2153",
+        "secondary-report_2154"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:55:31.622366+00:00",
+        "case_id": "case_240",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 12208,
+        "output_tokens": 1112,
+        "thinking_tokens": 0,
+        "total_tokens": 13320,
+        "estimated_cost_usd": 0.006442,
+        "latency_sec": 3.58,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_1184\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_1183\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"first_exercise_test_failure_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"unava"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1183"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1185"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2103",
+        "detail": "Ad_135 in scope_1184 achieved a confirmed cost per outcome of $5.60 and a passing secondary failure rate of 10.0%."
+      },
+      {
+        "source_id": "delivery_2104",
+        "detail": "Ad_136 in scope_1184 achieved a confirmed cost per outcome of $7.09 and a passing secondary failure rate of 9.8%."
+      },
+      {
+        "source_id": "delivery_2106",
+        "detail": "Ad_135 in scope_1183 has unavailable outcome metrics and was excluded due to scope eligibility."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and campaign rules, scope_1184 is eligible and has confirmed performance data for both ad variants. Ad_135 ranks first with a lower cost per outcome ($5.60 vs. $7.09 for ad_136) while meeting the secondary test failure rate limit (<12%). The full budget of $125 is therefore allocated to ad_135 in scope_1184 up to its ad limit cap. Other scopes (scope_1183 and scope_1185) are ineligible for rollout in this case."
+  },
+  "csv_row": {
+    "case_id": "case_240",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1184\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1183\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1184\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1184\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1185\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.24,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2103\",\"detail\":\"Ad_135 in scope_1184 achieved a confirmed cost per outcome of $5.60 and a passing secondary failure rate of 10.0%.\"},{\"source_id\":\"delivery_2104\",\"detail\":\"Ad_136 in scope_1184 achieved a confirmed cost per outcome of $7.09 and a passing secondary failure rate of 9.8%.\"},{\"source_id\":\"delivery_2106\",\"detail\":\"Ad_135 in scope_1183 has unavailable outcome metrics and was excluded due to scope eligibility.\"}]",
+    "rationale": "Following the deterministic baseline and campaign rules, scope_1184 is eligible and has confirmed performance data for both ad variants. Ad_135 ranks first with a lower cost per outcome ($5.60 vs. $7.09 for ad_136) while meeting the secondary test failure rate limit (<12%). The full budget of $125 is therefore allocated to ad_135 in scope_1184 up to its ad limit cap. Other scopes (scope_1183 and scope_1185) are ineligible for rollout in this case."
+  }
+}

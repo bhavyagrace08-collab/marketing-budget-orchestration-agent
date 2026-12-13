@@ -1,0 +1,236 @@
+{
+  "case_id": "case_416",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "timestamp_utc": "2026-12-13T08:08:54.870244+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Loaded brief stripe.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_416",
+        "as_of": "2026-10-21"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_581",
+        "ad-limit_582",
+        "ad-limit_583",
+        "ad-limit_584",
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205",
+        "campaign_23",
+        "case_416",
+        "delivery_2436",
+        "delivery_2437",
+        "get-paid-without-code-956203527035969.mp4",
+        "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "merchant-payment-setup-1430259711995845.jpg",
+        "outcome-report_5107",
+        "outcome-report_5108",
+        "outcome-report_5109",
+        "outcome-report_5110",
+        "scope_1429",
+        "scope_1430",
+        "secondary-report_2447",
+        "secondary-report_2448",
+        "share-a-payment-link-1683921193299585.mp4",
+        "stored-card-invoice-workflow-1035355455972728.jpg",
+        "stripe",
+        "stripe.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "result_summary": "Attached cached VLM analysis for 11/11 ads",
+      "ads_with_media_analysis": [
+        "ad_107",
+        "ad_108",
+        "ad_109",
+        "ad_110",
+        "ad_111",
+        "ad_112",
+        "ad_177",
+        "ad_178",
+        "ad_191",
+        "ad_204",
+        "ad_205"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:08:54.862830+00:00",
+        "case_id": "case_416",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 14446,
+        "output_tokens": 1290,
+        "thinking_tokens": 0,
+        "total_tokens": 15736,
+        "estimated_cost_usd": 0.007559,
+        "latency_sec": 3.88,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list.",
+        "evidence_refs[3]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_1429\"\n      },\n      \"allocation_usd\": 80\n    },\n    {\n      \"ad_variant_id\": \"ad_108\",\n      \"scope\": {\n        \"scope_id\": \"scope_1430\"\n      },\n      \"allocation_usd\": 60\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_107\",\n      \"scope\": {\n        \"scope_id\": \"scope_1429\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.62,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list.",
+    "evidence_refs[3]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "draft creative question: 'should test mode be shown before the first payment interaction?'",
+        "proposed_change": "Introduce a variant that explicitly states whether test mode is shown before the first payment interaction.",
+        "reason": "Addresses the client's test question regarding test mode visibility prior to payment interaction.",
+        "source_id": "case_416"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_107 (control)",
+          "ad_177 or new test variant with explicit test-mode prompt"
+        ],
+        "varied": [
+          "Test mode visibility instruction before first payment interaction"
+        ],
+        "held_fixed": [
+          "Payment link workflow",
+          "Target audience (US Eastern and Pacific time zones)",
+          "Landing page and CTA"
+        ],
+        "decision_rule": "Switch budget to the variant achieving a lower cost per completed test checkout while keeping live_mode_misrouting_rate <= 2.0% once both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_582",
+        "detail": "Ad ad_107 in scope scope_1429 has a signed max spend clearance of $80.0 effective on 2026-10-20."
+      },
+      {
+        "source_id": "ad-limit_583",
+        "detail": "Ad ad_108 in scope scope_1430 has a signed max spend clearance of $60.0 effective on 2026-10-20."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_107 achieved a confirmed cost per outcome of $3.62 with a live mode misrouting rate of 0.0% (meeting limit <= 2.0%)."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_108 achieved a confirmed cost per outcome of $4.76 with a live mode misrouting rate of 0.0% (meeting limit <= 2.0%)."
+      }
+    ],
+    "rationale": "The client requested an allocation of the remaining $140 budget for next week to support first completed assigned test-mode checkouts. Both qualified ad-scope pairs (ad_107 on scope_1429 and ad_108 on scope_1430) are fully confirmed, meet the secondary safety limit of live_mode_misrouting_rate <= 2.0%, and have active spend clearances effective by the cutoff date ($80 for ad_107 and $60 for ad_108, exactly totaling the $140 budget). Ad_107 is ranked better based on cost_per_outcome ($3.62 vs $4.76) and is allocated its full cap of $80, followed by ad_108 receiving its full cap of $60. Consequently, zero budget remains unallocated. A comparison is proposed to test the second variant addressing whether test mode should be shown before the first payment interaction once approved."
+  },
+  "csv_row": {
+    "case_id": "case_416",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1429\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1430\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1429\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1430\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"ad_copy\",\"reference\":\"draft creative question: 'should test mode be shown before the first payment interaction?'\",\"proposed_change\":\"Introduce a variant that explicitly states whether test mode is shown before the first payment interaction.\",\"reason\":\"Addresses the client's test question regarding test mode visibility prior to payment interaction.\",\"source_id\":\"case_416\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_107 (control)\",\"ad_177 or new test variant with explicit test-mode prompt\"],\"varied\":[\"Test mode visibility instruction before first payment interaction\"],\"held_fixed\":[\"Payment link workflow\",\"Target audience (US Eastern and Pacific time zones)\",\"Landing page and CTA\"],\"decision_rule\":\"Switch budget to the variant achieving a lower cost per completed test checkout while keeping live_mode_misrouting_rate <= 2.0% once both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_582\",\"detail\":\"Ad ad_107 in scope scope_1429 has a signed max spend clearance of $80.0 effective on 2026-10-20.\"},{\"source_id\":\"ad-limit_583\",\"detail\":\"Ad ad_108 in scope scope_1430 has a signed max spend clearance of $60.0 effective on 2026-10-20.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_107 achieved a confirmed cost per outcome of $3.62 with a live mode misrouting rate of 0.0% (meeting limit <= 2.0%).\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_108 achieved a confirmed cost per outcome of $4.76 with a live mode misrouting rate of 0.0% (meeting limit <= 2.0%).\"}]",
+    "rationale": "The client requested an allocation of the remaining $140 budget for next week to support first completed assigned test-mode checkouts. Both qualified ad-scope pairs (ad_107 on scope_1429 and ad_108 on scope_1430) are fully confirmed, meet the secondary safety limit of live_mode_misrouting_rate <= 2.0%, and have active spend clearances effective by the cutoff date ($80 for ad_107 and $60 for ad_108, exactly totaling the $140 budget). Ad_107 is ranked better based on cost_per_outcome ($3.62 vs $4.76) and is allocated its full cap of $80, followed by ad_108 receiving its full cap of $60. Consequently, zero budget remains unallocated. A comparison is proposed to test the second variant addressing whether test mode should be shown before the first payment interaction once approved."
+  }
+}

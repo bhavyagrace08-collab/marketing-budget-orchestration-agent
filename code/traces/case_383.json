@@ -1,0 +1,216 @@
+{
+  "case_id": "case_383",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "timestamp_utc": "2026-12-13T08:06:03.641563+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Loaded brief flipkart.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_383",
+        "as_of": "2026-11-17"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_557",
+        "ad-limit_558",
+        "ad-limit_559",
+        "ad-limit_560",
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "apparel-first-order-2747340085716616.jpg",
+        "campaign_19",
+        "case_383",
+        "delivery_2422",
+        "delivery_2423",
+        "first-order-offer-953573607005202.jpg",
+        "flipkart",
+        "flipkart.md",
+        "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "media/meesho/first-order-offer-953573607005202.jpg",
+        "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "outcome-report_5079",
+        "outcome-report_5080",
+        "outcome-report_5081",
+        "outcome-report_5082",
+        "pet-accessory-first-order-4829636330599991.jpg",
+        "returning-shopper-offer-1452758810354364.jpg",
+        "scope_1417",
+        "scope_1418",
+        "secondary-report_2433",
+        "secondary-report_2434"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Attached cached VLM analysis for 13/13 ads",
+      "ads_with_media_analysis": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:06:03.639482+00:00",
+        "case_id": "case_383",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8860,
+        "output_tokens": 916,
+        "thinking_tokens": 0,
+        "total_tokens": 9776,
+        "estimated_cost_usd": 0.004948,
+        "latency_sec": 2.57,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_1417\"\n      },\n      \"allocation_usd\": 70\n    },\n    {\n      \"ad_variant_id\": \"ad_86\",\n      \"scope\": {\n        \"scope_id\": \"scope_1418\"\n      },\n      \"allocation_usd\": 50\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_1417\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 2.12,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_85",
+          "ad_86"
+        ],
+        "varied": [
+          "PIN-code eligibility emphasis and creative copy"
+        ],
+        "held_fixed": [
+          "campaign offer",
+          "placement"
+        ],
+        "decision_rule": "Switch budget allocation based on lower confirmed cost per first paid delivered eligible app order while maintaining delivery failure rate under 10%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2433",
+        "detail": "Ad ad_85 in scope scope_1417 achieved a confirmed first order delivery failure rate of 7.97%, meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_2434",
+        "detail": "Ad ad_86 in scope scope_1418 achieved a confirmed first order delivery failure rate of 7.79%, meeting the <= 10% limit."
+      }
+    ],
+    "rationale": "Both ad_85 (scope_1417) and ad_86 (scope_1418) are fully qualified with confirmed primary and secondary metrics meeting the required limits. Following the cost_per_outcome ranking, ad_85 is allocated its maximum available cap of $70 (per the 2026-11-16 ad limit), and ad_86 is allocated its maximum cap of $50, exactly exhausting the remaining client budget of $120. No budget remains unallocated. A future comparison test is proposed to evaluate creative variations regarding PIN-code eligibility once approvals clear."
+  },
+  "csv_row": {
+    "case_id": "case_383",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1417\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1418\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1417\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1418\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.79,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_85\",\"ad_86\"],\"varied\":[\"PIN-code eligibility emphasis and creative copy\"],\"held_fixed\":[\"campaign offer\",\"placement\"],\"decision_rule\":\"Switch budget allocation based on lower confirmed cost per first paid delivered eligible app order while maintaining delivery failure rate under 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2433\",\"detail\":\"Ad ad_85 in scope scope_1417 achieved a confirmed first order delivery failure rate of 7.97%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_2434\",\"detail\":\"Ad ad_86 in scope scope_1418 achieved a confirmed first order delivery failure rate of 7.79%, meeting the <= 10% limit.\"}]",
+    "rationale": "Both ad_85 (scope_1417) and ad_86 (scope_1418) are fully qualified with confirmed primary and secondary metrics meeting the required limits. Following the cost_per_outcome ranking, ad_85 is allocated its maximum available cap of $70 (per the 2026-11-16 ad limit), and ad_86 is allocated its maximum cap of $50, exactly exhausting the remaining client budget of $120. No budget remains unallocated. A future comparison test is proposed to evaluate creative variations regarding PIN-code eligibility once approvals clear."
+  }
+}

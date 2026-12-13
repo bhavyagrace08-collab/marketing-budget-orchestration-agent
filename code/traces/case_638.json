@@ -1,0 +1,232 @@
+{
+  "case_id": "case_638",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp_utc": "2026-12-13T08:26:04.589791+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Loaded brief amul.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_638",
+        "as_of": "2026-05-22"
+      },
+      "result_summary": "scopes=2, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_638",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "amul",
+        "amul.md",
+        "campaign_16",
+        "case_638",
+        "delivery_2468",
+        "delivery_2469",
+        "delivery_2470",
+        "delivery_2471",
+        "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "nashik-scooping-parlour-1931441694681199.jpg",
+        "outcome-report_5171",
+        "outcome-report_5172",
+        "outcome-report_5173",
+        "outcome-report_5174",
+        "outcome-report_5175",
+        "outcome-report_5176",
+        "outcome-report_5177",
+        "outcome-report_5178",
+        "parbhani-parlour-1705825387657865.jpg",
+        "scope_1453",
+        "scope_1454",
+        "secondary-report_2479",
+        "secondary-report_2480",
+        "secondary-report_2481",
+        "secondary-report_2482"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:26:04.587342+00:00",
+        "case_id": "case_638",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9820,
+        "output_tokens": 1397,
+        "thinking_tokens": 0,
+        "total_tokens": 11217,
+        "estimated_cost_usd": 0.006438,
+        "latency_sec": 3.8,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_188\",\n      \"scope\": {\n        \"scope_id\": \"scope_1453\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_188\",\n      \"scope\": {\n        \"scope_id\": \"scope_1453\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.28,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_campaign_code_rate\",\n        \"value\": 8.41,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1454"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_188",
+        "element": "media_path",
+        "reference": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "proposed_change": "Display only the top 76% of the image to crop out the incorrect Sambhajinagar address.",
+        "reason": "The creative currently shows an address for Waluj Mahanagar, Sambhajinagar, whereas the campaign targets Panchvati, Nashik. Cropping the bottom 24% eliminates the wrong store address while keeping copy and CTA unchanged.",
+        "source_id": "secondary-report_2480"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_638",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Marathi"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm A (ad_71, English copy) spent USD 115.62, achieved 16 confirmed outcomes at USD 7.23 per outcome, with an invalid campaign code rate of 9.17% (10/109), meeting the <=10% limit. Arm B (ad_188, Marathi copy) spent USD 115.62, achieved 27 confirmed outcomes at USD 4.28 per outcome, with an invalid campaign code rate of 8.41% (9/107), meeting the <=10% limit. Arm B significantly outperformed Arm A in cost per outcome."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2480",
+        "detail": "ad_188 achieved 8.41% invalid campaign code rate, meeting the limit of <=10%."
+      },
+      {
+        "source_id": "secondary-report_2479",
+        "detail": "ad_71 achieved 9.17% invalid campaign code rate, meeting the limit of <=10%."
+      }
+    ],
+    "rationale": "Ad variant ad_188 in scope scope_1453 (Nashik) is qualified with a confirmed cost per outcome of USD 4.28 and an invalid campaign code rate of 8.41% (meeting the <=10% limit). Ad variant ad_71 is also qualified but has a higher cost per outcome of USD 7.23. Following the objective of cost_per_outcome and filling from best to worst, ad_188 is allocated the full request budget of USD 150 up to its cap. Scope scope_1454 is ineligible (eligible = 0). Creative review notes that while ad_188 uses the correct confirmed Panchvati copy, its creative image displays an incorrect Sambhajinagar address; applying the approved placement crop (displaying only the top 76% of the image) resolves this before rollout."
+  },
+  "csv_row": {
+    "case_id": "case_638",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1453\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1453\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1453\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1454\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_188\",\"element\":\"media_path\",\"reference\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"proposed_change\":\"Display only the top 76% of the image to crop out the incorrect Sambhajinagar address.\",\"reason\":\"The creative currently shows an address for Waluj Mahanagar, Sambhajinagar, whereas the campaign targets Panchvati, Nashik. Cropping the bottom 24% eliminates the wrong store address while keeping copy and CTA unchanged.\",\"source_id\":\"secondary-report_2480\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_638\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Primary ad copy language from English to Marathi\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Destination\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm A (ad_71, English copy) spent USD 115.62, achieved 16 confirmed outcomes at USD 7.23 per outcome, with an invalid campaign code rate of 9.17% (10/109), meeting the <=10% limit. Arm B (ad_188, Marathi copy) spent USD 115.62, achieved 27 confirmed outcomes at USD 4.28 per outcome, with an invalid campaign code rate of 8.41% (9/107), meeting the <=10% limit. Arm B significantly outperformed Arm A in cost per outcome.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2480\",\"detail\":\"ad_188 achieved 8.41% invalid campaign code rate, meeting the limit of <=10%.\"},{\"source_id\":\"secondary-report_2479\",\"detail\":\"ad_71 achieved 9.17% invalid campaign code rate, meeting the limit of <=10%.\"}]",
+    "rationale": "Ad variant ad_188 in scope scope_1453 (Nashik) is qualified with a confirmed cost per outcome of USD 4.28 and an invalid campaign code rate of 8.41% (meeting the <=10% limit). Ad variant ad_71 is also qualified but has a higher cost per outcome of USD 7.23. Following the objective of cost_per_outcome and filling from best to worst, ad_188 is allocated the full request budget of USD 150 up to its cap. Scope scope_1454 is ineligible (eligible = 0). Creative review notes that while ad_188 uses the correct confirmed Panchvati copy, its creative image displays an incorrect Sambhajinagar address; applying the approved placement crop (displaying only the top 76% of the image) resolves this before rollout."
+  }
+}

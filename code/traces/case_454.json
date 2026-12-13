@@ -1,0 +1,264 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "timestamp_utc": "2026-12-13T08:12:01.172310+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Loaded brief apple.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=4, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_454",
+        "ad-limit_905",
+        "ad-limit_907",
+        "ad-limit_909",
+        "ad-limit_910",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "android-trade-in-1059952120380116.jpg",
+        "apple",
+        "apple.md",
+        "campaign_08",
+        "case_454",
+        "delivery_2262",
+        "delivery_2263",
+        "delivery_2264",
+        "iphone-trade-in-1446205074020714.jpg",
+        "media/apple/android-trade-in-1059952120380116.jpg",
+        "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "outcome-report_4752",
+        "outcome-report_4753",
+        "outcome-report_4754",
+        "outcome-report_4755",
+        "outcome-report_4756",
+        "outcome-report_4757",
+        "outcome-report_5264",
+        "outcome-report_5265",
+        "scope_1299",
+        "scope_1300",
+        "secondary-report_2287",
+        "secondary-report_2288",
+        "secondary-report_2289"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:12:01.169818+00:00",
+        "case_id": "case_454",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9930,
+        "output_tokens": 1632,
+        "thinking_tokens": 0,
+        "total_tokens": 11562,
+        "estimated_cost_usd": 0.007059,
+        "latency_sec": 4.53,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_215\",\n      \"scope\": {\n        \"scope_id\": \"scope_1299\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_214\",\n      \"scope\": {\n        \"scope_id\": \"scope_1299\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.51,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_estimate_rate\",\n        \"value\": 4.76,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_1300"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_215",
+        "element": "media_path",
+        "reference": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "proposed_change": "Incorporate explicit branding copy and product header text to clarify the trade-in offer directly on the silver device asset.",
+        "reason": "The media analysis notes that ad_215 lacks product naming and branding copy on the image itself, relying entirely on ad copy.",
+        "source_id": "ad_215"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant (ad_215 featuring a light silver device hero vs ad_214 featuring a dark device hero)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_215) achieved 100 confirmed outcomes with a spend of USD 703.52, yielding a superior cost per outcome of USD 7.04 and an invalid estimate rate of 5.97% (meeting the <=8% limit). Arm 02 (ad_214) achieved 74 confirmed outcomes with a spend of USD 703.52, yielding a cost per outcome of USD 9.51 and an invalid estimate rate of 4.76% (meeting the <=8% limit)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Rollout-ready creative ad_215 with standard copy",
+          "Rollout-ready creative ad_215 with value-enhanced callout copy"
+        ],
+        "varied": [
+          "Ad copy text variation"
+        ],
+        "held_fixed": [
+          "Scope scope_1299",
+          "ad_215 asset media/apple/iphone-trade-in-1446205074020714.jpg",
+          "audience",
+          "placement",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Switch rollout allocation to the variant achieving a lower cost per outcome while maintaining an invalid estimate rate <= 8% after both arms accumulate sufficient spend and settle.",
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 390,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_454",
+        "detail": "Arm 01 using ad_215 delivered 100 confirmed outcomes at USD 7.04 per outcome, whereas arm 02 using ad_214 delivered 74 confirmed outcomes at USD 9.51 per outcome."
+      },
+      {
+        "source_id": "ad-limit_910",
+        "detail": "Ad_215 is cleared under ad-limit_910 with a maximum spend cap of USD 155 for scope_1299."
+      },
+      {
+        "source_id": "outcome-report_5265",
+        "detail": "Confirmed 100 outcomes for delivery_2263 associated with ad_215."
+      }
+    ],
+    "rationale": "Following deterministic budget baseline rules and campaign performance, ad_215 in scope_1299 is the top-ranked qualified pair with a superior cost per outcome of USD 7.04 and a compliant invalid estimate rate of 5.97% (passing the <= 8% limit). Ad_214 performed worse with a USD 9.51 cost per outcome. Scope_1300 is ineligible (eligible = 0). Therefore, the full request budget of USD 155 is allocated entirely to ad_215 in scope_1299, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_454",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1299\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1299\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1299\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_40\",\"scope\":{\"scope_id\":\"scope_1300\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_215\",\"element\":\"media_path\",\"reference\":\"media/apple/iphone-trade-in-1446205074020714.jpg\",\"proposed_change\":\"Incorporate explicit branding copy and product header text to clarify the trade-in offer directly on the silver device asset.\",\"reason\":\"The media analysis notes that ad_215 lacks product naming and branding copy on the image itself, relying entirely on ad copy.\",\"source_id\":\"ad_215\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_454\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad variant (ad_215 featuring a light silver device hero vs ad_214 featuring a dark device hero)\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Arm 01 (ad_215) achieved 100 confirmed outcomes with a spend of USD 703.52, yielding a superior cost per outcome of USD 7.04 and an invalid estimate rate of 5.97% (meeting the <=8% limit). Arm 02 (ad_214) achieved 74 confirmed outcomes with a spend of USD 703.52, yielding a cost per outcome of USD 9.51 and an invalid estimate rate of 4.76% (meeting the <=8% limit).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Rollout-ready creative ad_215 with standard copy\",\"Rollout-ready creative ad_215 with value-enhanced callout copy\"],\"varied\":[\"Ad copy text variation\"],\"held_fixed\":[\"Scope scope_1299\",\"ad_215 asset media/apple/iphone-trade-in-1446205074020714.jpg\",\"audience\",\"placement\",\"destination\",\"CTA\"],\"decision_rule\":\"Switch rollout allocation to the variant achieving a lower cost per outcome while maintaining an invalid estimate rate <= 8% after both arms accumulate sufficient spend and settle.\",\"estimated_cost_usd\":150,\"available_for_test_usd\":390,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_454\",\"detail\":\"Arm 01 using ad_215 delivered 100 confirmed outcomes at USD 7.04 per outcome, whereas arm 02 using ad_214 delivered 74 confirmed outcomes at USD 9.51 per outcome.\"},{\"source_id\":\"ad-limit_910\",\"detail\":\"Ad_215 is cleared under ad-limit_910 with a maximum spend cap of USD 155 for scope_1299.\"},{\"source_id\":\"outcome-report_5265\",\"detail\":\"Confirmed 100 outcomes for delivery_2263 associated with ad_215.\"}]",
+    "rationale": "Following deterministic budget baseline rules and campaign performance, ad_215 in scope_1299 is the top-ranked qualified pair with a superior cost per outcome of USD 7.04 and a compliant invalid estimate rate of 5.97% (passing the <= 8% limit). Ad_214 performed worse with a USD 9.51 cost per outcome. Scope_1300 is ineligible (eligible = 0). Therefore, the full request budget of USD 155 is allocated entirely to ad_215 in scope_1299, leaving zero unallocated budget."
+  }
+}

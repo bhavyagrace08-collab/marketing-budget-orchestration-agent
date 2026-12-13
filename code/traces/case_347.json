@@ -1,0 +1,222 @@
+{
+  "case_id": "case_347",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "timestamp_utc": "2026-12-13T08:03:30.607967+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Loaded brief apple.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_347",
+        "as_of": "2026-11-07"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_347",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "android-trade-in-1059952120380116.jpg",
+        "apple",
+        "apple.md",
+        "campaign_08",
+        "case_347",
+        "delivery_570",
+        "delivery_571",
+        "delivery_572",
+        "iphone-trade-in-1446205074020714.jpg",
+        "media/apple/android-trade-in-1059952120380116.jpg",
+        "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "outcome-report_1195",
+        "outcome-report_1196",
+        "outcome-report_1197",
+        "outcome-report_1198",
+        "outcome-report_1199",
+        "outcome-report_1200",
+        "scope_158",
+        "scope_159",
+        "secondary-report_661",
+        "secondary-report_662",
+        "secondary-report_663"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:03:30.605382+00:00",
+        "case_id": "case_347",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8926,
+        "output_tokens": 1145,
+        "thinking_tokens": 0,
+        "total_tokens": 10071,
+        "estimated_cost_usd": 0.00554,
+        "latency_sec": 3.45,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_155\",\n      \"scope\": {\n        \"scope_id\": \"scope_158\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_155\",\n      \"scope\": {\n        \"scope_id\": \"scope_158\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.17,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_estimate_rate\",\n        \"value\": 6.8,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_347",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line",
+          "call to action button"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_155) outperformed Arm 01 (ad_37) in California with total spend USD 475.92 each. Arm 02 generated 150 confirmed outcomes at a cost of USD 3.17 per outcome and an invalid estimate rate of 6.8% (passing the <= 8% limit). Arm 01 generated 66 confirmed outcomes at a cost of USD 7.21 per outcome and an invalid estimate rate of 7.02% (passing the <= 8% limit). Both met secondary limits."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_347",
+        "detail": "Arm 02 (ad_155) achieved a lower cost per outcome (USD 3.17) compared to Arm 01 (ad_37) at USD 7.21 in scope_158."
+      },
+      {
+        "source_id": "scope_158",
+        "detail": "Scope_158 has maximum spend USD 155.0 and is eligible for rollout."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and objective of cost_per_outcome, ad_155 in scope_158 is ranked best among qualified pairs with a cost per outcome of USD 3.17 and meeting the secondary limit of 6.8% invalid estimate rate. The full remaining budget of USD 155 is allocated to ad_155 in scope_158, matching its maximum scope spend cap. Other pairs either had higher costs per outcome (ad_37) or were ineligible (scope_159). Unallocated budget is USD 0 as the entire request budget has been successfully allocated."
+  },
+  "csv_row": {
+    "case_id": "case_347",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_158\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_159\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_347\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\",\"call to action button\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Arm 02 (ad_155) outperformed Arm 01 (ad_37) in California with total spend USD 475.92 each. Arm 02 generated 150 confirmed outcomes at a cost of USD 3.17 per outcome and an invalid estimate rate of 6.8% (passing the <= 8% limit). Arm 01 generated 66 confirmed outcomes at a cost of USD 7.21 per outcome and an invalid estimate rate of 7.02% (passing the <= 8% limit). Both met secondary limits.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_347\",\"detail\":\"Arm 02 (ad_155) achieved a lower cost per outcome (USD 3.17) compared to Arm 01 (ad_37) at USD 7.21 in scope_158.\"},{\"source_id\":\"scope_158\",\"detail\":\"Scope_158 has maximum spend USD 155.0 and is eligible for rollout.\"}]",
+    "rationale": "Following the deterministic budget baseline and objective of cost_per_outcome, ad_155 in scope_158 is ranked best among qualified pairs with a cost per outcome of USD 3.17 and meeting the secondary limit of 6.8% invalid estimate rate. The full remaining budget of USD 155 is allocated to ad_155 in scope_158, matching its maximum scope spend cap. Other pairs either had higher costs per outcome (ad_37) or were ineligible (scope_159). Unallocated budget is USD 0 as the entire request budget has been successfully allocated."
+  }
+}

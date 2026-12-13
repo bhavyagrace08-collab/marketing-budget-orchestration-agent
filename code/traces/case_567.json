@@ -1,0 +1,178 @@
+{
+  "case_id": "case_567",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-05",
+  "timestamp_utc": "2026-12-13T08:20:38.067256+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Loaded brief apple.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_442",
+        "ad-limit_443",
+        "ad-limit_444",
+        "ad-limit_445",
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40",
+        "android-trade-in-1059952120380116.jpg",
+        "apple",
+        "apple.md",
+        "campaign_08",
+        "case_567",
+        "delivery_1873",
+        "delivery_1874",
+        "iphone-trade-in-1446205074020714.jpg",
+        "media/apple/android-trade-in-1059952120380116.jpg",
+        "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "outcome-report_3937",
+        "outcome-report_3938",
+        "outcome-report_3939",
+        "outcome-report_3940",
+        "scope_1025",
+        "scope_1026",
+        "secondary-report_1942",
+        "secondary-report_1943"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_154",
+        "ad_155",
+        "ad_214",
+        "ad_215",
+        "ad_37",
+        "ad_38",
+        "ad_39",
+        "ad_40"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:20:38.065902+00:00",
+        "case_id": "case_567",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7671,
+        "output_tokens": 772,
+        "thinking_tokens": 0,
+        "total_tokens": 8443,
+        "estimated_cost_usd": 0.004231,
+        "latency_sec": 2.47,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_37\",\n      \"scope\": {\n        \"scope_id\": \"scope_1025\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_37\",\n      \"scope\": {\n        \"scope_id\": \"scope_1025\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 8.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_estimate_rate\",\n        \"value\": 4.6,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1026"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1942",
+        "detail": "Ad ad_37 in scope scope_1025 achieved an invalid_estimate_rate of 4.6% (numerator 36, denominator 783), meeting the secondary limit <= 8%."
+      },
+      {
+        "source_id": "secondary-report_1943",
+        "detail": "Ad ad_38 in scope scope_1026 achieved an invalid_estimate_rate of 5.26% (numerator 45, denominator 855), meeting the secondary limit <= 8%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_37 in scope_1025 is the top-ranked qualified pair under the cost_per_outcome objective with a confirmed cost of $8.33 per outcome and a valid secondary metric (4.6% invalid estimate rate vs. 8% limit). It has an active approved ad limit of $155 effective by the cutoff date (ad-limit_443). The full requested budget of $155 is allocated entirely to ad_37 in scope_1025, leaving $0 unallocated. Ad_38 in scope_1026 is also qualified but ranks second and has no remaining budget capacity allocated under this request's $155 budget cap."
+  },
+  "csv_row": {
+    "case_id": "case_567",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1025\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1025\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1026\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1942\",\"detail\":\"Ad ad_37 in scope scope_1025 achieved an invalid_estimate_rate of 4.6% (numerator 36, denominator 783), meeting the secondary limit <= 8%.\"},{\"source_id\":\"secondary-report_1943\",\"detail\":\"Ad ad_38 in scope scope_1026 achieved an invalid_estimate_rate of 5.26% (numerator 45, denominator 855), meeting the secondary limit <= 8%.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_37 in scope_1025 is the top-ranked qualified pair under the cost_per_outcome objective with a confirmed cost of $8.33 per outcome and a valid secondary metric (4.6% invalid estimate rate vs. 8% limit). It has an active approved ad limit of $155 effective by the cutoff date (ad-limit_443). The full requested budget of $155 is allocated entirely to ad_37 in scope_1025, leaving $0 unallocated. Ad_38 in scope_1026 is also qualified but ranks second and has no remaining budget capacity allocated under this request's $155 budget cap."
+  }
+}

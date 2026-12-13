@@ -1,0 +1,220 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "timestamp_utc": "2026-12-13T05:32:10.179524+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded brief linkedin.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=10, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_58",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_58",
+        "delivery_697",
+        "delivery_698",
+        "delivery_699",
+        "delivery_700",
+        "designed-to-work-1117316390974202.jpg",
+        "linkedin",
+        "linkedin.md",
+        "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "outcome-report_1449",
+        "outcome-report_1450",
+        "outcome-report_1451",
+        "outcome-report_1452",
+        "outcome-report_1453",
+        "outcome-report_1454",
+        "outcome-report_1455",
+        "outcome-report_1456",
+        "outcome-report_5213",
+        "outcome-report_5215",
+        "scope_241",
+        "scope_242",
+        "scope_243",
+        "secondary-report_795",
+        "secondary-report_796",
+        "secondary-report_797",
+        "secondary-report_798",
+        "views-without-conversions-1132163459198338.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:32:10.176380+00:00",
+        "case_id": "case_58",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8580,
+        "output_tokens": 1219,
+        "thinking_tokens": 0,
+        "total_tokens": 9799,
+        "estimated_cost_usd": 0.005621,
+        "latency_sec": 10.14,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_241\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_241\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 11.2,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_sandbox_publish_failure_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirm"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_242"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy caption (incumbent vs added initial sentence)"
+        ],
+        "held_fixed": [
+          "Offer and CTA",
+          "Media and original body copy",
+          "Market, channel, and delivery dates",
+          "Mutually exclusive assignment roster and matched audit window"
+        ],
+        "finding": "Arm 01 (ad_131) ran with 35,519 impressions, $615.90 spend, 1,096 clicks, and 55 confirmed outcomes resulting in a confirmed cost per outcome of $11.20 and a secondary failure rate of 8.89% (28/315), meeting the <=10% limit. Arm 02 (ad_184) ran with 35,519 impressions, $615.90 spend, and 1,453 clicks, but its primary outcomes are currently pending with outcomes settling on 2026-09-01; its secondary failure rate is 8.77% (50/570), meeting the <=10% limit."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1450",
+        "detail": "Ad_131 achieved 55 confirmed first sandbox campaign published outcomes."
+      },
+      {
+        "source_id": "outcome-report_5213",
+        "detail": "Ad_184 outcomes are pending with settlement date 2026-09-01."
+      }
+    ],
+    "rationale": "The deterministic budget baseline is followed exactly. Ad variant ad_131 in scope scope_241 is fully qualified with confirmed primary and secondary metrics, meeting the failure rate limit of <=10% and yielding a confirmed cost per outcome of $11.20 USD. Variant ad_184 is excluded from rollout allocation because its primary outcomes are pending with a settlement date of 2026-09-01 (after the as_of date). Scope scope_242 is ineligible. The full budget of $120 USD is therefore allocated to ad_131 in scope_241, leaving $0 unallocated. Final confirmation of ad_184 after settlement on 2026-09-01 would allow reassessment of the treatment arm."
+  },
+  "csv_row": {
+    "case_id": "case_58",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_241\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_242\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_58\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad copy caption (incumbent vs added initial sentence)\"],\"held_fixed\":[\"Offer and CTA\",\"Media and original body copy\",\"Market, channel, and delivery dates\",\"Mutually exclusive assignment roster and matched audit window\"],\"finding\":\"Arm 01 (ad_131) ran with 35,519 impressions, $615.90 spend, 1,096 clicks, and 55 confirmed outcomes resulting in a confirmed cost per outcome of $11.20 and a secondary failure rate of 8.89% (28/315), meeting the <=10% limit. Arm 02 (ad_184) ran with 35,519 impressions, $615.90 spend, and 1,453 clicks, but its primary outcomes are currently pending with outcomes settling on 2026-09-01; its secondary failure rate is 8.77% (50/570), meeting the <=10% limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1450\",\"detail\":\"Ad_131 achieved 55 confirmed first sandbox campaign published outcomes.\"},{\"source_id\":\"outcome-report_5213\",\"detail\":\"Ad_184 outcomes are pending with settlement date 2026-09-01.\"}]",
+    "rationale": "The deterministic budget baseline is followed exactly. Ad variant ad_131 in scope scope_241 is fully qualified with confirmed primary and secondary metrics, meeting the failure rate limit of <=10% and yielding a confirmed cost per outcome of $11.20 USD. Variant ad_184 is excluded from rollout allocation because its primary outcomes are pending with a settlement date of 2026-09-01 (after the as_of date). Scope scope_242 is ineligible. The full budget of $120 USD is therefore allocated to ad_131 in scope_241, leaving $0 unallocated. Final confirmation of ad_184 after settlement on 2026-09-01 would allow reassessment of the treatment arm."
+  }
+}

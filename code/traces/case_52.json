@@ -1,0 +1,230 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp_utc": "2026-12-13T05:30:59.755757+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Loaded brief amul.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_52",
+        "as_of": "2026-05-22"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=4, ad_limits=2, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_52",
+        "ad-limit_703",
+        "ad-limit_704",
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "amul",
+        "amul.md",
+        "campaign_16",
+        "case_52",
+        "delivery_621",
+        "delivery_622",
+        "delivery_623",
+        "delivery_624",
+        "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "nashik-scooping-parlour-1931441694681199.jpg",
+        "outcome-report_1297",
+        "outcome-report_1298",
+        "outcome-report_1299",
+        "outcome-report_1300",
+        "outcome-report_1301",
+        "outcome-report_1302",
+        "outcome-report_1303",
+        "outcome-report_1304",
+        "parbhani-parlour-1705825387657865.jpg",
+        "scope_191",
+        "scope_192",
+        "scope_193",
+        "secondary-report_714",
+        "secondary-report_715",
+        "secondary-report_716",
+        "secondary-report_717"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:30:59.752333+00:00",
+        "case_id": "case_52",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10413,
+        "output_tokens": 1496,
+        "thinking_tokens": 0,
+        "total_tokens": 11909,
+        "estimated_cost_usd": 0.006864,
+        "latency_sec": 4.42,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_167', 'scope_193').",
+        "decision_metrics omitted ran pair ('ad_72', 'scope_192')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_71\",\n      \"scope\": {\n        \"scope_id\": \"scope_191\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_71\",\n      \"scope\": {\n        \"scope_id\": \"scope_191\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.34,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_campaign_code_rate\",\n        \"value\": 9.17,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_167', 'scope_193').",
+    "decision_metrics omitted ran pair ('ad_72', 'scope_192')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "media_path",
+        "reference": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "proposed_change": "Render only the top 76% of the storefront photo height with the supplied Nashik caption and CTA unchanged, excluding the incorrect store address at the bottom.",
+        "reason": "Ad limit ad-limit_703 stipulates that the only cleared render for the next Nashik placement is the top 76% of the common storefront photo height.",
+        "source_id": "ad-limit_703"
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "element": "media_path",
+        "reference": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "proposed_change": "Render only the top 76% of the storefront photo height with the supplied Nashik caption and CTA unchanged, excluding the incorrect store address at the bottom.",
+        "reason": "Ad limit ad-limit_704 stipulates that the only cleared render for the next Nashik placement is the top 76% of the common storefront photo height.",
+        "source_id": "ad-limit_704"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy first sentence / headline variation"
+        ],
+        "held_fixed": [
+          "offer",
+          "CTA",
+          "media",
+          "market",
+          "channel",
+          "delivery dates"
+        ],
+        "finding": "Arm 01 (ad_71 in scope_191) spent USD 352.23 with 60,183 impressions, 1,992 clicks, 48 confirmed outcomes, a cost per outcome of USD 7.34, and an invalid campaign code rate of 9.17% (numerator 30, denominator 327), passing the secondary limit of <= 10%. Arm 02 (ad_167 in scope_191 and scope_193) spent USD 352.23 with 60,183 impressions, 2,606 clicks, 81 confirmed outcomes, a cost per outcome of USD 4.35, and an invalid campaign code rate of 8.41% (numerator 27, denominator 321), passing the secondary limit. Both arms relied on receipt counts reconciling within each delivery and used uncropped artwork."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_714",
+        "detail": "Invalid campaign code rate for delivery_621 (ad_71 in scope_191) is 9.17% (numerator 30, denominator 327), meeting the <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_715",
+        "detail": "Invalid campaign code rate for delivery_622 (ad_167 in scope_191) is 8.33% (numerator 15, denominator 180), meeting the <= 10% limit."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "For the next Nashik placement of ad_71, the only cleared render of the common storefront photo is the top 76% of its height."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and allocation rules, ad_71 in scope_191 is qualified with confirmed primary and secondary metrics (cost per outcome USD 7.34, invalid campaign code rate 9.17% <= 10%) and adheres to the ad limit ad-limit_703. The full budget of USD 150 is allocated to ad_71 in scope_191 up to its cap. Ad_167 in scope_191 is also qualified but ranks second under cost_per_outcome; therefore, all available budget is exhausted on the top-ranked pair, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_52",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_191\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"media_path\",\"reference\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"proposed_change\":\"Render only the top 76% of the storefront photo height with the supplied Nashik caption and CTA unchanged, excluding the incorrect store address at the bottom.\",\"reason\":\"Ad limit ad-limit_703 stipulates that the only cleared render for the next Nashik placement is the top 76% of the common storefront photo height.\",\"source_id\":\"ad-limit_703\"},{\"ad_variant_id\":\"ad_167\",\"element\":\"media_path\",\"reference\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"proposed_change\":\"Render only the top 76% of the storefront photo height with the supplied Nashik caption and CTA unchanged, excluding the incorrect store address at the bottom.\",\"reason\":\"Ad limit ad-limit_704 stipulates that the only cleared render for the next Nashik placement is the top 76% of the common storefront photo height.\",\"source_id\":\"ad-limit_704\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_52\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy first sentence / headline variation\"],\"held_fixed\":[\"offer\",\"CTA\",\"media\",\"market\",\"channel\",\"delivery dates\"],\"finding\":\"Arm 01 (ad_71 in scope_191) spent USD 352.23 with 60,183 impressions, 1,992 clicks, 48 confirmed outcomes, a cost per outcome of USD 7.34, and an invalid campaign code rate of 9.17% (numerator 30, denominator 327), passing the secondary limit of <= 10%. Arm 02 (ad_167 in scope_191 and scope_193) spent USD 352.23 with 60,183 impressions, 2,606 clicks, 81 confirmed outcomes, a cost per outcome of USD 4.35, and an invalid campaign code rate of 8.41% (numerator 27, denominator 321), passing the secondary limit. Both arms relied on receipt counts reconciling within each delivery and used uncropped artwork.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_714\",\"detail\":\"Invalid campaign code rate for delivery_621 (ad_71 in scope_191) is 9.17% (numerator 30, denominator 327), meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_715\",\"detail\":\"Invalid campaign code rate for delivery_622 (ad_167 in scope_191) is 8.33% (numerator 15, denominator 180), meeting the <= 10% limit.\"},{\"source_id\":\"ad-limit_703\",\"detail\":\"For the next Nashik placement of ad_71, the only cleared render of the common storefront photo is the top 76% of its height.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and allocation rules, ad_71 in scope_191 is qualified with confirmed primary and secondary metrics (cost per outcome USD 7.34, invalid campaign code rate 9.17% <= 10%) and adheres to the ad limit ad-limit_703. The full budget of USD 150 is allocated to ad_71 in scope_191 up to its cap. Ad_167 in scope_191 is also qualified but ranks second under cost_per_outcome; therefore, all available budget is exhausted on the top-ranked pair, leaving zero unallocated budget."
+  }
+}

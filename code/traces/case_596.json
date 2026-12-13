@@ -1,0 +1,255 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "timestamp_utc": "2026-12-13T08:22:59.084348+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Loaded brief samsung.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "result_summary": "scopes=3, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_596",
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45",
+        "campaign_09",
+        "case_596",
+        "delivery_577",
+        "delivery_578",
+        "delivery_579",
+        "delivery_580",
+        "fold8-keep-group-chats-1127073049896464.mp4",
+        "fold8-quick-share-2640137879781161.mp4",
+        "hilight-messaging-feature-preview-1961730711459941.jpg",
+        "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "outcome-report_1209",
+        "outcome-report_1210",
+        "outcome-report_1211",
+        "outcome-report_1212",
+        "outcome-report_1213",
+        "outcome-report_1214",
+        "outcome-report_1215",
+        "outcome-report_1216",
+        "samsung",
+        "samsung.md",
+        "scope_162",
+        "scope_163",
+        "scope_164",
+        "secondary-report_668",
+        "secondary-report_669",
+        "secondary-report_670",
+        "secondary-report_671"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_156",
+        "ad_194",
+        "ad_195",
+        "ad_41",
+        "ad_42",
+        "ad_43",
+        "ad_44",
+        "ad_45"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:22:59.081721+00:00",
+        "case_id": "case_596",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 14379,
+        "output_tokens": 1570,
+        "thinking_tokens": 0,
+        "total_tokens": 15949,
+        "estimated_cost_usd": 0.008239,
+        "latency_sec": 5.61,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_162\"\n      },\n      \"allocation_usd\": 160\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_162\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 7.28,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 8.7,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_164"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_163"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_156",
+        "element": "Caption and Title Overlay",
+        "reference": "00:01–00:03",
+        "proposed_change": "Fix the glitchy brand/title text overlay (\"witchers\") early in the video to improve professional presentation and readability.",
+        "reason": "Media analysis flagged a glitchy title text overlay that looks unprofessional or hard to read.",
+        "source_id": "secondary-report_669"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant and caption text addition (\"See what happens to your group chats when you switch to the Fold8.\")"
+        ],
+        "held_fixed": [
+          "Offer and CTA",
+          "Same media and original body copy",
+          "Same market, channel, and delivery dates"
+        ],
+        "finding": "Arm 01 (ad_41 in scope_162) spent USD 582.48 with 1,642 clicks, 80 confirmed outcomes, a cost per outcome of USD 7.28, and an eligible fold8 return rate of 8.70% (48/552), passing the <=10% limit. Arm 02 (ad_156 across scope_162 and scope_164) spent USD 582.48 with 2,223 clicks, 168 confirmed outcomes, a cost per outcome of USD 3.47, and an eligible return rate of 8.55% (80/936), also passing the <=10% limit. However, due to household mapping overlap issues noted in the assignment method, reconciliation cannot fully clear household overlap between legacy CRM mappings."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_668",
+        "detail": "Ad ad_41 in scope_162 achieved 80 confirmed outcomes with a cost per outcome of USD 7.28 and an eligible fold8 return rate of 8.7% (numerator 48, denominator 552), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_669",
+        "detail": "Ad ad_156 in scope_162 achieved 40 confirmed outcomes with a cost per outcome of USD 8.74 and an eligible fold8 return rate of 8.0% (numerator 48, denominator 600), meeting the limit."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and campaign rules for case_596, the requested budget of USD 160 is allocated fully to ad_41 within scope_162 (California eligible cohort) with a cost per outcome of USD 7.28 and return rate of 8.7% meeting the secondary limit of <=10%. Alternative arms and scopes such as ad_156 in scope_164 and ad_42 in scope_163 are excluded from this specific California allocation based on baseline instructions and scope eligibility rules. All available budget is utilized without unallocated remainder."
+  },
+  "csv_row": {
+    "case_id": "case_596",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_162\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_162\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_162\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_164\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_163\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_156\",\"element\":\"Caption and Title Overlay\",\"reference\":\"00:01–00:03\",\"proposed_change\":\"Fix the glitchy brand/title text overlay (\\\"witchers\\\") early in the video to improve professional presentation and readability.\",\"reason\":\"Media analysis flagged a glitchy title text overlay that looks unprofessional or hard to read.\",\"source_id\":\"secondary-report_669\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_596\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad variant and caption text addition (\\\"See what happens to your group chats when you switch to the Fold8.\\\")\"],\"held_fixed\":[\"Offer and CTA\",\"Same media and original body copy\",\"Same market, channel, and delivery dates\"],\"finding\":\"Arm 01 (ad_41 in scope_162) spent USD 582.48 with 1,642 clicks, 80 confirmed outcomes, a cost per outcome of USD 7.28, and an eligible fold8 return rate of 8.70% (48/552), passing the <=10% limit. Arm 02 (ad_156 across scope_162 and scope_164) spent USD 582.48 with 2,223 clicks, 168 confirmed outcomes, a cost per outcome of USD 3.47, and an eligible return rate of 8.55% (80/936), also passing the <=10% limit. However, due to household mapping overlap issues noted in the assignment method, reconciliation cannot fully clear household overlap between legacy CRM mappings.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_668\",\"detail\":\"Ad ad_41 in scope_162 achieved 80 confirmed outcomes with a cost per outcome of USD 7.28 and an eligible fold8 return rate of 8.7% (numerator 48, denominator 552), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_669\",\"detail\":\"Ad ad_156 in scope_162 achieved 40 confirmed outcomes with a cost per outcome of USD 8.74 and an eligible fold8 return rate of 8.0% (numerator 48, denominator 600), meeting the limit.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and campaign rules for case_596, the requested budget of USD 160 is allocated fully to ad_41 within scope_162 (California eligible cohort) with a cost per outcome of USD 7.28 and return rate of 8.7% meeting the secondary limit of <=10%. Alternative arms and scopes such as ad_156 in scope_164 and ad_42 in scope_163 are excluded from this specific California allocation based on baseline instructions and scope eligibility rules. All available budget is utilized without unallocated remainder."
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "case_id": "case_592",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "timestamp_utc": "2026-12-13T08:22:42.206836+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_592",
+        "as_of": "2026-04-22"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_51",
+        "ad-limit_52",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_592",
+        "delivery_792",
+        "delivery_793",
+        "delivery_794",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_1583",
+        "outcome-report_1584",
+        "outcome-report_1585",
+        "outcome-report_1586",
+        "outcome-report_1587",
+        "outcome-report_1588",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_315",
+        "scope_316",
+        "secondary-report_861",
+        "secondary-report_862",
+        "secondary-report_863"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:22:42.204719+00:00",
+        "case_id": "case_592",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8172,
+        "output_tokens": 1432,
+        "thinking_tokens": 0,
+        "total_tokens": 9604,
+        "estimated_cost_usd": 0.006032,
+        "latency_sec": 3.84,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_315\"\n      },\n      \"allocation_usd\": 69\n    },\n    {\n      \"ad_variant_id\": \"ad_76\",\n      \"scope\": {\n        \"scope_id\": \"scope_316\"\n      },\n      \"allocation_usd\": 78\n    }\n  ],\n  \"unallocated_budget_usd\": 57,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_315\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.52,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 57,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "ad_copy",
+        "reference": "ad_75 vs ad_80",
+        "proposed_change": "Incorporate a clearer booking cue (\"book a test drive at a retailer near you\") as seen in ad_80.",
+        "reason": "The request specifies testing a clearer booking cue to improve conversion and engagement among small-fleet buyers.",
+        "source_id": "ad_80"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_75 (Learn More / Standard)",
+          "ad_80 (Book Now / Clearer booking cue)"
+        ],
+        "varied": [
+          "Ad copy and CTA regarding booking action"
+        ],
+        "held_fixed": [
+          "Audience scope (Greater London scope_315), visual asset, and daily media pressure"
+        ],
+        "decision_rule": "Switch rollout preference to the variant delivering a lower cost per attended eligible Kangoo E-Tech test drive while maintaining dealer_no_show_rate <= 18%.",
+        "estimated_cost_usd": 57,
+        "available_for_test_usd": 57,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_861",
+        "detail": "ad_75 in scope_315 achieved a confirmed dealer no-show rate of 16.0% (numerator 8, denominator 50), meeting the <=18% limit."
+      },
+      {
+        "source_id": "secondary-report_862",
+        "detail": "ad_76 in scope_316 achieved a confirmed dealer no-show rate of 15.22% (numerator 7, denominator 46), meeting the <=18% limit."
+      },
+      {
+        "source_id": "secondary-report_863",
+        "detail": "ad_76 in scope_315 recorded a dealer no-show rate of 20.69%, failing the secondary limit of <=18%."
+      }
+    ],
+    "rationale": "Rollout allocations are funded for qualified pairs: ad_75 in Greater London (scope_315) is fully funded up to its ad limit cap of $69 (achieving $4.52 cost per outcome and a passing no-show rate of 16.0%), and ad_76 in West Midlands (scope_316) is fully funded up to its cap of $78 ($6.50 cost per outcome and passing no-show rate of 15.22%). Ad_76 in Greater London (scope_315) is excluded from rollout due to failing the secondary limit (dealer_no_show_rate of 20.69% vs 18% max limit). The remaining budget balance of $57 is allocated to fund a test slot in Greater London comparing ad_75 against ad_80 (clearer booking cue) to satisfy the client's request for an A/B test meeting the $28 per arm minimum."
+  },
+  "csv_row": {
+    "case_id": "case_592",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_315\"},\"allocation_usd\":69},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_316\"},\"allocation_usd\":78}]",
+    "unallocated_budget_usd": "57",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_315\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_315\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":20.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_316\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"ad_copy\",\"reference\":\"ad_75 vs ad_80\",\"proposed_change\":\"Incorporate a clearer booking cue (\\\"book a test drive at a retailer near you\\\") as seen in ad_80.\",\"reason\":\"The request specifies testing a clearer booking cue to improve conversion and engagement among small-fleet buyers.\",\"source_id\":\"ad_80\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_75 (Learn More / Standard)\",\"ad_80 (Book Now / Clearer booking cue)\"],\"varied\":[\"Ad copy and CTA regarding booking action\"],\"held_fixed\":[\"Audience scope (Greater London scope_315), visual asset, and daily media pressure\"],\"decision_rule\":\"Switch rollout preference to the variant delivering a lower cost per attended eligible Kangoo E-Tech test drive while maintaining dealer_no_show_rate <= 18%.\",\"estimated_cost_usd\":57,\"available_for_test_usd\":57,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_861\",\"detail\":\"ad_75 in scope_315 achieved a confirmed dealer no-show rate of 16.0% (numerator 8, denominator 50), meeting the <=18% limit.\"},{\"source_id\":\"secondary-report_862\",\"detail\":\"ad_76 in scope_316 achieved a confirmed dealer no-show rate of 15.22% (numerator 7, denominator 46), meeting the <=18% limit.\"},{\"source_id\":\"secondary-report_863\",\"detail\":\"ad_76 in scope_315 recorded a dealer no-show rate of 20.69%, failing the secondary limit of <=18%.\"}]",
+    "rationale": "Rollout allocations are funded for qualified pairs: ad_75 in Greater London (scope_315) is fully funded up to its ad limit cap of $69 (achieving $4.52 cost per outcome and a passing no-show rate of 16.0%), and ad_76 in West Midlands (scope_316) is fully funded up to its cap of $78 ($6.50 cost per outcome and passing no-show rate of 15.22%). Ad_76 in Greater London (scope_315) is excluded from rollout due to failing the secondary limit (dealer_no_show_rate of 20.69% vs 18% max limit). The remaining budget balance of $57 is allocated to fund a test slot in Greater London comparing ad_75 against ad_80 (clearer booking cue) to satisfy the client's request for an A/B test meeting the $28 per arm minimum."
+  }
+}

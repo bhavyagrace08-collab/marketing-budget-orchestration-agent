@@ -1,0 +1,217 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "timestamp_utc": "2026-12-13T08:10:57.469180+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Loaded brief starbucks.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_442",
+        "as_of": "2026-06-02"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=2",
+      "record_ids": [
+        "ad-limit_18",
+        "ad-limit_19",
+        "ad_12",
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193",
+        "app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "campaign_03",
+        "case_442",
+        "delivery_759",
+        "delivery_760",
+        "delivery_761",
+        "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "outcome-report_1517",
+        "outcome-report_1518",
+        "outcome-report_1519",
+        "outcome-report_1520",
+        "outcome-report_1521",
+        "outcome-report_1522",
+        "payment-and-rewards-1154833236943632.mp4",
+        "scheduled-pickup-1094349916323568.mp4",
+        "scope_293",
+        "scope_294",
+        "secondary-report_828",
+        "secondary-report_829",
+        "secondary-report_830",
+        "starbucks",
+        "starbucks.md",
+        "video-segment_447",
+        "video-segment_448"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/9 ads",
+      "ads_with_media_analysis": [
+        "ad_13",
+        "ad_14",
+        "ad_146",
+        "ad_15",
+        "ad_16",
+        "ad_17",
+        "ad_192",
+        "ad_193"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:10:57.466548+00:00",
+        "case_id": "case_442",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10787,
+        "output_tokens": 1041,
+        "thinking_tokens": 0,
+        "total_tokens": 11828,
+        "estimated_cost_usd": 0.005839,
+        "latency_sec": 3.14,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_293\"\n      },\n      \"allocation_usd\": 62\n    },\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_294\"\n      },\n      \"allocation_usd\": 58\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_293\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 30,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "allocation_usd": 58
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 30,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 18,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 23,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_828",
+        "detail": "ad_13 in scope_293 achieved an 8.0% seven_day_uninstall_rate (4 uninstalls out of 50 installs), meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_829",
+        "detail": "ad_12 in scope_294 achieved an 8.33% seven_day_uninstall_rate (4 uninstalls out of 48 installs), meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_830",
+        "detail": "ad_12 in scope_293 failed the secondary limit with a 12.07% seven_day_uninstall_rate (7 uninstalls out of 58 installs)."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline and the two-market booking option outlined in the request. ad_13 in Seattle (scope_293) and ad_12 in Boston (scope_294) are fully qualified, meeting their secondary uninstall limits of 10% (8.0% and 8.33% respectively) and confirming positive primary outcomes. ad_12 in Seattle is disqualified because its seven-day uninstall rate of 12.07% exceeds the 10% limit. The budget of $120 is fully allocated between Seattle ad_13 ($62) and Boston ad_12 ($58), leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_442",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"allocation_usd\":58}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_293\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":30,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":12.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":23,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_828\",\"detail\":\"ad_13 in scope_293 achieved an 8.0% seven_day_uninstall_rate (4 uninstalls out of 50 installs), meeting the 10% limit.\"},{\"source_id\":\"secondary-report_829\",\"detail\":\"ad_12 in scope_294 achieved an 8.33% seven_day_uninstall_rate (4 uninstalls out of 48 installs), meeting the 10% limit.\"},{\"source_id\":\"secondary-report_830\",\"detail\":\"ad_12 in scope_293 failed the secondary limit with a 12.07% seven_day_uninstall_rate (7 uninstalls out of 58 installs).\"}]",
+    "rationale": "Allocations follow the deterministic baseline and the two-market booking option outlined in the request. ad_13 in Seattle (scope_293) and ad_12 in Boston (scope_294) are fully qualified, meeting their secondary uninstall limits of 10% (8.0% and 8.33% respectively) and confirming positive primary outcomes. ad_12 in Seattle is disqualified because its seven-day uninstall rate of 12.07% exceeds the 10% limit. The budget of $120 is fully allocated between Seattle ad_13 ($62) and Boston ad_12 ($58), leaving $0 unallocated."
+  }
+}

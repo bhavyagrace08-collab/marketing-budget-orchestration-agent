@@ -1,0 +1,204 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "timestamp_utc": "2026-12-13T07:58:34.559845+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Loaded brief dailyobjects.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_282",
+        "as_of": "2026-05-15"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_746",
+        "ad-limit_748",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_282",
+        "dailyobjects",
+        "dailyobjects.md",
+        "delivery_1031",
+        "delivery_1032",
+        "delivery_1033",
+        "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "outcome-report_2129",
+        "outcome-report_2130",
+        "outcome-report_2131",
+        "outcome-report_2132",
+        "outcome-report_2134",
+        "outcome-report_2135",
+        "scope_471",
+        "scope_472",
+        "secondary-report_1100",
+        "secondary-report_1101",
+        "secondary-report_1102",
+        "stack-leatherette-camera-control-1737526587462512.mp4",
+        "stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Attached cached VLM analysis for 3/6 ads",
+      "ads_with_media_analysis": [
+        "ad_32",
+        "ad_34",
+        "ad_35"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:58:34.557913+00:00",
+        "case_id": "case_282",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8487,
+        "output_tokens": 1065,
+        "thinking_tokens": 0,
+        "total_tokens": 9552,
+        "estimated_cost_usd": 0.005209,
+        "latency_sec": 3.15,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_34\",\n      \"scope\": {\n        \"scope_id\": \"scope_471\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_471\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 313.14,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_case_return_rate\",\n        \"value\": 7.63,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"op"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 313.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_472"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 418.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_746",
+        "detail": "Ad ad_33 reservation terms specify $6.00 contribution per qualifying order before incentive for a $150 budget."
+      },
+      {
+        "source_id": "ad-limit_748",
+        "detail": "Ad ad_34 reservation terms specify $9.40 contribution per qualifying order before incentive for a $150 budget."
+      },
+      {
+        "source_id": "secondary-report_1100",
+        "detail": "Ad ad_33 return rate in scope_471 is confirmed at 7.63%, meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1101",
+        "detail": "Ad ad_34 return rate in scope_471 is confirmed at 7.25%, meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Both ad reservations (ad_33 and ad_34) in scope_471 meet the secondary return rate limit of <=10% (7.63% and 7.25% respectively). Ad ad_33 yields historical outcomes per dollar of 0.2168, projecting 32 qualifying outcomes for a $150 reservation, resulting in a net value of $313.14 after subtracting the $0.65 per-order incentive and the $150 reservation price. Ad ad_34 yields historical outcomes per dollar of 0.1703, projecting 25 qualifying outcomes for a $150 reservation, resulting in a net value of $418.10. Because ad_34 generates a higher net contribution ($418.10 > $313.14), the entire $150 budget is allocated to ad_34 in scope_471, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_282",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_471\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_471\"},\"primary\":{\"name\":\"net_value\",\"value\":313.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_472\"},\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_471\"},\"primary\":{\"name\":\"net_value\",\"value\":418.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_746\",\"detail\":\"Ad ad_33 reservation terms specify $6.00 contribution per qualifying order before incentive for a $150 budget.\"},{\"source_id\":\"ad-limit_748\",\"detail\":\"Ad ad_34 reservation terms specify $9.40 contribution per qualifying order before incentive for a $150 budget.\"},{\"source_id\":\"secondary-report_1100\",\"detail\":\"Ad ad_33 return rate in scope_471 is confirmed at 7.63%, meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_1101\",\"detail\":\"Ad ad_34 return rate in scope_471 is confirmed at 7.25%, meeting the <=10% limit.\"}]",
+    "rationale": "Both ad reservations (ad_33 and ad_34) in scope_471 meet the secondary return rate limit of <=10% (7.63% and 7.25% respectively). Ad ad_33 yields historical outcomes per dollar of 0.2168, projecting 32 qualifying outcomes for a $150 reservation, resulting in a net value of $313.14 after subtracting the $0.65 per-order incentive and the $150 reservation price. Ad ad_34 yields historical outcomes per dollar of 0.1703, projecting 25 qualifying outcomes for a $150 reservation, resulting in a net value of $418.10. Because ad_34 generates a higher net contribution ($418.10 > $313.14), the entire $150 budget is allocated to ad_34 in scope_471, leaving zero unallocated budget."
+  }
+}

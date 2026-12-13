@@ -1,0 +1,207 @@
+{
+  "case_id": "case_303",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "timestamp_utc": "2026-12-13T08:00:07.231185+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Loaded brief dailyobjects.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_667",
+        "ad-limit_668",
+        "ad-limit_670",
+        "ad-limit_671",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_303",
+        "dailyobjects",
+        "dailyobjects.md",
+        "delivery_2160",
+        "delivery_2161",
+        "delivery_2162",
+        "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "outcome-report_4537",
+        "outcome-report_4538",
+        "outcome-report_4539",
+        "outcome-report_4540",
+        "outcome-report_4541",
+        "outcome-report_4542",
+        "scope_1225",
+        "scope_1226",
+        "secondary-report_2200",
+        "secondary-report_2201",
+        "secondary-report_2202",
+        "stack-leatherette-camera-control-1737526587462512.mp4",
+        "stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Attached cached VLM analysis for 3/6 ads",
+      "ads_with_media_analysis": [
+        "ad_32",
+        "ad_34",
+        "ad_35"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:00:07.229274+00:00",
+        "case_id": "case_303",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8940,
+        "output_tokens": 1040,
+        "thinking_tokens": 0,
+        "total_tokens": 9980,
+        "estimated_cost_usd": 0.005282,
+        "latency_sec": 3.26,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_1225\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_1225\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.42,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_case_return_rate\",\n        \"value\": 8.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n     "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_1226"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "media gallery start order",
+        "reference": "ad-limit_668",
+        "proposed_change": "Start on the card showing several case colors and keep a later dark-red in-hand frame.",
+        "reason": "Inventory is signed for the full Stack Leatherette gallery starting on the color choices card before the fit detail/in-hand shot. Stand-alone single tiles cannot use this booking.",
+        "source_id": "ad-limit_668"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_668",
+        "detail": "Swipe inventory is signed for the full Stack Leatherette gallery starting on the card showing several case colors, keeping a later dark-red in-hand frame."
+      },
+      {
+        "source_id": "secondary-report_2200",
+        "detail": "Ad ad_33 in scope scope_1225 achieved a confirmed eligible case return rate of 8.00% (28/350), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "For campaign_07 in Mumbai scope (scope_1225), ad_33 and ad_34 are both qualified with confirmed primary cost per outcome of $4.42 and secondary return rates well within the 10% limit. Following the deterministic budget baseline and ranking rules, the full $150 budget is allocated to ad_33 up to its ad limit cap. Ad_33 uses the full gallery starting with the color choices card per the placement sign-off in ad-limit_668. Delhi NCR scope (scope_1226) is ineligible (eligible = 0) and excluded. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_303",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1225\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1225\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1225\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_1226\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_33\",\"element\":\"media gallery start order\",\"reference\":\"ad-limit_668\",\"proposed_change\":\"Start on the card showing several case colors and keep a later dark-red in-hand frame.\",\"reason\":\"Inventory is signed for the full Stack Leatherette gallery starting on the color choices card before the fit detail/in-hand shot. Stand-alone single tiles cannot use this booking.\",\"source_id\":\"ad-limit_668\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_668\",\"detail\":\"Swipe inventory is signed for the full Stack Leatherette gallery starting on the card showing several case colors, keeping a later dark-red in-hand frame.\"},{\"source_id\":\"secondary-report_2200\",\"detail\":\"Ad ad_33 in scope scope_1225 achieved a confirmed eligible case return rate of 8.00% (28/350), meeting the <=10% limit.\"}]",
+    "rationale": "For campaign_07 in Mumbai scope (scope_1225), ad_33 and ad_34 are both qualified with confirmed primary cost per outcome of $4.42 and secondary return rates well within the 10% limit. Following the deterministic budget baseline and ranking rules, the full $150 budget is allocated to ad_33 up to its ad limit cap. Ad_33 uses the full gallery starting with the color choices card per the placement sign-off in ad-limit_668. Delhi NCR scope (scope_1226) is ineligible (eligible = 0) and excluded. No budget remains unallocated."
+  }
+}

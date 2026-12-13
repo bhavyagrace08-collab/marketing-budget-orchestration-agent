@@ -1,0 +1,172 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-13T08:20:17.609671+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Loaded brief barnes-and-noble.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_559",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_121",
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53",
+        "barnes-and-noble",
+        "barnes-and-noble.md",
+        "calico-critters-country-home-1589523562945412.mp4",
+        "calico-critters-cozy-cottage-1540755104503237.mp4",
+        "campaign_11",
+        "case_559",
+        "delivery_1262",
+        "delivery_1263",
+        "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "outcome-report_2648",
+        "outcome-report_2649",
+        "outcome-report_2650",
+        "outcome-report_2651",
+        "scope_622",
+        "secondary-report_1331",
+        "secondary-report_1332"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_159",
+        "ad_50",
+        "ad_51",
+        "ad_52",
+        "ad_53"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:20:17.607530+00:00",
+        "case_id": "case_559",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9380,
+        "output_tokens": 810,
+        "thinking_tokens": 0,
+        "total_tokens": 10190,
+        "estimated_cost_usd": 0.004839,
+        "latency_sec": 2.84,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_51\",\n      \"scope\": {\n        \"scope_id\": \"scope_622\"\n      },\n      \"allocation_usd\": 62\n    }\n  ],\n  \"unallocated_budget_usd\": 63,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_50\",\n      \"scope\": {\n        \"scope_id\": \"scope_622\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_delivery_rate\",\n        \"value\": 6.06,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 222.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2650",
+        "detail": "Ad ad_51 generated 13 confirmed retained eligible playset orders with confirmed net value of 222.94 USD."
+      },
+      {
+        "source_id": "outcome-report_2651",
+        "detail": "Ad ad_50 outcome cohort has settles_on 2026-12-20, which is after the as_of date 2026-12-16, leaving primary outcomes pending."
+      },
+      {
+        "source_id": "secondary-report_1332",
+        "detail": "Ad ad_51 late gift delivery rate is 5.68%, meeting the <= 8% limit."
+      }
+    ],
+    "rationale": "Ad variant ad_51 in scope scope_622 is fully qualified with confirmed net value of 222.94 USD and a late gift delivery rate of 5.68% meeting the secondary limit of <= 8%. It receives its full ad cap allocation of $62. Ad variant ad_50 has pending primary outcomes because its return window cohort review settles on 2026-12-20 (after the as_of date of 2026-12-16) and fails the client requirement of at least 11 confirmed outcomes before funding an unproven option; hence, it receives $0. The remaining $63 of the $125 budget is left unallocated since the only qualified ad variant's cap has been reached."
+  },
+  "csv_row": {
+    "case_id": "case_559",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_622\"},\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"primary\":{\"name\":\"net_value\",\"value\":222.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2650\",\"detail\":\"Ad ad_51 generated 13 confirmed retained eligible playset orders with confirmed net value of 222.94 USD.\"},{\"source_id\":\"outcome-report_2651\",\"detail\":\"Ad ad_50 outcome cohort has settles_on 2026-12-20, which is after the as_of date 2026-12-16, leaving primary outcomes pending.\"},{\"source_id\":\"secondary-report_1332\",\"detail\":\"Ad ad_51 late gift delivery rate is 5.68%, meeting the <= 8% limit.\"}]",
+    "rationale": "Ad variant ad_51 in scope scope_622 is fully qualified with confirmed net value of 222.94 USD and a late gift delivery rate of 5.68% meeting the secondary limit of <= 8%. It receives its full ad cap allocation of $62. Ad variant ad_50 has pending primary outcomes because its return window cohort review settles on 2026-12-20 (after the as_of date of 2026-12-16) and fails the client requirement of at least 11 confirmed outcomes before funding an unproven option; hence, it receives $0. The remaining $63 of the $125 budget is left unallocated since the only qualified ad variant's cap has been reached."
+  }
+}

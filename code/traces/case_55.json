@@ -1,0 +1,207 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "timestamp_utc": "2026-12-13T05:31:22.307277+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Loaded brief nvidia.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_55",
+        "as_of": "2026-08-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=8, secondary=3, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_72",
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49",
+        "ai-factory-build-1713723466935127.jpg",
+        "ai-factory-roi-1124811817134233.jpg",
+        "campaign_10",
+        "case_55",
+        "delivery_828",
+        "delivery_829",
+        "delivery_830",
+        "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "nvidia",
+        "nvidia.md",
+        "outcome-report_1657",
+        "outcome-report_1658",
+        "outcome-report_1659",
+        "outcome-report_1660",
+        "outcome-report_1661",
+        "outcome-report_1662",
+        "outcome-report_1663",
+        "outcome-report_1664",
+        "scope_338",
+        "scope_339",
+        "secondary-report_897",
+        "secondary-report_898",
+        "secondary-report_899"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_157",
+        "ad_158",
+        "ad_46",
+        "ad_47",
+        "ad_48",
+        "ad_49"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:31:22.303645+00:00",
+        "case_id": "case_55",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7230,
+        "output_tokens": 1031,
+        "thinking_tokens": 0,
+        "total_tokens": 8261,
+        "estimated_cost_usd": 0.004746,
+        "latency_sec": 7.72,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_47\",\n      \"scope\": {\n        \"scope_id\": \"scope_338\"\n      },\n      \"allocation_usd\": 60\n    }\n  ],\n  \"unallocated_budget_usd\": 60,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_46\",\n      \"scope\": {\n        \"scope_id\": \"scope_338\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"unavailable\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.52,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_339"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "reference": "ad_copy text 'Planning an AI factory? Read the NVIDIA DGX guide...'",
+        "proposed_change": "Test an updated angle focusing on cost and capacity considerations similar to ad_47, or refine messaging since ad_46 yielded zero confirmed downloads in scope_338.",
+        "reason": "Account note specifies recommending a follow-up creative test for ad_46 only if the current cohort has a settled count of zero, which is confirmed with 0 confirmed outcomes.",
+        "source_id": "delivery_828"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1661",
+        "detail": "Ad_46 in scope_338 recorded 0 confirmed unique guide downloads after reconciliation."
+      },
+      {
+        "source_id": "outcome-report_1659",
+        "detail": "Ad_47 in scope_338 recorded 60 confirmed unique guide downloads at a cost per outcome of $5.28."
+      }
+    ],
+    "rationale": "Ad_47 in scope_338 is fully qualified and meets all constraints, achieving a strong cost per outcome of $5.28 and passing the secondary limit, so it receives the maximum allowed ad limit allocation of $60. Ad_46 in scope_338 is excluded from rollout allocation because its confirmed outcome count settled at zero, rendering primary performance unavailable. Scope_339 is ineligible. The remaining $60 of the total $120 budget is left unallocated because only one pair is qualified for immediate rollout and it has reached its ad cap. A follow-up creative test for ad_46 is recommended due to its zero settled count."
+  },
+  "csv_row": {
+    "case_id": "case_55",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_338\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_339\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"ad_copy\",\"reference\":\"ad_copy text 'Planning an AI factory? Read the NVIDIA DGX guide...'\",\"proposed_change\":\"Test an updated angle focusing on cost and capacity considerations similar to ad_47, or refine messaging since ad_46 yielded zero confirmed downloads in scope_338.\",\"reason\":\"Account note specifies recommending a follow-up creative test for ad_46 only if the current cohort has a settled count of zero, which is confirmed with 0 confirmed outcomes.\",\"source_id\":\"delivery_828\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1661\",\"detail\":\"Ad_46 in scope_338 recorded 0 confirmed unique guide downloads after reconciliation.\"},{\"source_id\":\"outcome-report_1659\",\"detail\":\"Ad_47 in scope_338 recorded 60 confirmed unique guide downloads at a cost per outcome of $5.28.\"}]",
+    "rationale": "Ad_47 in scope_338 is fully qualified and meets all constraints, achieving a strong cost per outcome of $5.28 and passing the secondary limit, so it receives the maximum allowed ad limit allocation of $60. Ad_46 in scope_338 is excluded from rollout allocation because its confirmed outcome count settled at zero, rendering primary performance unavailable. Scope_339 is ineligible. The remaining $60 of the total $120 budget is left unallocated because only one pair is qualified for immediate rollout and it has reached its ad cap. A follow-up creative test for ad_46 is recommended due to its zero settled count."
+  }
+}

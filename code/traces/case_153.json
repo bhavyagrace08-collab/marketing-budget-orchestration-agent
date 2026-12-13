@@ -1,0 +1,229 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "timestamp_utc": "2026-12-13T07:48:38.216487+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Loaded brief ramp.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_42",
+        "ad-limit_43",
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57",
+        "ai-cost-ownership-2699190287187759.jpg",
+        "ai-spend-visibility-29895819873336825.jpg",
+        "campaign_12",
+        "case_153",
+        "delivery_783",
+        "delivery_784",
+        "delivery_785",
+        "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "outcome-report_1565",
+        "outcome-report_1566",
+        "outcome-report_1567",
+        "outcome-report_1568",
+        "outcome-report_1569",
+        "outcome-report_1570",
+        "ramp",
+        "ramp.md",
+        "scope_309",
+        "scope_310",
+        "secondary-report_852",
+        "secondary-report_853",
+        "secondary-report_854"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_160",
+        "ad_161",
+        "ad_54",
+        "ad_55",
+        "ad_56",
+        "ad_57"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:48:38.213779+00:00",
+        "case_id": "case_153",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8159,
+        "output_tokens": 1227,
+        "thinking_tokens": 0,
+        "total_tokens": 9386,
+        "estimated_cost_usd": 0.005515,
+        "latency_sec": 3.61,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_309\"\n      },\n      \"allocation_usd\": 80\n    },\n    {\n      \"ad_variant_id\": \"ad_55\",\n      \"scope\": {\n        \"scope_id\": \"scope_310\"\n      },\n      \"allocation_usd\": 73\n    }\n  ],\n  \"unallocated_budget_usd\": 43,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_54\",\n      \"scope\": {\n        \"scope_id\": \"scope_309\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.08,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_54",
+          "ad_160"
+        ],
+        "varied": [
+          "Creative angle / copy testing cost-ownership example clarity"
+        ],
+        "held_fixed": [
+          "Audience scope (Northeast US)",
+          "Platform and placement"
+        ],
+        "decision_rule": "Switch rollout preference to the arm achieving lower cost per attended qualified demo while keeping qualified demo no-show rate <= 20% after both arms settle.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 43,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_852",
+        "detail": "Ad 54 in scope_309 achieved a confirmed qualified demo no-show rate of 17.31% (9/52), meeting the <= 20% limit."
+      },
+      {
+        "source_id": "secondary-report_854",
+        "detail": "Ad 55 in scope_310 achieved a confirmed qualified demo no-show rate of 18.00% (9/50), meeting the <= 20% limit."
+      },
+      {
+        "source_id": "secondary-report_854",
+        "detail": "Ad 55 in scope_309 failed the secondary no-show rate limit at 23.33% (14/60)."
+      }
+    ],
+    "rationale": "Rollout budget is allocated to qualified pairs that satisfy both primary performance and secondary guardrail limits. Ad 54 in scope_309 is qualified and allocated its full cap of $80. Ad 55 in scope_309 is disqualified due to failing the secondary no-show rate limit (23.33% vs 20% max). Ad 55 in scope_310 is qualified and allocated its full cap of $73. The remaining budget of $43 is left unallocated because it is insufficient to fully fund the requested test slot in Northeast ($24 per arm plus $12 setup fee requires at least $60, exceeding the available balance)."
+  },
+  "csv_row": {
+    "case_id": "case_153",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_309\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_310\"},\"allocation_usd\":73}]",
+    "unallocated_budget_usd": "43",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_309\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_309\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":23.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_310\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_54\",\"ad_160\"],\"varied\":[\"Creative angle / copy testing cost-ownership example clarity\"],\"held_fixed\":[\"Audience scope (Northeast US)\",\"Platform and placement\"],\"decision_rule\":\"Switch rollout preference to the arm achieving lower cost per attended qualified demo while keeping qualified demo no-show rate <= 20% after both arms settle.\",\"estimated_cost_usd\":60,\"available_for_test_usd\":43,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_852\",\"detail\":\"Ad 54 in scope_309 achieved a confirmed qualified demo no-show rate of 17.31% (9/52), meeting the <= 20% limit.\"},{\"source_id\":\"secondary-report_854\",\"detail\":\"Ad 55 in scope_310 achieved a confirmed qualified demo no-show rate of 18.00% (9/50), meeting the <= 20% limit.\"},{\"source_id\":\"secondary-report_854\",\"detail\":\"Ad 55 in scope_309 failed the secondary no-show rate limit at 23.33% (14/60).\"}]",
+    "rationale": "Rollout budget is allocated to qualified pairs that satisfy both primary performance and secondary guardrail limits. Ad 54 in scope_309 is qualified and allocated its full cap of $80. Ad 55 in scope_309 is disqualified due to failing the secondary no-show rate limit (23.33% vs 20% max). Ad 55 in scope_310 is qualified and allocated its full cap of $73. The remaining budget of $43 is left unallocated because it is insufficient to fully fund the requested test slot in Northeast ($24 per arm plus $12 setup fee requires at least $60, exceeding the available balance)."
+  }
+}

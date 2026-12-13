@@ -1,0 +1,182 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-13T08:30:44.770349+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_597",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=4, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_125",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_597",
+        "delivery_1293",
+        "delivery_1294",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_2717",
+        "outcome-report_2718",
+        "outcome-report_2719",
+        "outcome-report_2720",
+        "scope_642",
+        "secondary-report_1362",
+        "secondary-report_1363",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:30:44.768415+00:00",
+        "case_id": "case_597",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7049,
+        "output_tokens": 763,
+        "thinking_tokens": 0,
+        "total_tokens": 7812,
+        "estimated_cost_usd": 0.004022,
+        "latency_sec": 2.51,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_11\",\n      \"scope\": {\n        \"scope_id\": \"scope_642\"\n      },\n      \"allocation_usd\": 62\n    }\n  ],\n  \"unallocated_budget_usd\": 63,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_642\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": null,\n        \"unit\": \"count\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 2.96,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\","
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": null,
+          "unit": "count",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 12,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1363",
+        "detail": "Ad ad_11 in scope_642 achieved a confirmed late_gift_fulfillment_rate of 3.54%, meeting the <=6.0% limit."
+      },
+      {
+        "source_id": "outcome-report_2719",
+        "detail": "Ad ad_11 in scope_642 confirmed 12 net fulfilled featured Apple units."
+      },
+      {
+        "source_id": "secondary-report_1362",
+        "detail": "Ad ad_09 in scope_642 has a pending primary outcome count with settles_on = 2026-12-20, which is after the as_of date."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_11 in scope_642 is fully qualified with 12 confirmed outcomes and meets the secondary limit, receiving its maximum ad cap allocation of $62. Ad_09 is excluded from immediate rollout allocation because its primary outcome status is pending (settling on 2026-12-20, after as_of), violating the rule requiring confirmed primary status before funding. The remaining $63 of the requested $125 budget is left unallocated because all qualified ad limits have been reached."
+  },
+  "csv_row": {
+    "case_id": "case_597",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_642\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":null,\"unit\":\"count\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1363\",\"detail\":\"Ad ad_11 in scope_642 achieved a confirmed late_gift_fulfillment_rate of 3.54%, meeting the <=6.0% limit.\"},{\"source_id\":\"outcome-report_2719\",\"detail\":\"Ad ad_11 in scope_642 confirmed 12 net fulfilled featured Apple units.\"},{\"source_id\":\"secondary-report_1362\",\"detail\":\"Ad ad_09 in scope_642 has a pending primary outcome count with settles_on = 2026-12-20, which is after the as_of date.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, ad_11 in scope_642 is fully qualified with 12 confirmed outcomes and meets the secondary limit, receiving its maximum ad cap allocation of $62. Ad_09 is excluded from immediate rollout allocation because its primary outcome status is pending (settling on 2026-12-20, after as_of), violating the rule requiring confirmed primary status before funding. The remaining $63 of the requested $125 budget is left unallocated because all qualified ad limits have been reached."
+  }
+}

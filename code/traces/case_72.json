@@ -1,0 +1,223 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "timestamp_utc": "2026-12-13T07:43:01.023754+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Loaded brief flipkart.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91",
+        "apparel-first-order-2747340085716616.jpg",
+        "campaign_19",
+        "case_72",
+        "delivery_1981",
+        "delivery_1982",
+        "delivery_1983",
+        "first-order-offer-953573607005202.jpg",
+        "flipkart",
+        "flipkart.md",
+        "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "media/meesho/first-order-offer-953573607005202.jpg",
+        "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "outcome-report_4162",
+        "outcome-report_4163",
+        "outcome-report_4164",
+        "outcome-report_4165",
+        "outcome-report_4166",
+        "outcome-report_4167",
+        "outcome-report_4168",
+        "pet-accessory-first-order-4829636330599991.jpg",
+        "returning-shopper-offer-1452758810354364.jpg",
+        "scope_1097",
+        "scope_1098",
+        "secondary-report_2047",
+        "secondary-report_2048",
+        "secondary-report_2049"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "result_summary": "Attached cached VLM analysis for 13/13 ads",
+      "ads_with_media_analysis": [
+        "ad_171",
+        "ad_172",
+        "ad_189",
+        "ad_190",
+        "ad_216",
+        "ad_217",
+        "ad_85",
+        "ad_86",
+        "ad_87",
+        "ad_88",
+        "ad_89",
+        "ad_90",
+        "ad_91"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:43:01.021428+00:00",
+        "case_id": "case_72",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9060,
+        "output_tokens": 1076,
+        "thinking_tokens": 0,
+        "total_tokens": 10136,
+        "estimated_cost_usd": 0.005408,
+        "latency_sec": 3.57,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_1097\"\n      },\n      \"allocation_usd\": 120\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_85\",\n      \"scope\": {\n        \"scope_id\": \"scope_1097\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.23,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"first_order_delivery_failure_rate\",\n        \"value\": 6.25,\n        \"unit\": \"percent\",\n        \"status\": \"confirme"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1098"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "ad_91",
+        "proposed_change": "Incorporate specific first-order discount framing and clear value thresholds (e.g., percentage discounts or price anchors starting at specific amounts) inspired by peer brand Meesho's messaging style to set an engagement target.",
+        "reason": "Peer creative from Meesho successfully utilizes explicit value propositions and engagement hooks (such as discount percentages and cash-on-delivery highlights) which can be adapted to set clearer engagement targets for future creative tests within eligible serviceable pin codes.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2047",
+        "detail": "Ad ad_85 in scope_1097 achieved a first-order delivery failure rate of 6.25% (14 out of 224), which meets the <=10% secondary limit."
+      },
+      {
+        "source_id": "outcome-report_4163",
+        "detail": "Ad ad_85 in scope_1097 delivered 147 confirmed first paid delivered eligible app orders at a cost per outcome of USD 5.23."
+      }
+    ],
+    "rationale": "We allocate the full USD 120 budget to ad_85 in scope_1097 (Hyderabad) as it is the top-ranked qualified pair under the cost_per_outcome objective with a confirmed cost per outcome of USD 5.23 and a secondary delivery failure rate of 6.25% (well within the 10% limit). Scope_1098 (Pune) is ineligible (eligible=0), and ad_86 in scope_1097 has a higher cost per outcome (USD 6.46), so no rollout budget is assigned to it. All budget is fully allocated, leaving zero unallocated funds."
+  },
+  "csv_row": {
+    "case_id": "case_72",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1098\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"ad_copy\",\"reference\":\"ad_91\",\"proposed_change\":\"Incorporate specific first-order discount framing and clear value thresholds (e.g., percentage discounts or price anchors starting at specific amounts) inspired by peer brand Meesho's messaging style to set an engagement target.\",\"reason\":\"Peer creative from Meesho successfully utilizes explicit value propositions and engagement hooks (such as discount percentages and cash-on-delivery highlights) which can be adapted to set clearer engagement targets for future creative tests within eligible serviceable pin codes.\",\"source_id\":\"ad_91\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2047\",\"detail\":\"Ad ad_85 in scope_1097 achieved a first-order delivery failure rate of 6.25% (14 out of 224), which meets the <=10% secondary limit.\"},{\"source_id\":\"outcome-report_4163\",\"detail\":\"Ad ad_85 in scope_1097 delivered 147 confirmed first paid delivered eligible app orders at a cost per outcome of USD 5.23.\"}]",
+    "rationale": "We allocate the full USD 120 budget to ad_85 in scope_1097 (Hyderabad) as it is the top-ranked qualified pair under the cost_per_outcome objective with a confirmed cost per outcome of USD 5.23 and a secondary delivery failure rate of 6.25% (well within the 10% limit). Scope_1098 (Pune) is ineligible (eligible=0), and ad_86 in scope_1097 has a higher cost per outcome (USD 6.46), so no rollout budget is assigned to it. All budget is fully allocated, leaving zero unallocated funds."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "timestamp_utc": "2026-12-13T08:15:59.719542+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Loaded brief github.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_500",
+        "as_of": "2026-11-11"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_593",
+        "ad-limit_594",
+        "ad-limit_595",
+        "ad-limit_596",
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "automate-release-notes-1123269653856922.mp4",
+        "campaign_30",
+        "case_500",
+        "delivery_2443",
+        "delivery_2444",
+        "github",
+        "github.md",
+        "media/github/automate-release-notes-1123269653856922.mp4",
+        "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "one-patch-every-repo-1029248403561261.mp4",
+        "outcome-report_5121",
+        "outcome-report_5122",
+        "outcome-report_5123",
+        "outcome-report_5124",
+        "scope_1435",
+        "scope_1436",
+        "secondary-report_2454",
+        "secondary-report_2455"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:15:59.718407+00:00",
+        "case_id": "case_500",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10952,
+        "output_tokens": 1096,
+        "thinking_tokens": 0,
+        "total_tokens": 12048,
+        "estimated_cost_usd": 0.006026,
+        "latency_sec": 3.32,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_1435\"\n      },\n      \"allocation_usd\": 75\n    },\n    {\n      \"ad_variant_id\": \"ad_140\",\n      \"scope\": {\n        \"scope_id\": \"scope_1436\"\n      },\n      \"allocation_usd\": 55\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_1435\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.21,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "cta",
+        "reference": "media_analysis potential_issues",
+        "proposed_change": "Add an explicit Call-to-Action and download/try link at the end of the video matching ad_139.",
+        "reason": "ad_140 lacks an explicit call-to-action or download link at the end of the video, which may depress conversion rates relative to ad_139.",
+        "source_id": "ad-limit_595"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_139 (standard release notes workflow cue)",
+          "ad_187 or ad_202 (explicit result verification cue)"
+        ],
+        "varied": [
+          "ad_copy emphasizing verification cue"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "budget caps"
+        ],
+        "decision_rule": "Switch rollout budget to the verification-cue variant if its workflow verification failure rate is lower and cost per confirmed outcome is superior after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2454",
+        "detail": "ad_139 achieved a confirmed workflow verification failure rate of 9.15% (70/765), meeting the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_2455",
+        "detail": "ad_140 achieved a confirmed workflow verification failure rate of 8.93% (35/392), meeting the <=12% limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and campaign guidelines, both ad-scope pairs (ad_139 in scope_1435 and ad_140 in scope_1436) are fully qualified with confirmed primary and secondary metrics meeting the verification failure rate limit of <=12%. Allocations of $75 for ad_139 and $55 for ad_140 fully exhaust the client's remaining $130 budget in compliance with their respective ad and scope spend caps. No budget remains unallocated. A future test comparing the standard creative against a verification-cue variant (such as ad_187 or ad_202) is proposed to address the draft creative question once approval is granted."
+  },
+  "csv_row": {
+    "case_id": "case_500",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"allocation_usd\":55}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.15,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_140\",\"element\":\"cta\",\"reference\":\"media_analysis potential_issues\",\"proposed_change\":\"Add an explicit Call-to-Action and download/try link at the end of the video matching ad_139.\",\"reason\":\"ad_140 lacks an explicit call-to-action or download link at the end of the video, which may depress conversion rates relative to ad_139.\",\"source_id\":\"ad-limit_595\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 (standard release notes workflow cue)\",\"ad_187 or ad_202 (explicit result verification cue)\"],\"varied\":[\"ad_copy emphasizing verification cue\"],\"held_fixed\":[\"audience\",\"platform\",\"budget caps\"],\"decision_rule\":\"Switch rollout budget to the verification-cue variant if its workflow verification failure rate is lower and cost per confirmed outcome is superior after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2454\",\"detail\":\"ad_139 achieved a confirmed workflow verification failure rate of 9.15% (70/765), meeting the <=12% limit.\"},{\"source_id\":\"secondary-report_2455\",\"detail\":\"ad_140 achieved a confirmed workflow verification failure rate of 8.93% (35/392), meeting the <=12% limit.\"}]",
+    "rationale": "Following the deterministic budget baseline and campaign guidelines, both ad-scope pairs (ad_139 in scope_1435 and ad_140 in scope_1436) are fully qualified with confirmed primary and secondary metrics meeting the verification failure rate limit of <=12%. Allocations of $75 for ad_139 and $55 for ad_140 fully exhaust the client's remaining $130 budget in compliance with their respective ad and scope spend caps. No budget remains unallocated. A future test comparing the standard creative against a verification-cue variant (such as ad_187 or ad_202) is proposed to address the draft creative question once approval is granted."
+  }
+}

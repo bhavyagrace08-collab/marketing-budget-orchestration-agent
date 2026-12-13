@@ -1,0 +1,210 @@
+{
+  "case_id": "case_141",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "timestamp_utc": "2026-12-13T07:47:45.845759+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Loaded brief chagee.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_141",
+        "as_of": "2026-07-26"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_101",
+        "ad_102",
+        "ad_103",
+        "ad_104",
+        "ad_105",
+        "ad_106",
+        "ad_175",
+        "ad_176",
+        "campaign_22",
+        "case_141",
+        "chagee",
+        "chagee.md",
+        "delivery_903",
+        "delivery_904",
+        "delivery_905",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "mint-series-drinks-preview-1803877917548951.jpg",
+        "outcome-report_1834",
+        "outcome-report_1835",
+        "outcome-report_1836",
+        "outcome-report_1837",
+        "outcome-report_1838",
+        "outcome-report_1839",
+        "scope_387",
+        "scope_388",
+        "secondary-report_972",
+        "secondary-report_973",
+        "secondary-report_974",
+        "tiramisu-teas-1-1714832280077078-01.jpg",
+        "tiramisu-teas-1-1714832280077078-02.jpg",
+        "tiramisu-teas-1-1714832280077078-03.jpg",
+        "tiramisu-teas-2-1891550318706123-03.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/8 ads",
+      "ads_with_media_analysis": [
+        "ad_101",
+        "ad_102",
+        "ad_105",
+        "ad_175",
+        "ad_176"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:47:45.843359+00:00",
+        "case_id": "case_141",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7881,
+        "output_tokens": 979,
+        "thinking_tokens": 0,
+        "total_tokens": 8860,
+        "estimated_cost_usd": 0.004812,
+        "latency_sec": 3.0,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_387\"\n      },\n      \"allocation_usd\": 135\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_101\",\n      \"scope\": {\n        \"scope_id\": \"scope_387\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.62,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"paid_pickup_cancellation_rate\",\n        \"value\": 6.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_388"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_387",
+        "detail": "Scope 387 is eligible with max spend USD 135."
+      },
+      {
+        "source_id": "scope_388",
+        "detail": "Scope 388 is ineligible (eligible = 0)."
+      },
+      {
+        "source_id": "delivery_904",
+        "detail": "Ad ad_101 in scope_387 achieved a confirmed cost per outcome of USD 5.62 and met the secondary cancellation limit of 6.0% <= 8.0%."
+      },
+      {
+        "source_id": "delivery_903",
+        "detail": "Ad ad_102 in scope_387 failed the secondary cancellation limit with 9.0% > 8.0%."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and explicit campaign rules, ad_101 in scope_387 is fully qualified as its primary status is confirmed, secondary cancellation rate is 6.0% (meeting the <= 8% limit), and its eligible scope cap is USD 135. Ad_102 in scope_387 failed the secondary cancellation rate limit (9.0% > 8.0%) and is disqualified. Ad_102 in scope_388 is located in an ineligible scope (eligible = 0). Therefore, the entire USD 135 budget is allocated to ad_101 in scope_387."
+  },
+  "csv_row": {
+    "case_id": "case_141",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_387\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_387\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_387\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_388\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_387\",\"detail\":\"Scope 387 is eligible with max spend USD 135.\"},{\"source_id\":\"scope_388\",\"detail\":\"Scope 388 is ineligible (eligible = 0).\"},{\"source_id\":\"delivery_904\",\"detail\":\"Ad ad_101 in scope_387 achieved a confirmed cost per outcome of USD 5.62 and met the secondary cancellation limit of 6.0% <= 8.0%.\"},{\"source_id\":\"delivery_903\",\"detail\":\"Ad ad_102 in scope_387 failed the secondary cancellation limit with 9.0% > 8.0%.\"}]",
+    "rationale": "Following the deterministic budget baseline and explicit campaign rules, ad_101 in scope_387 is fully qualified as its primary status is confirmed, secondary cancellation rate is 6.0% (meeting the <= 8% limit), and its eligible scope cap is USD 135. Ad_102 in scope_387 failed the secondary cancellation rate limit (9.0% > 8.0%) and is disqualified. Ad_102 in scope_388 is located in an ineligible scope (eligible = 0). Therefore, the entire USD 135 budget is allocated to ad_101 in scope_387."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "case_id": "case_576",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "timestamp_utc": "2026-12-13T08:21:23.221629+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Loaded brief fanout.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_576",
+        "as_of": "2026-04-08"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_452",
+        "ad-limit_453",
+        "ad-limit_454",
+        "ad-limit_455",
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62",
+        "campaign_13",
+        "case_576",
+        "delivery_1880",
+        "delivery_1881",
+        "fanout",
+        "fanout.md",
+        "outcome-report_3952",
+        "outcome-report_3953",
+        "outcome-report_3954",
+        "outcome-report_3955",
+        "scope_1031",
+        "scope_1032",
+        "secondary-report_1949",
+        "secondary-report_1950"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Attached cached VLM analysis for 0/7 ads",
+      "ads_with_media_analysis": []
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:21:23.219948+00:00",
+        "case_id": "case_576",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 5485,
+        "output_tokens": 763,
+        "thinking_tokens": 0,
+        "total_tokens": 6248,
+        "estimated_cost_usd": 0.003553,
+        "latency_sec": 2.66,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_61\",\n      \"scope\": {\n        \"scope_id\": \"scope_1032\"\n      },\n      \"allocation_usd\": 67\n    }\n  ],\n  \"unallocated_budget_usd\": 68,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_58\",\n      \"scope\": {\n        \"scope_id\": \"scope_1031\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.9,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"two_channel_publication_failure_rate\",\n        \"value\": 8.75,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1031"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_453",
+        "detail": "ad_58 in scope_1031 has remaining_capacity = 0 and max_spend_usd = 0.0 as of 2026-04-07, making it unqualified for rollout allocation."
+      },
+      {
+        "source_id": "ad-limit_455",
+        "detail": "ad_61 in scope_1032 has an approved local backup capacity cap of USD 67.0 effective by cutoff."
+      }
+    ],
+    "rationale": "Following deterministic baseline instructions, ad_58 in scope_1031 is excluded from rollout allocation because its active ad limit has a max spend of 0.0 USD (remaining_capacity = 0) as of 2026-04-07. Ad_61 in scope_1032 is fully qualified and meets all criteria with a confirmed primary cost per outcome of USD 7.17 and a secondary failure rate of 9.21% (passing the <= 12% limit). We allocate its maximum cap of USD 67.0. The remaining USD 68.0 of the total USD 135.0 request budget is left unallocated because all other available qualified pair capacity has been exhausted."
+  },
+  "csv_row": {
+    "case_id": "case_576",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1032\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1031\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1032\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_453\",\"detail\":\"ad_58 in scope_1031 has remaining_capacity = 0 and max_spend_usd = 0.0 as of 2026-04-07, making it unqualified for rollout allocation.\"},{\"source_id\":\"ad-limit_455\",\"detail\":\"ad_61 in scope_1032 has an approved local backup capacity cap of USD 67.0 effective by cutoff.\"}]",
+    "rationale": "Following deterministic baseline instructions, ad_58 in scope_1031 is excluded from rollout allocation because its active ad limit has a max spend of 0.0 USD (remaining_capacity = 0) as of 2026-04-07. Ad_61 in scope_1032 is fully qualified and meets all criteria with a confirmed primary cost per outcome of USD 7.17 and a secondary failure rate of 9.21% (passing the <= 12% limit). We allocate its maximum cap of USD 67.0. The remaining USD 68.0 of the total USD 135.0 request budget is left unallocated because all other available qualified pair capacity has been exhausted."
+  }
+}

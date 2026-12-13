@@ -1,0 +1,226 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "timestamp_utc": "2026-12-13T08:19:39.819812+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Loaded brief target.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_550",
+        "as_of": "2026-12-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_550",
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145",
+        "airpods-max-product-still-1136690552479592.jpg",
+        "airpods-max-sound-waves-3648227128660176.jpg",
+        "apple-holiday-assortment-1332346628909092.jpg",
+        "apple-watch-series-12-1413050974101019.jpg",
+        "campaign_02",
+        "case_550",
+        "delivery_529",
+        "delivery_530",
+        "delivery_531",
+        "garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "outcome-report_1113",
+        "outcome-report_1114",
+        "outcome-report_1115",
+        "outcome-report_1116",
+        "outcome-report_1117",
+        "outcome-report_1118",
+        "scope_131",
+        "scope_132",
+        "secondary-report_618",
+        "secondary-report_619",
+        "secondary-report_620",
+        "target",
+        "target.md"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_06",
+        "ad_07",
+        "ad_08",
+        "ad_09",
+        "ad_10",
+        "ad_11",
+        "ad_145"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:19:39.818591+00:00",
+        "case_id": "case_550",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8933,
+        "output_tokens": 1187,
+        "thinking_tokens": 0,
+        "total_tokens": 10120,
+        "estimated_cost_usd": 0.005647,
+        "latency_sec": 3.35,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_145\",\n      \"scope\": {\n        \"scope_id\": \"scope_131\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_09\",\n      \"scope\": {\n        \"scope_id\": \"scope_131\"\n      },\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 91,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"late_gift_fulfillment_rate\",\n        \"value\": 5.49,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_132"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 189,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line of ad copy (Arm A: standard copy mentioning Target Circle Card; Arm B: added prompt to check holiday pickup availability)"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_145) significantly outperformed Arm A (ad_09) in Twin Cities (scope_131) under objective max_confirmed_outcomes, generating 154 confirmed outcomes at $5.61 cost per outcome compared to Arm A's 91 confirmed outcomes at $9.50 cost per outcome. Both arms successfully met the secondary limit constraint for late_gift_fulfillment_rate (5.36% and 5.49% respectively against a 6.0% maximum limit)."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_619",
+        "detail": "Ad_145 achieved a late gift fulfillment rate of 5.36% (numerator 42, denominator 784), meeting the required <= 6% limit."
+      },
+      {
+        "source_id": "secondary-report_618",
+        "detail": "Ad_09 achieved a late gift fulfillment rate of 5.49% (numerator 35, denominator 637), meeting the required <= 6% limit."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and campaign objectives, the rollout budget of $125 is allocated entirely to ad_145 within scope_131 (Twin Cities). Ad_145 successfully completed the A/B test (ab-test_550) against control ad_09, generating 154 confirmed net fulfilled featured Apple units compared to ad_09's 91 units while maintaining a late gift fulfillment rate of 5.36% (well below the 6% limit). Scope_132 (Chicago) is marked ineligible (eligible = 0) and thus excluded from immediate rollout allocation. All available budget is fully utilized by the top-ranked qualified pair."
+  },
+  "csv_row": {
+    "case_id": "case_550",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_131\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_131\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_131\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.36,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_132\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":189,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_550\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening line of ad copy (Arm A: standard copy mentioning Target Circle Card; Arm B: added prompt to check holiday pickup availability)\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm B (ad_145) significantly outperformed Arm A (ad_09) in Twin Cities (scope_131) under objective max_confirmed_outcomes, generating 154 confirmed outcomes at $5.61 cost per outcome compared to Arm A's 91 confirmed outcomes at $9.50 cost per outcome. Both arms successfully met the secondary limit constraint for late_gift_fulfillment_rate (5.36% and 5.49% respectively against a 6.0% maximum limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_619\",\"detail\":\"Ad_145 achieved a late gift fulfillment rate of 5.36% (numerator 42, denominator 784), meeting the required <= 6% limit.\"},{\"source_id\":\"secondary-report_618\",\"detail\":\"Ad_09 achieved a late gift fulfillment rate of 5.49% (numerator 35, denominator 637), meeting the required <= 6% limit.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and campaign objectives, the rollout budget of $125 is allocated entirely to ad_145 within scope_131 (Twin Cities). Ad_145 successfully completed the A/B test (ab-test_550) against control ad_09, generating 154 confirmed net fulfilled featured Apple units compared to ad_09's 91 units while maintaining a late gift fulfillment rate of 5.36% (well below the 6% limit). Scope_132 (Chicago) is marked ineligible (eligible = 0) and thus excluded from immediate rollout allocation. All available budget is fully utilized by the top-ranked qualified pair."
+  }
+}

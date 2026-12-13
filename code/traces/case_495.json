@@ -1,0 +1,197 @@
+{
+  "case_id": "case_495",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "timestamp_utc": "2026-12-13T08:15:40.329782+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded brief linkedin.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_495",
+        "as_of": "2026-08-25"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_589",
+        "ad-limit_590",
+        "ad-limit_591",
+        "ad-limit_592",
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184",
+        "campaign_28",
+        "case_495",
+        "delivery_2441",
+        "delivery_2442",
+        "designed-to-work-1117316390974202.jpg",
+        "linkedin",
+        "linkedin.md",
+        "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "outcome-report_5117",
+        "outcome-report_5118",
+        "outcome-report_5119",
+        "outcome-report_5120",
+        "scope_1433",
+        "scope_1434",
+        "secondary-report_2452",
+        "secondary-report_2453",
+        "views-without-conversions-1132163459198338.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:15:40.327609+00:00",
+        "case_id": "case_495",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6741,
+        "output_tokens": 982,
+        "thinking_tokens": 0,
+        "total_tokens": 7723,
+        "estimated_cost_usd": 0.004477,
+        "latency_sec": 2.86,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1433\"\n      },\n      \"allocation_usd\": 70\n    },\n    {\n      \"ad_variant_id\": \"ad_132\",\n      \"scope\": {\n        \"scope_id\": \"scope_1434\"\n      },\n      \"allocation_usd\": 50\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_131\",\n      \"scope\": {\n        \"scope_id\": \"scope_1433\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.5,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131",
+          "ad_184"
+        ],
+        "varied": [
+          "draft-to-publish step position relative to high-level benefit"
+        ],
+        "held_fixed": [
+          "targeting scopes",
+          "platform",
+          "budget caps"
+        ],
+        "decision_rule": "Switch rollout allocation to the variant yielding lower cost per confirmed verified first sandbox campaign published while maintaining failure rate <= 10% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2452",
+        "detail": "Ad 131 in scope 1433 achieved a confirmed first_sandbox_publish_failure_rate of 8.33%, meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_2453",
+        "detail": "Ad 132 in scope 1434 achieved a confirmed first_sandbox_publish_failure_rate of 6.94%, meeting the 10% limit."
+      }
+    ],
+    "rationale": "Both ad-scope pairs (ad_131 in scope_1433 and ad_132 in scope_1434) are fully qualified, meeting their primary confirmed outcome status and passing the secondary failure rate threshold (<10%). Following the deterministic budget baseline and objective of minimizing cost per outcome, ad_131 is funded up to its current ad cap of $70 (within scope_1433's cap of $105), and ad_132 is funded up to its ad cap of $50 (within scope_1434's cap of $85). This completely exhausts the $120 client budget with zero unallocated funds. A future comparison is proposed to test whether placing the draft-to-publish step before the high-level benefit improves conversion performance."
+  },
+  "csv_row": {
+    "case_id": "case_495",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1433\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1434\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1433\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1434\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_131\",\"ad_184\"],\"varied\":[\"draft-to-publish step position relative to high-level benefit\"],\"held_fixed\":[\"targeting scopes\",\"platform\",\"budget caps\"],\"decision_rule\":\"Switch rollout allocation to the variant yielding lower cost per confirmed verified first sandbox campaign published while maintaining failure rate <= 10% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2452\",\"detail\":\"Ad 131 in scope 1433 achieved a confirmed first_sandbox_publish_failure_rate of 8.33%, meeting the 10% limit.\"},{\"source_id\":\"secondary-report_2453\",\"detail\":\"Ad 132 in scope 1434 achieved a confirmed first_sandbox_publish_failure_rate of 6.94%, meeting the 10% limit.\"}]",
+    "rationale": "Both ad-scope pairs (ad_131 in scope_1433 and ad_132 in scope_1434) are fully qualified, meeting their primary confirmed outcome status and passing the secondary failure rate threshold (<10%). Following the deterministic budget baseline and objective of minimizing cost per outcome, ad_131 is funded up to its current ad cap of $70 (within scope_1433's cap of $105), and ad_132 is funded up to its ad cap of $50 (within scope_1434's cap of $85). This completely exhausts the $120 client budget with zero unallocated funds. A future comparison is proposed to test whether placing the draft-to-publish step before the high-level benefit improves conversion performance."
+  }
+}

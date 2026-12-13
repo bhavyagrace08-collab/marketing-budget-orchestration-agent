@@ -1,0 +1,200 @@
+{
+  "case_id": "case_474",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "timestamp_utc": "2026-12-13T08:13:58.701878+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_474",
+        "as_of": "2026-06-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_474",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_474",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_681",
+        "delivery_682",
+        "delivery_683",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_1417",
+        "outcome-report_1418",
+        "outcome-report_1419",
+        "outcome-report_1420",
+        "outcome-report_1421",
+        "outcome-report_1422",
+        "scope_231",
+        "scope_232",
+        "secondary-report_777",
+        "secondary-report_778",
+        "secondary-report_779"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:13:58.699379+00:00",
+        "case_id": "case_474",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8719,
+        "output_tokens": 981,
+        "thinking_tokens": 0,
+        "total_tokens": 9700,
+        "estimated_cost_usd": 0.005068,
+        "latency_sec": 3.41,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_124', 'scope_232')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_182\",\n      \"scope\": {\n        \"scope_id\": \"scope_231\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_231\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 3725.68,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 6.61,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_124', 'scope_232')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3725.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6749.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm A (ad_123) spent USD 642.32, generated 104 confirmed outcomes with a net value of USD 3,725.68 and a return rate of 6.61% (passing the <=8% limit). Arm B (ad_182) spent USD 642.32, generated 176 confirmed outcomes with a higher net value of USD 6,749.68 and a return rate of 7.53% (also passing the <=8% limit)."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_778",
+        "detail": "ad_182 achieved a confirmed return rate of 7.53% (56 returns out of 744 orders), meeting the 8% limit."
+      },
+      {
+        "source_id": "ab-test_474",
+        "detail": "A/B test comparison confirms ad_182 outperformed ad_123 on net value (USD 6,749.68 vs USD 3,725.68) while keeping return rates within limits."
+      }
+    ],
+    "rationale": "The A/B test report confirms that the proposed creative edit (ad_182) successfully increased net contribution in New York (scope_231) to USD 6,749.68 while maintaining a return rate of 7.53% (below the 8% limit). Following the deterministic baseline and ranking rules, the entire USD 155 budget is allocated to ad_182 in scope_231, fully satisfying its cap with no remaining unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_474",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_231\"},\"primary\":{\"name\":\"net_value\",\"value\":3725.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"primary\":{\"name\":\"net_value\",\"value\":6749.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_474\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm A (ad_123) spent USD 642.32, generated 104 confirmed outcomes with a net value of USD 3,725.68 and a return rate of 6.61% (passing the <=8% limit). Arm B (ad_182) spent USD 642.32, generated 176 confirmed outcomes with a higher net value of USD 6,749.68 and a return rate of 7.53% (also passing the <=8% limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_778\",\"detail\":\"ad_182 achieved a confirmed return rate of 7.53% (56 returns out of 744 orders), meeting the 8% limit.\"},{\"source_id\":\"ab-test_474\",\"detail\":\"A/B test comparison confirms ad_182 outperformed ad_123 on net value (USD 6,749.68 vs USD 3,725.68) while keeping return rates within limits.\"}]",
+    "rationale": "The A/B test report confirms that the proposed creative edit (ad_182) successfully increased net contribution in New York (scope_231) to USD 6,749.68 while maintaining a return rate of 7.53% (below the 8% limit). Following the deterministic baseline and ranking rules, the entire USD 155 budget is allocated to ad_182 in scope_231, fully satisfying its cap with no remaining unallocated budget."
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "case_id": "case_449",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "timestamp_utc": "2026-12-13T08:11:35.408343+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_449",
+        "as_of": "2026-09-26"
+      },
+      "result_summary": "scopes=2, deliveries=4, outcomes=8, secondary=4, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_449",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_449",
+        "delivery_643",
+        "delivery_644",
+        "delivery_645",
+        "delivery_646",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_1341",
+        "outcome-report_1342",
+        "outcome-report_1343",
+        "outcome-report_1344",
+        "outcome-report_1345",
+        "outcome-report_1346",
+        "outcome-report_1347",
+        "outcome-report_1348",
+        "scope_206",
+        "scope_207",
+        "secondary-report_737",
+        "secondary-report_738",
+        "secondary-report_739",
+        "secondary-report_740"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:11:35.405534+00:00",
+        "case_id": "case_449",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9041,
+        "output_tokens": 1299,
+        "thinking_tokens": 0,
+        "total_tokens": 10340,
+        "estimated_cost_usd": 0.00596,
+        "latency_sec": 3.52,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_173\",\n      \"scope\": {\n        \"scope_id\": \"scope_206\"\n      },\n      \"allocation_usd\": 125\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_173\",\n      \"scope\": {\n        \"scope_id\": \"scope_206\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.32,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_air_monarch_iv_return_rate\",\n        \"value\": 9.17,\n        \"unit\": \"percent\",\n        \"status\": \"confir"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_207"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_449",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "First sentence added to caption: “Check available Air Monarch IV sizes before ordering.”"
+        ],
+        "held_fixed": [
+          "Design controls and observed settings",
+          "Offer and CTA",
+          "Same media and original body copy",
+          "Same market, channel and delivery dates",
+          "Mutually exclusive assignment roster and matched audit window"
+        ],
+        "finding": "Arm 01 (ad_92, control) spent USD 638.85 across 46,312 impressions, generating 65 confirmed retained outcomes at a cost per outcome of USD 9.83 with a return rate of 9.35% (passing the <=10% limit). Arm 02 (ad_173, treatment) spent USD 638.85 across 46,312 impressions, generating 120 confirmed retained outcomes at a cost per outcome of USD 5.32 with a return rate of 9.17% (passing the <=10% limit). The test supports the effectiveness of adding size availability messaging to reduce cost per retained order."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_449",
+        "detail": "Completed A/B test ab-test_449 confirms that ad_173 achieved a lower cost per outcome (USD 5.32) compared to control ad_92 (USD 9.83) while keeping return rates below the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_738",
+        "detail": "Secondary return rate report for delivery_644 confirms 30 returns out of 330 orders (9.09%)."
+      },
+      {
+        "source_id": "secondary-report_739",
+        "detail": "Secondary return rate report for delivery_645 confirms 20 returns out of 215 orders (9.30%)."
+      }
+    ],
+    "rationale": "The completed A/B test (ab-test_449) clearly demonstrates that ad_173 outperforms the control ad_92 in California (scope_206) with a superior cost per retained outcome (USD 5.32 vs USD 9.83) while successfully meeting the secondary return rate limit (9.17% vs 10% limit). Following the deterministic budget baseline and ranking rules, the full request budget of USD 125 is allocated to ad_173 in scope_206 up to its cap. New York (scope_207) remains ineligible per scope configuration."
+  },
+  "csv_row": {
+    "case_id": "case_449",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_173\",\"scope\":{\"scope_id\":\"scope_206\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_173\",\"scope\":{\"scope_id\":\"scope_206\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_206\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":9.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_207\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":9.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_449\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"First sentence added to caption: “Check available Air Monarch IV sizes before ordering.”\"],\"held_fixed\":[\"Design controls and observed settings\",\"Offer and CTA\",\"Same media and original body copy\",\"Same market, channel and delivery dates\",\"Mutually exclusive assignment roster and matched audit window\"],\"finding\":\"Arm 01 (ad_92, control) spent USD 638.85 across 46,312 impressions, generating 65 confirmed retained outcomes at a cost per outcome of USD 9.83 with a return rate of 9.35% (passing the <=10% limit). Arm 02 (ad_173, treatment) spent USD 638.85 across 46,312 impressions, generating 120 confirmed retained outcomes at a cost per outcome of USD 5.32 with a return rate of 9.17% (passing the <=10% limit). The test supports the effectiveness of adding size availability messaging to reduce cost per retained order.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_449\",\"detail\":\"Completed A/B test ab-test_449 confirms that ad_173 achieved a lower cost per outcome (USD 5.32) compared to control ad_92 (USD 9.83) while keeping return rates below the 10% limit.\"},{\"source_id\":\"secondary-report_738\",\"detail\":\"Secondary return rate report for delivery_644 confirms 30 returns out of 330 orders (9.09%).\"},{\"source_id\":\"secondary-report_739\",\"detail\":\"Secondary return rate report for delivery_645 confirms 20 returns out of 215 orders (9.30%).\"}]",
+    "rationale": "The completed A/B test (ab-test_449) clearly demonstrates that ad_173 outperforms the control ad_92 in California (scope_206) with a superior cost per retained outcome (USD 5.32 vs USD 9.83) while successfully meeting the secondary return rate limit (9.17% vs 10% limit). Following the deterministic budget baseline and ranking rules, the full request budget of USD 125 is allocated to ad_173 in scope_206 up to its cap. New York (scope_207) remains ineligible per scope configuration."
+  }
+}

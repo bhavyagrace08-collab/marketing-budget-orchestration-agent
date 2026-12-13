@@ -1,0 +1,212 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "timestamp_utc": "2026-12-13T07:43:49.868913+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Loaded brief cursor.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_82",
+        "as_of": "2026-10-06"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_489",
+        "ad-limit_490",
+        "ad-limit_491",
+        "ad-limit_492",
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207",
+        "campaign_29",
+        "case_82",
+        "cursor",
+        "cursor.md",
+        "delivery_2376",
+        "delivery_2377",
+        "demo-first-review-1533986461599660.mp4",
+        "media/cursor/demo-first-review-1533986461599660.mp4",
+        "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "outcome-report_4987",
+        "outcome-report_4988",
+        "outcome-report_4989",
+        "outcome-report_4990",
+        "review-agent-work-faster-1594766782215046.mp4",
+        "scope_1381",
+        "scope_1382",
+        "secondary-report_2387",
+        "secondary-report_2388"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_135",
+        "ad_136",
+        "ad_137",
+        "ad_138",
+        "ad_185",
+        "ad_186",
+        "ad_206",
+        "ad_207"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:43:49.866422+00:00",
+        "case_id": "case_82",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11229,
+        "output_tokens": 1084,
+        "thinking_tokens": 0,
+        "total_tokens": 12313,
+        "estimated_cost_usd": 0.006079,
+        "latency_sec": 3.58,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_1381\"\n      },\n      \"allocation_usd\": 72\n    },\n    {\n      \"ad_variant_id\": \"ad_136\",\n      \"scope\": {\n        \"scope_id\": \"scope_1382\"\n      },\n      \"allocation_usd\": 53\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_135\",\n      \"scope\": {\n        \"scope_id\": \"scope_1381\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.09,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "allocation_usd": 53
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "draft creative question: should the ad show a passing test result before the demo preview?",
+        "proposed_change": "Incorporate a passing test result display before the demo preview in future creative variants.",
+        "reason": "Addresses the client's creative testing question regarding whether showing a passing test result upfront improves review conversion.",
+        "source_id": null
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_136 (Standard demo preview)",
+          "New variant (Passing test result before demo preview)"
+        ],
+        "varied": [
+          "creative ad_copy / media intro showing test results"
+        ],
+        "held_fixed": [
+          "target audience",
+          "platform",
+          "budget and placement constraints"
+        ],
+        "decision_rule": "Switch rollout budget to the new variant if it achieves a lower cost per outcome while keeping first_exercise_test_failure_rate <= 12% after both arms settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2387",
+        "detail": "Ad ad_135 in scope_1381 achieved a confirmed cost per outcome of $5.09 and a test failure rate of 9.09%, meeting the <= 12% limit."
+      },
+      {
+        "source_id": "secondary-report_2388",
+        "detail": "Ad ad_136 in scope_1382 achieved a confirmed cost per outcome of $8.15 and a test failure rate of 10.47%, meeting the <= 12% limit."
+      }
+    ],
+    "rationale": "Both ad_135 (scope_1381) and ad_136 (scope_1382) are fully qualified with confirmed primary and secondary metrics meeting all limit requirements. Following the deterministic budget baseline and filling from best to worst cost per outcome, ad_135 receives its full active ad limit cap of $72 and ad_136 receives its full active ad limit cap of $53, fully exhausting the $125 budget request with $0 unallocated. A future comparison testing the second variant with an upfront passing test result is proposed to address the client's draft creative question once approval is granted."
+  },
+  "csv_row": {
+    "case_id": "case_82",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1381\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1382\"},\"allocation_usd\":53}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1381\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1382\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"ad_copy\",\"reference\":\"draft creative question: should the ad show a passing test result before the demo preview?\",\"proposed_change\":\"Incorporate a passing test result display before the demo preview in future creative variants.\",\"reason\":\"Addresses the client's creative testing question regarding whether showing a passing test result upfront improves review conversion.\",\"source_id\":null}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_136 (Standard demo preview)\",\"New variant (Passing test result before demo preview)\"],\"varied\":[\"creative ad_copy / media intro showing test results\"],\"held_fixed\":[\"target audience\",\"platform\",\"budget and placement constraints\"],\"decision_rule\":\"Switch rollout budget to the new variant if it achieves a lower cost per outcome while keeping first_exercise_test_failure_rate <= 12% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2387\",\"detail\":\"Ad ad_135 in scope_1381 achieved a confirmed cost per outcome of $5.09 and a test failure rate of 9.09%, meeting the <= 12% limit.\"},{\"source_id\":\"secondary-report_2388\",\"detail\":\"Ad ad_136 in scope_1382 achieved a confirmed cost per outcome of $8.15 and a test failure rate of 10.47%, meeting the <= 12% limit.\"}]",
+    "rationale": "Both ad_135 (scope_1381) and ad_136 (scope_1382) are fully qualified with confirmed primary and secondary metrics meeting all limit requirements. Following the deterministic budget baseline and filling from best to worst cost per outcome, ad_135 receives its full active ad limit cap of $72 and ad_136 receives its full active ad limit cap of $53, fully exhausting the $125 budget request with $0 unallocated. A future comparison testing the second variant with an upfront passing test result is proposed to address the client's draft creative question once approval is granted."
+  }
+}

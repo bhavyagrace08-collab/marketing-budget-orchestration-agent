@@ -1,0 +1,173 @@
+{
+  "case_id": "case_114",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "timestamp_utc": "2026-12-13T07:45:47.882534+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "result_summary": "Loaded brief amazon.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_114",
+        "as_of": "2026-07-01"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=5, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_80",
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84",
+        "amazon",
+        "amazon.md",
+        "campaign_18",
+        "case_114",
+        "delivery_880",
+        "delivery_881",
+        "grocery-feeding-a-household-1075967455322605.mp4",
+        "grocery-fiber-staples-1651592216504856.mp4",
+        "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "outcome-report_1779",
+        "outcome-report_1780",
+        "outcome-report_1781",
+        "outcome-report_1782",
+        "outcome-report_1783",
+        "scope_372",
+        "secondary-report_949",
+        "secondary-report_950"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_170",
+        "ad_220",
+        "ad_221",
+        "ad_81",
+        "ad_82",
+        "ad_83",
+        "ad_84"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:45:47.879927+00:00",
+        "case_id": "case_114",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9965,
+        "output_tokens": 710,
+        "thinking_tokens": 0,
+        "total_tokens": 10675,
+        "estimated_cost_usd": 0.004764,
+        "latency_sec": 2.66,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_81\",\n      \"scope\": {\n        \"scope_id\": \"scope_372\"\n      },\n      \"allocation_usd\": 160\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_81\",\n      \"scope\": {\n        \"scope_id\": \"scope_372\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.43,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"substitution_rate\",\n        \"value\": 7.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"opera"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_372"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_372"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_372"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_1783",
+        "detail": "Ad ad_81 achieved 21 confirmed fulfilled first grocery orders in scope_372 with a confirmed cost per outcome of $5.43."
+      },
+      {
+        "source_id": "outcome-report_1781",
+        "detail": "Ad ad_82 achieved 12 confirmed fulfilled first grocery orders in scope_372 with a confirmed cost per outcome of $9.51."
+      }
+    ],
+    "rationale": "Ad variant ad_81 in scope_372 is fully qualified with confirmed primary and secondary metrics (cost per outcome of $5.43 and substitution rate of 7.89%, meeting the <= 10% limit) and comfortably exceeds the 10 confirmed outcomes requirement with 21 confirmed outcomes. Ranking by cost_per_outcome makes ad_81 the best-performing option compared to ad_82 ($9.51 cost per outcome). The remaining requested budget of $160 is allocated entirely to ad_81 up to its maximum allowed cap for this scope, leaving 0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_114",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_372\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_1783\",\"detail\":\"Ad ad_81 achieved 21 confirmed fulfilled first grocery orders in scope_372 with a confirmed cost per outcome of $5.43.\"},{\"source_id\":\"outcome-report_1781\",\"detail\":\"Ad ad_82 achieved 12 confirmed fulfilled first grocery orders in scope_372 with a confirmed cost per outcome of $9.51.\"}]",
+    "rationale": "Ad variant ad_81 in scope_372 is fully qualified with confirmed primary and secondary metrics (cost per outcome of $5.43 and substitution rate of 7.89%, meeting the <= 10% limit) and comfortably exceeds the 10 confirmed outcomes requirement with 21 confirmed outcomes. Ranking by cost_per_outcome makes ad_81 the best-performing option compared to ad_82 ($9.51 cost per outcome). The remaining requested budget of $160 is allocated entirely to ad_81 up to its maximum allowed cap for this scope, leaving 0 unallocated."
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "case_id": "case_05",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-07",
+  "timestamp_utc": "2026-12-12T18:39:46.390875+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded brief cadbury.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_05",
+        "as_of": "2026-12-07"
+      },
+      "result_summary": "scopes=4, deliveries=20, outcomes=40, secondary=20, ad_limits=0, ab_tests=0, video_segments=40",
+      "record_ids": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23",
+        "cadbury",
+        "cadbury.md",
+        "campaign_04",
+        "case_05",
+        "christmas-gifts-delivered-1155160400293009.jpg",
+        "delivery_65",
+        "delivery_66",
+        "delivery_67",
+        "delivery_68",
+        "delivery_69",
+        "delivery_70",
+        "delivery_71",
+        "delivery_72",
+        "delivery_73",
+        "delivery_74",
+        "delivery_75",
+        "delivery_76",
+        "delivery_77",
+        "delivery_78",
+        "delivery_79",
+        "delivery_80",
+        "delivery_81",
+        "delivery_82",
+        "delivery_83",
+        "delivery_84",
+        "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "outcome-report_129",
+        "outcome-report_130",
+        "outcome-report_131",
+        "outcome-report_132",
+        "outcome-report_133",
+        "outcome-report_134",
+        "outcome-report_135",
+        "outcome-report_136",
+        "outcome-report_137",
+        "outcome-report_138",
+        "outcome-report_139",
+        "outcome-report_140",
+        "outcome-report_141",
+        "outcome-report_142",
+        "outcome-report_143",
+        "outcome-report_144",
+        "outcome-report_145",
+        "outcome-report_146",
+        "outcome-report_147",
+        "outcome-report_148",
+        "outcome-report_149",
+        "outcome-report_150",
+        "outcome-report_151",
+        "outcome-report_152",
+        "outcome-report_153",
+        "outcome-report_154",
+        "outcome-report_155",
+        "outcome-report_156",
+        "outcome-report_157",
+        "outcome-report_158",
+        "outcome-report_159",
+        "outcome-report_160",
+        "outcome-report_161",
+        "outcome-report_162",
+        "outcome-report_163",
+        "outcome-report_164",
+        "outcome-report_165",
+        "outcome-report_166",
+        "outcome-report_167",
+        "outcome-report_168",
+        "scope_117",
+        "scope_33",
+        "scope_67",
+        "scope_88",
+        "secondary-report_72",
+        "secondary-report_73",
+        "secondary-report_74",
+        "secondary-report_76",
+        "secondary-report_77",
+        "secondary-report_78",
+        "secondary-report_79",
+        "secondary-report_80",
+        "secondary-report_81",
+        "secondary-report_82",
+        "secondary-report_83",
+        "secondary-report_84",
+        "secondary-report_85",
+        "secondary-report_87",
+        "secondary-report_88",
+        "secondary-report_89",
+        "secondary-report_90",
+        "secondary-report_91",
+        "secondary-report_92",
+        "secondary-report_93",
+        "secret-santa-jeff-15s-1869056634436699.mp4",
+        "secret-santa-jeff-6s-1654608049659933.mp4",
+        "secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "video-segment_35",
+        "video-segment_36",
+        "video-segment_37",
+        "video-segment_38",
+        "video-segment_39",
+        "video-segment_40",
+        "video-segment_41",
+        "video-segment_42",
+        "video-segment_43",
+        "video-segment_44",
+        "video-segment_45",
+        "video-segment_46",
+        "video-segment_47",
+        "video-segment_48",
+        "video-segment_49",
+        "video-segment_50",
+        "video-segment_51",
+        "video-segment_52",
+        "video-segment_53",
+        "video-segment_54",
+        "video-segment_55",
+        "video-segment_56",
+        "video-segment_57",
+        "video-segment_58",
+        "video-segment_59",
+        "video-segment_60",
+        "video-segment_61",
+        "video-segment_62",
+        "video-segment_63",
+        "video-segment_64",
+        "video-segment_65",
+        "video-segment_66",
+        "video-segment_67",
+        "video-segment_68",
+        "video-segment_69",
+        "video-segment_70",
+        "video-segment_71",
+        "video-segment_72",
+        "video-segment_73",
+        "video-segment_74"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_147",
+        "ad_148",
+        "ad_18",
+        "ad_19",
+        "ad_20",
+        "ad_21",
+        "ad_22",
+        "ad_23"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:39:46.387351+00:00",
+        "case_id": "case_05",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 29020,
+        "output_tokens": 2510,
+        "thinking_tokens": 0,
+        "total_tokens": 31530,
+        "estimated_cost_usd": 0.014981,
+        "latency_sec": 5.62,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_18', 'scope_33').",
+        "decision_metrics omitted ran pair ('ad_18', 'scope_67').",
+        "decision_metrics omitted ran pair ('ad_19', 'scope_33').",
+        "decision_metrics omitted ran pair ('ad_19', 'scope_67').",
+        "decision_metrics omitted ran pair ('ad_21', 'scope_33').",
+        "decision_metrics omitted ran pair ('ad_22', 'scope_67').",
+        "decision_metrics omitted ran pair ('ad_23', 'scope_117').",
+        "decision_metrics omitted ran pair ('ad_23', 'scope_33').",
+        "decision_metrics omitted ran pair ('ad_23', 'scope_67')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_117\"\n      },\n      \"allocation_usd\": 87\n    },\n    {\n      \"ad_variant_id\": \"ad_23\",\n      \"scope\": {\n        \"scope_id\": \"scope_88\"\n      },\n      \"allocation_usd\": 74\n    }\n  ],\n  \"unallocated_budget_usd\": 21,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_21\",\n      \"scope\": {\n        \"scope_id\": \"scope_117\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 2.41,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n   "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_18', 'scope_33').",
+    "decision_metrics omitted ran pair ('ad_18', 'scope_67').",
+    "decision_metrics omitted ran pair ('ad_19', 'scope_33').",
+    "decision_metrics omitted ran pair ('ad_19', 'scope_67').",
+    "decision_metrics omitted ran pair ('ad_21', 'scope_33').",
+    "decision_metrics omitted ran pair ('ad_22', 'scope_67').",
+    "decision_metrics omitted ran pair ('ad_23', 'scope_117').",
+    "decision_metrics omitted ran pair ('ad_23', 'scope_33').",
+    "decision_metrics omitted ran pair ('ad_23', 'scope_67')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_117"
+        },
+        "allocation_usd": 87
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_88"
+        },
+        "allocation_usd": 74
+      }
+    ],
+    "unallocated_budget_usd": 21,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_117"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_88"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_18",
+        "scope": {
+          "scope_id": "scope_117"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_88"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_18",
+        "scope": {
+          "scope_id": "scope_88"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_22",
+        "scope": {
+          "scope_id": "scope_117"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_19",
+        "scope": {
+          "scope_id": "scope_88"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_67"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 18.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_22",
+        "scope": {
+          "scope_id": "scope_33"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_19",
+        "scope": {
+          "scope_id": "scope_117"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_22",
+        "scope": {
+          "scope_id": "scope_88"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "gift_claim_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "disclaimers_or_fine_print",
+        "reference": "00:00–00:01",
+        "proposed_change": "Update promotional end date from expired '20/12/2020' to '20/12/2026'.",
+        "reason": "The ad displays an outdated year in the fine print which may cause confusion or compliance issues.",
+        "source_id": "ad_23"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_84",
+        "detail": "Ad ad_21 in scope_117 met the gift claim rejection rate limit of <= 11% with a 4.35% rate."
+      },
+      {
+        "source_id": "secondary-report_73",
+        "detail": "Ad ad_23 in scope_88 met the gift claim rejection rate limit of <= 11% with a 4.35% rate."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and allocation rules, budget was allocated to the top-ranked qualified pairs where both primary and secondary metrics are confirmed and meet limits. Ad variant ad_21 in scope_117 received USD 87 (full scope and limit cap) due to its strong cost_per_outcome of $2.41 and a passing rejection rate of 4.35%. Ad variant ad_23 in scope_88 received USD 74 (full scope and limit cap) with a cost_per_outcome of $3.50 and a passing rejection rate of 4.35%. Other scopes (scope_33, scope_67) were ineligible (eligible = 0), and other ad-scope pairs either failed secondary limits (such as ad_19 and ad_22 in certain scopes exceeding the 11% rejection rate cap) or had pending secondary reports (settles_on after as_of). The remaining USD 21 of the USD 182 budget is left unallocated because all qualified pairs have been filled to their maximum respective capacity caps."
+  },
+  "csv_row": {
+    "case_id": "case_05",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_117\"},\"allocation_usd\":87},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_88\"},\"allocation_usd\":74}]",
+    "unallocated_budget_usd": "21",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_117\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_88\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_18\",\"scope\":{\"scope_id\":\"scope_117\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_88\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_18\",\"scope\":{\"scope_id\":\"scope_88\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_22\",\"scope\":{\"scope_id\":\"scope_117\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_19\",\"scope\":{\"scope_id\":\"scope_88\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":20.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_67\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":18.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_22\",\"scope\":{\"scope_id\":\"scope_33\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":20.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_19\",\"scope\":{\"scope_id\":\"scope_117\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_22\",\"scope\":{\"scope_id\":\"scope_88\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"gift_claim_rejection_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":11.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"disclaimers_or_fine_print\",\"reference\":\"00:00–00:01\",\"proposed_change\":\"Update promotional end date from expired '20/12/2020' to '20/12/2026'.\",\"reason\":\"The ad displays an outdated year in the fine print which may cause confusion or compliance issues.\",\"source_id\":\"ad_23\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_84\",\"detail\":\"Ad ad_21 in scope_117 met the gift claim rejection rate limit of <= 11% with a 4.35% rate.\"},{\"source_id\":\"secondary-report_73\",\"detail\":\"Ad ad_23 in scope_88 met the gift claim rejection rate limit of <= 11% with a 4.35% rate.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and allocation rules, budget was allocated to the top-ranked qualified pairs where both primary and secondary metrics are confirmed and meet limits. Ad variant ad_21 in scope_117 received USD 87 (full scope and limit cap) due to its strong cost_per_outcome of $2.41 and a passing rejection rate of 4.35%. Ad variant ad_23 in scope_88 received USD 74 (full scope and limit cap) with a cost_per_outcome of $3.50 and a passing rejection rate of 4.35%. Other scopes (scope_33, scope_67) were ineligible (eligible = 0), and other ad-scope pairs either failed secondary limits (such as ad_19 and ad_22 in certain scopes exceeding the 11% rejection rate cap) or had pending secondary reports (settles_on after as_of). The remaining USD 21 of the USD 182 budget is left unallocated because all qualified pairs have been filled to their maximum respective capacity caps."
+  }
+}

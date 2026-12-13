@@ -1,0 +1,201 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "timestamp_utc": "2026-12-13T07:51:07.516789+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Loaded brief github.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_189",
+        "as_of": "2026-11-13"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=7, secondary=6, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203",
+        "automate-release-notes-1123269653856922.mp4",
+        "campaign_30",
+        "case_189",
+        "delivery_946",
+        "delivery_947",
+        "delivery_948",
+        "github",
+        "github.md",
+        "media/github/automate-release-notes-1123269653856922.mp4",
+        "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "one-patch-every-repo-1029248403561261.mp4",
+        "outcome-report_1930",
+        "outcome-report_1931",
+        "outcome-report_1932",
+        "outcome-report_1933",
+        "outcome-report_1934",
+        "outcome-report_1935",
+        "outcome-report_1936",
+        "scope_415",
+        "scope_416",
+        "secondary-report_1015",
+        "secondary-report_1016",
+        "secondary-report_1017",
+        "secondary-report_2516",
+        "secondary-report_2517",
+        "secondary-report_2518"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_139",
+        "ad_140",
+        "ad_141",
+        "ad_142",
+        "ad_187",
+        "ad_202",
+        "ad_203"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:51:07.514354+00:00",
+        "case_id": "case_189",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 11441,
+        "output_tokens": 958,
+        "thinking_tokens": 0,
+        "total_tokens": 12399,
+        "estimated_cost_usd": 0.005827,
+        "latency_sec": 2.93,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_415\"\n      },\n      \"allocation_usd\": 130\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_139\",\n      \"scope\": {\n        \"scope_id\": \"scope_415\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.66,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"correct_practice_org_share_of_workflow_starts\",\n        \"value\": 83.33,\n        \"unit\": \"percent\",\n        \"statu"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_416"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2516",
+        "detail": "Ad ad_139 in scope_415 achieved a confirmed correct practice org share of workflow starts of 83.33% (numerator 50, denominator 60), meeting the 82% threshold."
+      },
+      {
+        "source_id": "secondary-report_2517",
+        "detail": "Ad ad_140 in scope_415 has a pending audit share report settling on 2026-11-18, which is after the as_of date of 2026-11-13."
+      }
+    ],
+    "rationale": "Ad ad_139 in scope_415 is fully qualified with a confirmed cost per outcome of $6.66 and a confirmed secondary metric of 83.33%, satisfying the >= 82% requirement. Ad ad_140 in scope_415 is excluded from immediate rollout because its secondary audit report is pending with settles_on = 2026-11-18 (after as_of). Ad ad_139 in scope_416 has an unavailable secondary status and scope ineligible = 0. Therefore, the entire $130 budget is allocated to ad_139 in scope_415 up to its cap, leaving $0 unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_189",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_416\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2516\",\"detail\":\"Ad ad_139 in scope_415 achieved a confirmed correct practice org share of workflow starts of 83.33% (numerator 50, denominator 60), meeting the 82% threshold.\"},{\"source_id\":\"secondary-report_2517\",\"detail\":\"Ad ad_140 in scope_415 has a pending audit share report settling on 2026-11-18, which is after the as_of date of 2026-11-13.\"}]",
+    "rationale": "Ad ad_139 in scope_415 is fully qualified with a confirmed cost per outcome of $6.66 and a confirmed secondary metric of 83.33%, satisfying the >= 82% requirement. Ad ad_140 in scope_415 is excluded from immediate rollout because its secondary audit report is pending with settles_on = 2026-11-18 (after as_of). Ad ad_139 in scope_416 has an unavailable secondary status and scope ineligible = 0. Therefore, the entire $130 budget is allocated to ad_139 in scope_415 up to its cap, leaving $0 unallocated."
+  }
+}

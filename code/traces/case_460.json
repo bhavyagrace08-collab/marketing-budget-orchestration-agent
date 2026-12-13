@@ -1,0 +1,195 @@
+{
+  "case_id": "case_460",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "timestamp_utc": "2026-12-13T08:12:51.034538+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_460",
+        "as_of": "2026-06-20"
+      },
+      "result_summary": "scopes=3, deliveries=6, outcomes=12, secondary=6, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_460",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_1745",
+        "delivery_1746",
+        "delivery_1747",
+        "delivery_1748",
+        "delivery_1749",
+        "delivery_1750",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_3667",
+        "outcome-report_3668",
+        "outcome-report_3669",
+        "outcome-report_3670",
+        "outcome-report_3671",
+        "outcome-report_3672",
+        "outcome-report_3673",
+        "outcome-report_3674",
+        "outcome-report_3675",
+        "outcome-report_3676",
+        "outcome-report_3677",
+        "outcome-report_3678",
+        "scope_935",
+        "scope_936",
+        "scope_937",
+        "secondary-report_1814",
+        "secondary-report_1815",
+        "secondary-report_1816",
+        "secondary-report_1817",
+        "secondary-report_1818",
+        "secondary-report_1819"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:12:51.032059+00:00",
+        "case_id": "case_460",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10075,
+        "output_tokens": 681,
+        "thinking_tokens": 0,
+        "total_tokens": 10756,
+        "estimated_cost_usd": 0.004725,
+        "latency_sec": 5.86,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_123', 'scope_936').",
+        "decision_metrics omitted ran pair ('ad_123', 'scope_937').",
+        "decision_metrics omitted ran pair ('ad_124', 'scope_936').",
+        "decision_metrics omitted ran pair ('ad_124', 'scope_937')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_935\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_935\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 10758.02,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 5.77,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_123', 'scope_936').",
+    "decision_metrics omitted ran pair ('ad_123', 'scope_937').",
+    "decision_metrics omitted ran pair ('ad_124', 'scope_936').",
+    "decision_metrics omitted ran pair ('ad_124', 'scope_937')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 10758.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6390.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1814",
+        "detail": "Ad ad_123 in scope_935 met the coastal collection return rate limit of 8% with a confirmed rate of 5.77%."
+      },
+      {
+        "source_id": "outcome-report_3668",
+        "detail": "Ad ad_123 in scope_935 generated 286 confirmed retained eligible coastal collection orders."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and campaign objectives for net contribution from retained Coastal Collection orders, ad_123 in scope_935 is fully qualified and ranks first by net value (USD 10,758.02) while successfully meeting the secondary return rate limit of <=8% (actual 5.77%). The full budget of USD 155 is allocated entirely to this pair up to its cap, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_460",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"primary\":{\"name\":\"net_value\",\"value\":10758.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_935\"},\"primary\":{\"name\":\"net_value\",\"value\":6390.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1814\",\"detail\":\"Ad ad_123 in scope_935 met the coastal collection return rate limit of 8% with a confirmed rate of 5.77%.\"},{\"source_id\":\"outcome-report_3668\",\"detail\":\"Ad ad_123 in scope_935 generated 286 confirmed retained eligible coastal collection orders.\"}]",
+    "rationale": "Following the deterministic budget baseline and campaign objectives for net contribution from retained Coastal Collection orders, ad_123 in scope_935 is fully qualified and ranks first by net value (USD 10,758.02) while successfully meeting the secondary return rate limit of <=8% (actual 5.77%). The full budget of USD 155 is allocated entirely to this pair up to its cap, leaving zero unallocated budget."
+  }
+}

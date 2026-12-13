@@ -1,0 +1,245 @@
+{
+  "case_id": "case_414",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "timestamp_utc": "2026-12-13T08:08:44.028095+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_414",
+        "as_of": "2026-09-23"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_60",
+        "ad-limit_61",
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_414",
+        "delivery_801",
+        "delivery_802",
+        "delivery_803",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_1601",
+        "outcome-report_1602",
+        "outcome-report_1603",
+        "outcome-report_1604",
+        "outcome-report_1605",
+        "outcome-report_1606",
+        "scope_321",
+        "scope_322",
+        "secondary-report_870",
+        "secondary-report_871",
+        "secondary-report_872"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:08:44.026063+00:00",
+        "case_id": "case_414",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7871,
+        "output_tokens": 1455,
+        "thinking_tokens": 0,
+        "total_tokens": 9326,
+        "estimated_cost_usd": 0.005999,
+        "latency_sec": 3.95,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_321\"\n      },\n      \"allocation_usd\": 73\n    },\n    {\n      \"ad_variant_id\": \"ad_93\",\n      \"scope\": {\n        \"scope_id\": \"scope_322\"\n      },\n      \"allocation_usd\": 70\n    }\n  ],\n  \"unallocated_budget_usd\": 41,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_321\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.54,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "allocation_usd": 73
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 41,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_93",
+        "element": "ad_copy",
+        "reference": "ad_93 copy and ad_173 / ad_218 comparison",
+        "proposed_change": "Incorporate early size availability cues directly into the primary ad copy, matching the phrasing used in ad_173 ('Check available Air Monarch IV sizes before ordering').",
+        "reason": "Ad_93 achieved a low raw cost per outcome in California but failed the secondary return rate limit (13.11% vs 10% max), whereas ad_92 (which features early size cue copy) successfully met the return rate limit (7.55%). Adding size cues earlier helps set customer expectations and reduces returns.",
+        "source_id": "secondary-report_872"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Standard copy without prominent size cue",
+          "Arm B: Creative featuring early size cue (\"Check available Air Monarch IV sizes before ordering\")"
+        ],
+        "varied": [
+          "Ad copy and call-to-action highlighting size availability prior to checkout"
+        ],
+        "held_fixed": [
+          "Geographic scope (California scope_321)",
+          "Product (Nike Air Monarch IV)",
+          "Platform and device targeting"
+        ],
+        "decision_rule": "Switch rollout preference to the size-cued creative if its secondary return rate meets the <=10% limit while maintaining a competitive cost per retained outcome.",
+        "estimated_cost_usd": 55,
+        "available_for_test_usd": 41,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_870",
+        "detail": "Ad_92 in scope_321 achieved a confirmed 7.55% return rate, successfully meeting the <=10% secondary limit."
+      },
+      {
+        "source_id": "secondary-report_872",
+        "detail": "Ad_93 in scope_321 recorded a 13.11% return rate, failing the secondary <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_871",
+        "detail": "Ad_93 in scope_322 achieved an 8.16% return rate, successfully meeting the <=10% secondary limit."
+      }
+    ],
+    "rationale": "Allocations follow the deterministic baseline and qualified rollout placements: ad_92 in California (scope_321) receives $73 (capped at its active ad limit) and ad_93 in New York (scope_322) receives $70 (capped at scope limit), as both pairs are fully confirmed and satisfy the secondary return rate limit of <=10%. Ad_93 in California (scope_321) is excluded from rollout due to failing the secondary return rate limit (13.11%). The remaining $41 unallocated budget is insufficient to fully fund the requested test slot requiring at least $54 ($27 per arm plus a $6 setup fee), so the test remains unallocated while meeting the deadline constraint."
+  },
+  "csv_row": {
+    "case_id": "case_414",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_321\"},\"allocation_usd\":73},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_322\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": "41",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_321\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_321\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_322\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_93\",\"element\":\"ad_copy\",\"reference\":\"ad_93 copy and ad_173 / ad_218 comparison\",\"proposed_change\":\"Incorporate early size availability cues directly into the primary ad copy, matching the phrasing used in ad_173 ('Check available Air Monarch IV sizes before ordering').\",\"reason\":\"Ad_93 achieved a low raw cost per outcome in California but failed the secondary return rate limit (13.11% vs 10% max), whereas ad_92 (which features early size cue copy) successfully met the return rate limit (7.55%). Adding size cues earlier helps set customer expectations and reduces returns.\",\"source_id\":\"secondary-report_872\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Arm A: Standard copy without prominent size cue\",\"Arm B: Creative featuring early size cue (\\\"Check available Air Monarch IV sizes before ordering\\\")\"],\"varied\":[\"Ad copy and call-to-action highlighting size availability prior to checkout\"],\"held_fixed\":[\"Geographic scope (California scope_321)\",\"Product (Nike Air Monarch IV)\",\"Platform and device targeting\"],\"decision_rule\":\"Switch rollout preference to the size-cued creative if its secondary return rate meets the <=10% limit while maintaining a competitive cost per retained outcome.\",\"estimated_cost_usd\":55,\"available_for_test_usd\":41,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_870\",\"detail\":\"Ad_92 in scope_321 achieved a confirmed 7.55% return rate, successfully meeting the <=10% secondary limit.\"},{\"source_id\":\"secondary-report_872\",\"detail\":\"Ad_93 in scope_321 recorded a 13.11% return rate, failing the secondary <=10% limit.\"},{\"source_id\":\"secondary-report_871\",\"detail\":\"Ad_93 in scope_322 achieved an 8.16% return rate, successfully meeting the <=10% secondary limit.\"}]",
+    "rationale": "Allocations follow the deterministic baseline and qualified rollout placements: ad_92 in California (scope_321) receives $73 (capped at its active ad limit) and ad_93 in New York (scope_322) receives $70 (capped at scope limit), as both pairs are fully confirmed and satisfy the secondary return rate limit of <=10%. Ad_93 in California (scope_321) is excluded from rollout due to failing the secondary return rate limit (13.11%). The remaining $41 unallocated budget is insufficient to fully fund the requested test slot requiring at least $54 ($27 per arm plus a $6 setup fee), so the test remains unallocated while meeting the deadline constraint."
+  }
+}

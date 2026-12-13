@@ -1,0 +1,243 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "timestamp_utc": "2026-12-13T08:10:09.016378+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Loaded brief postman.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_433",
+        "as_of": "2026-02-22"
+      },
+      "result_summary": "scopes=4, deliveries=4, outcomes=8, secondary=3, ad_limits=2, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_697",
+        "ad-limit_698",
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27",
+        "api-platform-finserv-guide-4126846444292440.jpg",
+        "api-platform-guide-908447204974668.jpg",
+        "campaign_05",
+        "case_433",
+        "delivery_715",
+        "delivery_716",
+        "delivery_717",
+        "delivery_718",
+        "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "media/postman/api-platform-guide-908447204974668.jpg",
+        "outcome-report_1485",
+        "outcome-report_1486",
+        "outcome-report_1487",
+        "outcome-report_1488",
+        "outcome-report_1489",
+        "outcome-report_1490",
+        "outcome-report_1491",
+        "outcome-report_1492",
+        "postman",
+        "postman.md",
+        "scope_253",
+        "scope_254",
+        "scope_255",
+        "scope_256",
+        "secondary-report_813",
+        "secondary-report_814",
+        "secondary-report_815"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_149",
+        "ad_150",
+        "ad_210",
+        "ad_211",
+        "ad_24",
+        "ad_25",
+        "ad_26",
+        "ad_27"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:10:09.013507+00:00",
+        "case_id": "case_433",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 9310,
+        "output_tokens": 1137,
+        "thinking_tokens": 0,
+        "total_tokens": 10447,
+        "estimated_cost_usd": 0.005635,
+        "latency_sec": 4.26,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_253\"\n      },\n      \"allocation_usd\": 110\n    }\n  ],\n  \"unallocated_budget_usd\": 30,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_24\",\n      \"scope\": {\n        \"scope_id\": \"scope_253\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.29,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"failed_guide_delivery_rate\",\n        \"value\": 5.56,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "allocation_usd": 110
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_256"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_254"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_255"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rationale",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Standard test slot",
+          "Accelerated test slot"
+        ],
+        "varied": [
+          "Delivery speed and inventory parameters"
+        ],
+        "held_fixed": [
+          "General platform engineering guide PDF and CTA"
+        ],
+        "decision_rule": "Choose the largest feasible slot with a settled result by February 25, meeting the failed guide delivery rate limit <= 8%."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_813",
+        "detail": "Ad 24 in scope 253 met the failed guide delivery rate limit with a 5.56% rate."
+      },
+      {
+        "source_id": "ad-limit_698",
+        "detail": "Ad limits specify mutual exclusivity and delivery rules for the general guide rollout slots."
+      }
+    ],
+    "rationale": "In accordance with the deterministic budget baseline and campaign guidelines, scope_253 (US platform engineering leads) running ad_24 is fully qualified with a confirmed primary cost per outcome of $5.29 and a secondary failed guide delivery rate of 5.56% (meeting the <=8% limit). We allocate $110 to this pair, hitting its max spend cap. The remaining $30 of the $140 total budget is kept unallocated as other scopes are either ineligible (scope_254, scope_256) or unavailable (scope_255)."
+  },
+  "csv_row": {
+    "case_id": "case_433",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_253\"},\"allocation_usd\":110}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_253\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_256\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":3.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_254\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_27\",\"scope\":{\"scope_id\":\"scope_255\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rationale\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Standard test slot\",\"Accelerated test slot\"],\"varied\":[\"Delivery speed and inventory parameters\"],\"held_fixed\":[\"General platform engineering guide PDF and CTA\"],\"decision_rule\":\"Choose the largest feasible slot with a settled result by February 25, meeting the failed guide delivery rate limit <= 8%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_813\",\"detail\":\"Ad 24 in scope 253 met the failed guide delivery rate limit with a 5.56% rate.\"},{\"source_id\":\"ad-limit_698\",\"detail\":\"Ad limits specify mutual exclusivity and delivery rules for the general guide rollout slots.\"}]",
+    "rationale": "In accordance with the deterministic budget baseline and campaign guidelines, scope_253 (US platform engineering leads) running ad_24 is fully qualified with a confirmed primary cost per outcome of $5.29 and a secondary failed guide delivery rate of 5.56% (meeting the <=8% limit). We allocate $110 to this pair, hitting its max spend cap. The remaining $30 of the $140 total budget is kept unallocated as other scopes are either ineligible (scope_254, scope_256) or unavailable (scope_255)."
+  }
+}

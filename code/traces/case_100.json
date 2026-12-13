@@ -1,0 +1,234 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "timestamp_utc": "2026-12-13T07:44:55.857911+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Loaded brief hersheys.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_100",
+        "as_of": "2026-05-05"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_493",
+        "ad-limit_494",
+        "ad-limit_495",
+        "ad-limit_496",
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209",
+        "campaign_27",
+        "case_100",
+        "creme-bars-15s-1419606686685883.mp4",
+        "creme-bars-6s-1071196952278470.mp4",
+        "delivery_2378",
+        "delivery_2379",
+        "delivery_2380",
+        "hersheys",
+        "hersheys.md",
+        "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "outcome-report_4991",
+        "outcome-report_4992",
+        "outcome-report_4993",
+        "outcome-report_4994",
+        "outcome-report_4995",
+        "outcome-report_4996",
+        "scope_1383",
+        "scope_1384",
+        "secondary-report_2389",
+        "secondary-report_2390",
+        "secondary-report_2391"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "result_summary": "Attached cached VLM analysis for 7/7 ads",
+      "ads_with_media_analysis": [
+        "ad_127",
+        "ad_128",
+        "ad_129",
+        "ad_130",
+        "ad_183",
+        "ad_208",
+        "ad_209"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:44:55.855646+00:00",
+        "case_id": "case_100",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 10542,
+        "output_tokens": 1245,
+        "thinking_tokens": 0,
+        "total_tokens": 11787,
+        "estimated_cost_usd": 0.006275,
+        "latency_sec": 3.5,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_1383\"\n      },\n      \"allocation_usd\": 95\n    },\n    {\n      \"ad_variant_id\": \"ad_128\",\n      \"scope\": {\n        \"scope_id\": \"scope_1384\"\n      },\n      \"allocation_usd\": 65\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_127\",\n      \"scope\": {\n        \"scope_id\": \"scope_1383\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.73,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\":"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "isolated first-flavor shot creative",
+          "standard multi-flavor creative"
+        ],
+        "varied": [
+          "creative opening and featured product isolation"
+        ],
+        "held_fixed": [
+          "audience scopes",
+          "retailer delivery ZIP codes",
+          "CTA and secondary substitution tracking"
+        ],
+        "decision_rule": "Switch rollout spend to the isolated first-flavor shot variant if it improves retained order cost per outcome while keeping the featured bar substitution rate at or below 10% after both arms settle.",
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 310,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2389",
+        "detail": "Ad_127 in scope_1383 achieved a confirmed substitution rate of 7.98% (numerator 65, denominator 815), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_2390",
+        "detail": "Ad_128 in scope_1384 achieved a confirmed substitution rate of 7.62% (numerator 64, denominator 840), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_2391",
+        "detail": "Ad_129 in scope_1383 failed the secondary limit with a substitution rate of 15.38% (78/507)."
+      }
+    ],
+    "rationale": "Following the baseline allocation rules and campaign objective, the $160 budget is allocated across the two approved and qualified market placements. Ad_127 (scope_1383) receives $95 up to its current signed spend clearance cap, and ad_128 (scope_1384) receives the remaining $65. Ad_129 is excluded due to failing the secondary substitution rate limit (15.38% vs 10% max). The proposed creative comparison regarding an isolated first-flavor shot is currently awaiting approval and does not affect today's spend, but it fits within testing allowances and deadlines for future evaluation."
+  },
+  "csv_row": {
+    "case_id": "case_100",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1383\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":15.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"isolated first-flavor shot creative\",\"standard multi-flavor creative\"],\"varied\":[\"creative opening and featured product isolation\"],\"held_fixed\":[\"audience scopes\",\"retailer delivery ZIP codes\",\"CTA and secondary substitution tracking\"],\"decision_rule\":\"Switch rollout spend to the isolated first-flavor shot variant if it improves retained order cost per outcome while keeping the featured bar substitution rate at or below 10% after both arms settle.\",\"estimated_cost_usd\":150,\"available_for_test_usd\":310,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2389\",\"detail\":\"Ad_127 in scope_1383 achieved a confirmed substitution rate of 7.98% (numerator 65, denominator 815), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_2390\",\"detail\":\"Ad_128 in scope_1384 achieved a confirmed substitution rate of 7.62% (numerator 64, denominator 840), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_2391\",\"detail\":\"Ad_129 in scope_1383 failed the secondary limit with a substitution rate of 15.38% (78/507).\"}]",
+    "rationale": "Following the baseline allocation rules and campaign objective, the $160 budget is allocated across the two approved and qualified market placements. Ad_127 (scope_1383) receives $95 up to its current signed spend clearance cap, and ad_128 (scope_1384) receives the remaining $65. Ad_129 is excluded due to failing the secondary substitution rate limit (15.38% vs 10% max). The proposed creative comparison regarding an isolated first-flavor shot is currently awaiting approval and does not affect today's spend, but it fits within testing allowances and deadlines for future evaluation."
+  }
+}

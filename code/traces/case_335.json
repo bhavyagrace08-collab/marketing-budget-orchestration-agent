@@ -1,0 +1,181 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "timestamp_utc": "2026-12-13T08:02:47.482770+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Loaded brief dailyobjects.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_335",
+        "as_of": "2026-05-14"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_282",
+        "ad-limit_283",
+        "ad-limit_284",
+        "ad-limit_285",
+        "ad_153",
+        "ad_32",
+        "ad_33",
+        "ad_34",
+        "ad_35",
+        "ad_36",
+        "campaign_07",
+        "case_335",
+        "dailyobjects",
+        "dailyobjects.md",
+        "delivery_1619",
+        "delivery_1620",
+        "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "outcome-report_3405",
+        "outcome-report_3406",
+        "outcome-report_3407",
+        "outcome-report_3408",
+        "scope_852",
+        "scope_853",
+        "secondary-report_1688",
+        "secondary-report_1689",
+        "stack-leatherette-camera-control-1737526587462512.mp4",
+        "stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "result_summary": "Attached cached VLM analysis for 3/6 ads",
+      "ads_with_media_analysis": [
+        "ad_32",
+        "ad_34",
+        "ad_35"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:02:47.480255+00:00",
+        "case_id": "case_335",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8016,
+        "output_tokens": 776,
+        "thinking_tokens": 0,
+        "total_tokens": 8792,
+        "estimated_cost_usd": 0.004345,
+        "latency_sec": 2.53,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_34\",\n      \"scope\": {\n        \"scope_id\": \"scope_853\"\n      },\n      \"allocation_usd\": 75\n    }\n  ],\n  \"unallocated_budget_usd\": 75,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_33\",\n      \"scope\": {\n        \"scope_id\": \"scope_852\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.46,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_case_return_rate\",\n        \"value\": 5.71,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "evidence_refs[2]: source_id 'computed_metrics_by_ad_scope' not in exact case ID list."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_852"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_283",
+        "detail": "Ad ad_33 in scope_852 has max_spend_usd = 0.0 and remaining_capacity = 0 as of 2026-05-13, making it ineligible for further allocation."
+      },
+      {
+        "source_id": "ad-limit_285",
+        "detail": "Ad ad_34 in scope_853 has an approved backup capacity cap of USD 75.0 effective by cutoff."
+      },
+      {
+        "source_id": "computed_metrics_by_ad_scope",
+        "detail": "Ad ad_34 in scope_853 achieved a confirmed cost per outcome of USD 6.89 and met the secondary return rate limit."
+      }
+    ],
+    "rationale": "Following the deterministic baseline and campaign constraints, ad_34 in scope_853 is fully qualified with a confirmed cost per outcome of USD 6.89 and a return rate meeting the secondary limit, receiving its full available cap of USD 75. Ad_33 in scope_852 is excluded from new allocations due to an updated operational limit reducing its remaining capacity to 0 as of 2026-05-13. Consequently, the remaining USD 75 of the total USD 150 budget is left unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_335",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_852\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_283\",\"detail\":\"Ad ad_33 in scope_852 has max_spend_usd = 0.0 and remaining_capacity = 0 as of 2026-05-13, making it ineligible for further allocation.\"},{\"source_id\":\"ad-limit_285\",\"detail\":\"Ad ad_34 in scope_853 has an approved backup capacity cap of USD 75.0 effective by cutoff.\"},{\"source_id\":\"computed_metrics_by_ad_scope\",\"detail\":\"Ad ad_34 in scope_853 achieved a confirmed cost per outcome of USD 6.89 and met the secondary return rate limit.\"}]",
+    "rationale": "Following the deterministic baseline and campaign constraints, ad_34 in scope_853 is fully qualified with a confirmed cost per outcome of USD 6.89 and a return rate meeting the secondary limit, receiving its full available cap of USD 75. Ad_33 in scope_852 is excluded from new allocations due to an updated operational limit reducing its remaining capacity to 0 as of 2026-05-13. Consequently, the remaining USD 75 of the total USD 150 budget is left unallocated."
+  }
+}

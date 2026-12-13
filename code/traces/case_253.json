@@ -1,0 +1,173 @@
+{
+  "case_id": "case_253",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "timestamp_utc": "2026-12-13T07:56:36.165100+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "result_summary": "Loaded brief red-bull.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "result_summary": "scopes=1, deliveries=2, outcomes=5, secondary=2, ad_limits=1, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_96",
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70",
+        "campaign_15",
+        "case_253",
+        "delivery_1003",
+        "delivery_1004",
+        "festive-plans-1-1141689365129194.mp4",
+        "festive-plans-2-4732549503647523.mp4",
+        "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "outcome-report_2062",
+        "outcome-report_2063",
+        "outcome-report_2064",
+        "outcome-report_2065",
+        "outcome-report_2066",
+        "red-bull",
+        "red-bull.md",
+        "scope_453",
+        "secondary-report_1072",
+        "secondary-report_1073"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_166",
+        "ad_67",
+        "ad_68",
+        "ad_69",
+        "ad_70"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T07:56:36.162994+00:00",
+        "case_id": "case_253",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 6913,
+        "output_tokens": 767,
+        "thinking_tokens": 0,
+        "total_tokens": 7680,
+        "estimated_cost_usd": 0.003991,
+        "latency_sec": 2.46,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_453\"\n      },\n      \"allocation_usd\": 145\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_453\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.75,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"stock_related_cancellation_rate\",\n        \"value\": 6.25,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "outcome-report_2066",
+        "detail": "Ad ad_67 generated 22 confirmed fulfilled featured multipack orders in scope_453."
+      },
+      {
+        "source_id": "secondary-report_1072",
+        "detail": "Ad ad_67 met the stock-related cancellation rate limit of 8% with a rate of 6.25%."
+      },
+      {
+        "source_id": "outcome-report_2064",
+        "detail": "Ad ad_68 generated 13 confirmed fulfilled featured multipack orders in scope_453."
+      }
+    ],
+    "rationale": "Both ad variants (ad_67 and ad_68) are qualified within scope_453, having confirmed primary and secondary metrics that satisfy the cancellation rate limit of <=8%. Ad ad_67 achieves a superior cost per outcome ($4.75 vs $8.03) and comfortably exceeds the client requirement of at least 11 confirmed outcomes (delivering 22). Following the objective to rank by lower cost per outcome, ad_67 is prioritized first and receives the full requested budget of $145 today, matching its scope maximum spend limit. Ad_68 is skipped as the budget is fully exhausted by the top-ranked variant. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_253",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_453\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_453\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_453\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2066\",\"detail\":\"Ad ad_67 generated 22 confirmed fulfilled featured multipack orders in scope_453.\"},{\"source_id\":\"secondary-report_1072\",\"detail\":\"Ad ad_67 met the stock-related cancellation rate limit of 8% with a rate of 6.25%.\"},{\"source_id\":\"outcome-report_2064\",\"detail\":\"Ad ad_68 generated 13 confirmed fulfilled featured multipack orders in scope_453.\"}]",
+    "rationale": "Both ad variants (ad_67 and ad_68) are qualified within scope_453, having confirmed primary and secondary metrics that satisfy the cancellation rate limit of <=8%. Ad ad_67 achieves a superior cost per outcome ($4.75 vs $8.03) and comfortably exceeds the client requirement of at least 11 confirmed outcomes (delivering 22). Following the objective to rank by lower cost per outcome, ad_67 is prioritized first and receives the full requested budget of $145 today, matching its scope maximum spend limit. Ad_68 is skipped as the budget is fully exhausted by the top-ranked variant. No budget remains unallocated."
+  }
+}

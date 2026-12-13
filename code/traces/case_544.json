@@ -1,0 +1,184 @@
+{
+  "case_id": "case_544",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "timestamp_utc": "2026-12-13T08:19:06.113431+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Loaded brief jbl.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_544",
+        "as_of": "2026-07-15"
+      },
+      "result_summary": "scopes=2, deliveries=2, outcomes=4, secondary=2, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_418",
+        "ad-limit_419",
+        "ad-limit_420",
+        "ad-limit_421",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "campaign_25",
+        "case_544",
+        "delivery_1847",
+        "delivery_1848",
+        "jbl",
+        "jbl.md",
+        "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "outcome-report_3881",
+        "outcome-report_3882",
+        "outcome-report_3883",
+        "outcome-report_3884",
+        "scope_1006",
+        "scope_1007",
+        "secondary-report_1916",
+        "secondary-report_1917",
+        "soundgear-sisters-getaway-1148597707925628.mp4",
+        "soundgear-sisters-training-1022795287549995.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:19:06.111429+00:00",
+        "case_id": "case_544",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 14725,
+        "output_tokens": 725,
+        "thinking_tokens": 0,
+        "total_tokens": 15450,
+        "estimated_cost_usd": 0.00623,
+        "latency_sec": 2.48,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_1006\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_1006\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.69,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_soundgear_clips_return_rate\",\n        \"value\": 7.41,\n        \"unit\": \"percent\",\n        \"status\": \"con"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1006"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1006"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1007"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1916",
+        "detail": "Ad ad_117 in scope_1006 achieved an eligible return rate of 7.41% (36 returns out of 486 orders), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1917",
+        "detail": "Ad ad_118 in scope_1007 achieved an eligible return rate of 4.76% (14 returns out of 294 orders), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Ad ad_117 in scope_1006 is fully qualified with a confirmed cost per outcome of $4.69 and a confirmed return rate of 7.41% (meeting the <=10% limit). Following the deterministic budget baseline and ranking by cost_per_outcome, the entire requested budget of $150.00 is allocated to ad_117 in scope_1006 up to its ad limit cap. No budget remains unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_544",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1006\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1006\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1007\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_1916\",\"detail\":\"Ad ad_117 in scope_1006 achieved an eligible return rate of 7.41% (36 returns out of 486 orders), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_1917\",\"detail\":\"Ad ad_118 in scope_1007 achieved an eligible return rate of 4.76% (14 returns out of 294 orders), meeting the <=10% limit.\"}]",
+    "rationale": "Ad ad_117 in scope_1006 is fully qualified with a confirmed cost per outcome of $4.69 and a confirmed return rate of 7.41% (meeting the <=10% limit). Following the deterministic budget baseline and ranking by cost_per_outcome, the entire requested budget of $150.00 is allocated to ad_117 in scope_1006 up to its ad limit cap. No budget remains unallocated."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "case_id": "case_60",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "timestamp_utc": "2026-12-13T05:34:39.386928+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Loaded brief amul.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "result_summary": "scopes=3, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74",
+        "amul",
+        "amul.md",
+        "campaign_16",
+        "case_60",
+        "delivery_834",
+        "delivery_835",
+        "delivery_836",
+        "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "nashik-scooping-parlour-1931441694681199.jpg",
+        "outcome-report_1672",
+        "outcome-report_1673",
+        "outcome-report_1674",
+        "outcome-report_1675",
+        "outcome-report_1676",
+        "outcome-report_1677",
+        "parbhani-parlour-1705825387657865.jpg",
+        "scope_342",
+        "scope_343",
+        "scope_344",
+        "secondary-report_903",
+        "secondary-report_904",
+        "secondary-report_905"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Attached cached VLM analysis for 6/6 ads",
+      "ads_with_media_analysis": [
+        "ad_167",
+        "ad_188",
+        "ad_71",
+        "ad_72",
+        "ad_73",
+        "ad_74"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T05:34:39.384218+00:00",
+        "case_id": "case_60",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8190,
+        "output_tokens": 909,
+        "thinking_tokens": 0,
+        "total_tokens": 9099,
+        "estimated_cost_usd": 0.004729,
+        "latency_sec": 2.86,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_71\",\n      \"scope\": {\n        \"scope_id\": \"scope_343\"\n      },\n      \"allocation_usd\": 150\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_71\",\n      \"scope\": {\n        \"scope_id\": \"scope_343\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.34,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"invalid_campaign_code_rate\",\n        \"value\": 8.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_342"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_344"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_904",
+        "detail": "Ad ad_71 in scope_343 achieved a confirmed invalid campaign code rate of 8.0% (numerator 32, denominator 400), satisfying the <=10% secondary limit."
+      },
+      {
+        "source_id": "secondary-report_903",
+        "detail": "Ad ad_72 in scope_342 recorded an invalid campaign code rate of 11.0% (numerator 44, denominator 400), failing the <=10% secondary limit."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, the full request budget of USD 150 is allocated to ad_71 in scope_343, which is a fully qualified pair with a confirmed cost per outcome of $9.34 and a passing secondary invalid campaign code rate of 8.0% (meeting the <= 10% limit). Other pairs such as ad_72 in scope_342 failed the secondary limit requirement (11.0% invalid campaign code rate), and ad_72 in scope_344 is in a scope with eligible=0. All budget is exhausted, leaving zero unallocated."
+  },
+  "csv_row": {
+    "case_id": "case_60",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_343\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_343\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_342\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_344\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_904\",\"detail\":\"Ad ad_71 in scope_343 achieved a confirmed invalid campaign code rate of 8.0% (numerator 32, denominator 400), satisfying the <=10% secondary limit.\"},{\"source_id\":\"secondary-report_903\",\"detail\":\"Ad ad_72 in scope_342 recorded an invalid campaign code rate of 11.0% (numerator 44, denominator 400), failing the <=10% secondary limit.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, the full request budget of USD 150 is allocated to ad_71 in scope_343, which is a fully qualified pair with a confirmed cost per outcome of $9.34 and a passing secondary invalid campaign code rate of 8.0% (meeting the <= 10% limit). Other pairs such as ad_72 in scope_342 failed the secondary limit requirement (11.0% invalid campaign code rate), and ad_72 in scope_344 is in a scope with eligible=0. All budget is exhausted, leaving zero unallocated."
+  }
+}

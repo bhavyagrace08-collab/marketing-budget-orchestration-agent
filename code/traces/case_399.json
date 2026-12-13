@@ -1,0 +1,216 @@
+{
+  "case_id": "case_399",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "timestamp_utc": "2026-12-13T08:07:37.117215+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=1, video_segments=0",
+      "record_ids": [
+        "ab-test_399",
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_399",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_684",
+        "delivery_685",
+        "delivery_686",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_1423",
+        "outcome-report_1424",
+        "outcome-report_1425",
+        "outcome-report_1426",
+        "outcome-report_1427",
+        "outcome-report_1428",
+        "scope_233",
+        "scope_234",
+        "secondary-report_780",
+        "secondary-report_781",
+        "secondary-report_783"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:07:37.114798+00:00",
+        "case_id": "case_399",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8610,
+        "output_tokens": 1259,
+        "thinking_tokens": 0,
+        "total_tokens": 9869,
+        "estimated_cost_usd": 0.00573,
+        "latency_sec": 4.07,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_233\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_233\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 2356.6,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 6.61,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n    "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_234"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5352.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line: ad_123 control vs ad_182 treatment"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm 01 (ad_123) spent USD 373.40, generating 65 confirmed outcomes with a confirmed return rate of 6.61% (passing the <= 8% limit) and net value of USD 2,356.60. Arm 02 (ad_182) spent USD 373.40, generating 110 confirmed outcomes and net value of USD 4,246.60, but its return rate metric is pending with settles_on = 2026-06-24 (after the as_of date 2026-06-20 and decision deadline 2026-06-23)."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_781",
+        "detail": "Ad ad_182 return rate metric is pending and settles on 2026-06-24, which is past the decision deadline of 2026-06-23."
+      },
+      {
+        "source_id": "secondary-report_780",
+        "detail": "Ad ad_123 return rate is confirmed at 6.61%, meeting the limit of <= 8%."
+      }
+    ],
+    "rationale": "The request asks whether the team can apply the proposed creative edit in New York before the next flight using the A/B report for net contribution. In scope_233 (New York), ad_123 serves as the control and qualifies immediately with confirmed primary and secondary metrics meeting the return rate limit. The treatment variant ad_182 achieved higher preliminary outcomes but has a pending secondary return rate metric that settles on 2026-06-24—after both the as_of date (2026-06-20) and the decision deadline (2026-06-23)—making it ineligible for rollout allocation in this decision window. Consequently, the full budget of USD 155 is allocated to the qualified control pair (ad_123, scope_233) up to its maximum cap, leaving zero unallocated budget."
+  },
+  "csv_row": {
+    "case_id": "case_399",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"primary\":{\"name\":\"net_value\",\"value\":2356.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_234\"},\"primary\":{\"name\":\"net_value\",\"value\":5352.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":7.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_233\"},\"primary\":{\"name\":\"net_value\",\"value\":4246.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_399\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Ad copy opening line: ad_123 control vs ad_182 treatment\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Arm 01 (ad_123) spent USD 373.40, generating 65 confirmed outcomes with a confirmed return rate of 6.61% (passing the <= 8% limit) and net value of USD 2,356.60. Arm 02 (ad_182) spent USD 373.40, generating 110 confirmed outcomes and net value of USD 4,246.60, but its return rate metric is pending with settles_on = 2026-06-24 (after the as_of date 2026-06-20 and decision deadline 2026-06-23).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_781\",\"detail\":\"Ad ad_182 return rate metric is pending and settles on 2026-06-24, which is past the decision deadline of 2026-06-23.\"},{\"source_id\":\"secondary-report_780\",\"detail\":\"Ad ad_123 return rate is confirmed at 6.61%, meeting the limit of <= 8%.\"}]",
+    "rationale": "The request asks whether the team can apply the proposed creative edit in New York before the next flight using the A/B report for net contribution. In scope_233 (New York), ad_123 serves as the control and qualifies immediately with confirmed primary and secondary metrics meeting the return rate limit. The treatment variant ad_182 achieved higher preliminary outcomes but has a pending secondary return rate metric that settles on 2026-06-24—after both the as_of date (2026-06-20) and the decision deadline (2026-06-23)—making it ineligible for rollout allocation in this decision window. Consequently, the full budget of USD 155 is allocated to the qualified control pair (ad_123, scope_233) up to its maximum cap, leaving zero unallocated budget."
+  }
+}

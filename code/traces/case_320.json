@@ -1,0 +1,252 @@
+{
+  "case_id": "case_320",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "timestamp_utc": "2026-12-13T08:01:38.977624+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Loaded brief jbl.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_320",
+        "as_of": "2026-07-14"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_537",
+        "ad-limit_538",
+        "ad-limit_539",
+        "ad-limit_540",
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201",
+        "aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "campaign_25",
+        "case_320",
+        "delivery_2410",
+        "delivery_2411",
+        "delivery_2412",
+        "jbl",
+        "jbl.md",
+        "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "outcome-report_5055",
+        "outcome-report_5056",
+        "outcome-report_5057",
+        "outcome-report_5058",
+        "outcome-report_5059",
+        "outcome-report_5060",
+        "scope_1407",
+        "scope_1408",
+        "secondary-report_2421",
+        "secondary-report_2422",
+        "secondary-report_2423",
+        "soundgear-sisters-getaway-1148597707925628.mp4",
+        "soundgear-sisters-training-1022795287549995.mp4"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "result_summary": "Attached cached VLM analysis for 9/9 ads",
+      "ads_with_media_analysis": [
+        "ad_117",
+        "ad_118",
+        "ad_119",
+        "ad_120",
+        "ad_121",
+        "ad_122",
+        "ad_181",
+        "ad_200",
+        "ad_201"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:01:38.974588+00:00",
+        "case_id": "case_320",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 15572,
+        "output_tokens": 1444,
+        "thinking_tokens": 0,
+        "total_tokens": 17016,
+        "estimated_cost_usd": 0.008282,
+        "latency_sec": 3.58,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_1407\"\n      },\n      \"allocation_usd\": 55\n    },\n    {\n      \"ad_variant_id\": \"ad_118\",\n      \"scope\": {\n        \"scope_id\": \"scope_1408\"\n      },\n      \"allocation_usd\": 85\n    }\n  ],\n  \"unallocated_budget_usd\": 10,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_117\",\n      \"scope\": {\n        \"scope_id\": \"scope_1407\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.18,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\""
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "allocation_usd": 55
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "allocation_usd": 85
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "opening_hook",
+        "reference": "00:00–00:02",
+        "proposed_change": "Modify the first shot to show the ear fit while holding the use case fixed.",
+        "reason": "Addresses the draft creative question ('can the first shot show the ear fit while holding the use case fixed?') to test whether an earlier ear-fit visual improves performance without altering the travel/getaway narrative.",
+        "source_id": "delivery_2410"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_117 (current hook)",
+          "ear-fit focused hook"
+        ],
+        "varied": [
+          "opening hook visual focusing on ear fit"
+        ],
+        "held_fixed": [
+          "use case",
+          "product",
+          "destination",
+          "overall narrative"
+        ],
+        "decision_rule": "Switch rollout allocation to the tested variant if cost_per_outcome is lower and eligible_soundgear_clips_return_rate remains <= 10% after both arms settle.",
+        "estimated_cost_usd": 70.0,
+        "available_for_test_usd": 280.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2421",
+        "detail": "ad_117 in scope_1407 achieved a confirmed return rate of 6.45% (10 returns out of 155 orders), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_2422",
+        "detail": "ad_118 in scope_1408 achieved a confirmed return rate of 6.67% (15 returns out of 225 orders), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_2423",
+        "detail": "ad_121 in scope_1407 failed the secondary return rate limit with 14.94% (65 returns out of 435 orders)."
+      }
+    ],
+    "rationale": "We allocated the $150 budget across the two qualified and compliant pairs based on cost-per-outcome ranking and signed ad limits. Ad_117 (California scope_1407) is allocated $55 (reaching its ad limit of $55), and Ad_118 (Florida scope_1408) is allocated $85 (reaching its ad limit of $85), leaving $10 unallocated to reconcile the $150 budget. Ad_121 was excluded because its secondary return rate (14.94%) exceeded the 10% limit. The proposed creative comparison testing whether the first shot can show the ear fit while holding the use case fixed is awaiting approval and should not affect today's rollout spend, but a test is proposed within the available testing allowance to address the draft creative question before the decision deadline."
+  },
+  "csv_row": {
+    "case_id": "case_320",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1407\"},\"allocation_usd\":55},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1408\"},\"allocation_usd\":85}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1407\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1408\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_121\",\"scope\":{\"scope_id\":\"scope_1407\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":14.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"element\":\"opening_hook\",\"reference\":\"00:00–00:02\",\"proposed_change\":\"Modify the first shot to show the ear fit while holding the use case fixed.\",\"reason\":\"Addresses the draft creative question ('can the first shot show the ear fit while holding the use case fixed?') to test whether an earlier ear-fit visual improves performance without altering the travel/getaway narrative.\",\"source_id\":\"delivery_2410\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_117 (current hook)\",\"ear-fit focused hook\"],\"varied\":[\"opening hook visual focusing on ear fit\"],\"held_fixed\":[\"use case\",\"product\",\"destination\",\"overall narrative\"],\"decision_rule\":\"Switch rollout allocation to the tested variant if cost_per_outcome is lower and eligible_soundgear_clips_return_rate remains <= 10% after both arms settle.\",\"estimated_cost_usd\":70.0,\"available_for_test_usd\":280.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2421\",\"detail\":\"ad_117 in scope_1407 achieved a confirmed return rate of 6.45% (10 returns out of 155 orders), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_2422\",\"detail\":\"ad_118 in scope_1408 achieved a confirmed return rate of 6.67% (15 returns out of 225 orders), meeting the <=10% limit.\"},{\"source_id\":\"secondary-report_2423\",\"detail\":\"ad_121 in scope_1407 failed the secondary return rate limit with 14.94% (65 returns out of 435 orders).\"}]",
+    "rationale": "We allocated the $150 budget across the two qualified and compliant pairs based on cost-per-outcome ranking and signed ad limits. Ad_117 (California scope_1407) is allocated $55 (reaching its ad limit of $55), and Ad_118 (Florida scope_1408) is allocated $85 (reaching its ad limit of $85), leaving $10 unallocated to reconcile the $150 budget. Ad_121 was excluded because its secondary return rate (14.94%) exceeded the 10% limit. The proposed creative comparison testing whether the first shot can show the ear fit while holding the use case fixed is awaiting approval and should not affect today's rollout spend, but a test is proposed within the available testing allowance to address the draft creative question before the decision deadline."
+  }
+}

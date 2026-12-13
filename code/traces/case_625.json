@@ -1,0 +1,220 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "timestamp_utc": "2026-12-13T08:25:14.651840+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Loaded brief renault.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_625",
+        "as_of": "2026-04-24"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=4, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad-limit_691",
+        "ad-limit_692",
+        "ad-limit_694",
+        "ad-limit_695",
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80",
+        "campaign_17",
+        "case_625",
+        "delivery_2366",
+        "delivery_2367",
+        "delivery_2368",
+        "discover-kangoo-28046608111677272.jpg",
+        "e-transit-custom-grant-1446723580690528.jpg",
+        "kangoo-electric-test-drive-958576530566999.jpg",
+        "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "outcome-report_4967",
+        "outcome-report_4968",
+        "outcome-report_4969",
+        "outcome-report_4970",
+        "outcome-report_4971",
+        "outcome-report_4972",
+        "ranger-72-hour-test-drive-1346224535237521.jpg",
+        "renault",
+        "renault.md",
+        "scope_1375",
+        "scope_1376",
+        "secondary-report_2377",
+        "secondary-report_2378",
+        "secondary-report_2379"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_168",
+        "ad_169",
+        "ad_75",
+        "ad_76",
+        "ad_77",
+        "ad_78",
+        "ad_79",
+        "ad_80"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:25:14.649092+00:00",
+        "case_id": "case_625",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 8495,
+        "output_tokens": 1131,
+        "thinking_tokens": 0,
+        "total_tokens": 9626,
+        "estimated_cost_usd": 0.005376,
+        "latency_sec": 3.14,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_1375\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_75\",\n      \"scope\": {\n        \"scope_id\": \"scope_1375\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.27,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"dealer_no_show_rate\",\n        \"value\": 14.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"o"
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_1376"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "artwork and trim visibility",
+        "reference": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "proposed_change": "Ensure the exact E-Tech Electric trim is visibly featured in the vehicle artwork itself rather than relying on captions.",
+        "reason": "Ad limit guidance (ad-limit_692) specifies that direct-booking flights using 'Book Now' must show the exact E-Tech Electric trim directly in the artwork.",
+        "source_id": "ad-limit_692"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "scope_1375",
+        "detail": "Scope 1375 in Greater London is eligible and has a max spend of USD 155.0."
+      },
+      {
+        "source_id": "ad-limit_692",
+        "detail": "Ad 76 has an active ad limit reducing its max spend to USD 128.0 and requiring artwork to display the exact E-Tech Electric trim."
+      },
+      {
+        "source_id": "ad-limit_695",
+        "detail": "Ad 75 maintains a max spend capacity of USD 155.0 under the direct-booking flight conditions."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and exact allocation rules, ad_75 in scope_1375 is fully qualified with a confirmed cost per outcome of USD 6.27 and meets the dealer no-show rate limit. Ad_75 is ranked first and receives the full USD 155 budget allocation (exhausting scope_1375's maximum spend cap). Ad_76 also passes qualification but has its ad limit capped at USD 128 under ad-limit_692, leaving no remaining budget capacity after ad_75 takes the USD 155 slot. Scope_1376 is ineligible (eligible = 0), so ad_169 is excluded from rollout allocation. As a result, unallocated budget is USD 0."
+  },
+  "csv_row": {
+    "case_id": "case_625",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1375\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1375\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1375\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_1376\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.04,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_76\",\"element\":\"artwork and trim visibility\",\"reference\":\"media/renault/kangoo-electric-test-drive-958576530566999.jpg\",\"proposed_change\":\"Ensure the exact E-Tech Electric trim is visibly featured in the vehicle artwork itself rather than relying on captions.\",\"reason\":\"Ad limit guidance (ad-limit_692) specifies that direct-booking flights using 'Book Now' must show the exact E-Tech Electric trim directly in the artwork.\",\"source_id\":\"ad-limit_692\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1375\",\"detail\":\"Scope 1375 in Greater London is eligible and has a max spend of USD 155.0.\"},{\"source_id\":\"ad-limit_692\",\"detail\":\"Ad 76 has an active ad limit reducing its max spend to USD 128.0 and requiring artwork to display the exact E-Tech Electric trim.\"},{\"source_id\":\"ad-limit_695\",\"detail\":\"Ad 75 maintains a max spend capacity of USD 155.0 under the direct-booking flight conditions.\"}]",
+    "rationale": "Following the deterministic budget baseline and exact allocation rules, ad_75 in scope_1375 is fully qualified with a confirmed cost per outcome of USD 6.27 and meets the dealer no-show rate limit. Ad_75 is ranked first and receives the full USD 155 budget allocation (exhausting scope_1375's maximum spend cap). Ad_76 also passes qualification but has its ad limit capped at USD 128 under ad-limit_692, leaving no remaining budget capacity after ad_75 takes the USD 155 slot. Scope_1376 is ineligible (eligible = 0), so ad_169 is excluded from rollout allocation. As a result, unallocated budget is USD 0."
+  }
+}

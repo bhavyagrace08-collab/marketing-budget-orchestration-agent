@@ -1,0 +1,347 @@
+{
+  "case_id": "case_21",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-30",
+  "timestamp_utc": "2026-12-12T18:42:26.334394+00:00",
+  "final_status": "passed_with_warnings",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Loaded brief nike.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_21",
+        "as_of": "2026-09-30"
+      },
+      "result_summary": "scopes=4, deliveries=16, outcomes=32, secondary=16, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96",
+        "air-monarch-on-and-off-field-1362780035846833.jpg",
+        "air-monarch-work-3422506447952881.jpg",
+        "campaign_20",
+        "case_21",
+        "delivery_337",
+        "delivery_338",
+        "delivery_339",
+        "delivery_340",
+        "delivery_341",
+        "delivery_342",
+        "delivery_343",
+        "delivery_344",
+        "delivery_345",
+        "delivery_346",
+        "delivery_347",
+        "delivery_348",
+        "delivery_349",
+        "delivery_350",
+        "delivery_351",
+        "delivery_352",
+        "holiday-footwear-in-store-29554070647538336.jpg",
+        "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media/nike/air-monarch-work-3422506447952881.jpg",
+        "nike",
+        "nike.md",
+        "outcome-report_673",
+        "outcome-report_674",
+        "outcome-report_675",
+        "outcome-report_676",
+        "outcome-report_677",
+        "outcome-report_678",
+        "outcome-report_679",
+        "outcome-report_680",
+        "outcome-report_681",
+        "outcome-report_682",
+        "outcome-report_683",
+        "outcome-report_684",
+        "outcome-report_685",
+        "outcome-report_686",
+        "outcome-report_687",
+        "outcome-report_688",
+        "outcome-report_689",
+        "outcome-report_690",
+        "outcome-report_691",
+        "outcome-report_692",
+        "outcome-report_693",
+        "outcome-report_694",
+        "outcome-report_695",
+        "outcome-report_696",
+        "outcome-report_697",
+        "outcome-report_698",
+        "outcome-report_699",
+        "outcome-report_700",
+        "outcome-report_701",
+        "outcome-report_702",
+        "outcome-report_703",
+        "outcome-report_704",
+        "scope_08",
+        "scope_68",
+        "scope_89",
+        "scope_97",
+        "secondary-report_376",
+        "secondary-report_377",
+        "secondary-report_378",
+        "secondary-report_380",
+        "secondary-report_381",
+        "secondary-report_382",
+        "secondary-report_383",
+        "secondary-report_384",
+        "secondary-report_385",
+        "secondary-report_386",
+        "secondary-report_387",
+        "secondary-report_389",
+        "secondary-report_390",
+        "secondary-report_391",
+        "secondary-report_392",
+        "secondary-report_393"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "result_summary": "Attached cached VLM analysis for 8/8 ads",
+      "ads_with_media_analysis": [
+        "ad_173",
+        "ad_218",
+        "ad_219",
+        "ad_92",
+        "ad_93",
+        "ad_94",
+        "ad_95",
+        "ad_96"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-12T18:42:26.330729+00:00",
+        "case_id": "case_21",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 17318,
+        "output_tokens": 1530,
+        "thinking_tokens": 0,
+        "total_tokens": 18848,
+        "estimated_cost_usd": 0.00902,
+        "latency_sec": 3.26,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [
+        "decision_metrics omitted ran pair ('ad_92', 'scope_89').",
+        "decision_metrics omitted ran pair ('ad_92', 'scope_97').",
+        "decision_metrics omitted ran pair ('ad_93', 'scope_08').",
+        "decision_metrics omitted ran pair ('ad_93', 'scope_89').",
+        "decision_metrics omitted ran pair ('ad_93', 'scope_97').",
+        "decision_metrics omitted ran pair ('ad_94', 'scope_89').",
+        "decision_metrics omitted ran pair ('ad_94', 'scope_97').",
+        "decision_metrics omitted ran pair ('ad_96', 'scope_68').",
+        "decision_metrics omitted ran pair ('ad_96', 'scope_89').",
+        "decision_metrics omitted ran pair ('ad_96', 'scope_97')."
+      ],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_68\"\n      },\n      \"allocation_usd\": 99\n    },\n    {\n      \"ad_variant_id\": \"ad_94\",\n      \"scope\": {\n        \"scope_id\": \"scope_08\"\n      },\n      \"allocation_usd\": 55\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_92\",\n      \"scope\": {\n        \"scope_id\": \"scope_68\"\n      },\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 3.94,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n      "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [
+    "decision_metrics omitted ran pair ('ad_92', 'scope_89').",
+    "decision_metrics omitted ran pair ('ad_92', 'scope_97').",
+    "decision_metrics omitted ran pair ('ad_93', 'scope_08').",
+    "decision_metrics omitted ran pair ('ad_93', 'scope_89').",
+    "decision_metrics omitted ran pair ('ad_93', 'scope_97').",
+    "decision_metrics omitted ran pair ('ad_94', 'scope_89').",
+    "decision_metrics omitted ran pair ('ad_94', 'scope_97').",
+    "decision_metrics omitted ran pair ('ad_96', 'scope_68').",
+    "decision_metrics omitted ran pair ('ad_96', 'scope_89').",
+    "decision_metrics omitted ran pair ('ad_96', 'scope_97')."
+  ],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "allocation_usd": 99
+      },
+      {
+        "ad_variant_id": "ad_94",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_94",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_94",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_68"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_96",
+        "scope": {
+          "scope_id": "scope_08"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "air_monarch_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_377",
+        "detail": "Ad ad_92 in California (scope_68) achieved a confirmed return rate of 5.88% (1 return out of 17 orders), leaving a 4.12 percentage-point cushion below the 10% ceiling."
+      },
+      {
+        "source_id": "secondary-report_386",
+        "detail": "Ad ad_94 in New York (scope_08) achieved a confirmed return rate of 5.56% (1 return out of 18 orders), leaving a 4.44 percentage-point cushion below the 10% ceiling."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, budget is allocated to the top-ranked qualified ad-scope pairs meeting the cost-per-outcome objective and return-rate limit of <=10%. Ad ad_92 in California (scope_68) is funded with USD 99 (its full scope/ad cap), delivering a confirmed cost per retained order of USD 3.94 and a return rate of 5.88% (a 4.12 percentage-point cushion). Ad ad_94 in New York (scope_08) is funded with the remaining USD 55 of the request budget, achieving a confirmed cost per outcome of USD 4.71 and a return rate of 5.56% (a 4.44 percentage-point cushion). All other pairs are either less cost-effective, out of scope, or pending settled return metrics."
+  },
+  "csv_row": {
+    "case_id": "case_21",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_68\"},\"allocation_usd\":99},{\"ad_variant_id\":\"ad_94\",\"scope\":{\"scope_id\":\"scope_08\"},\"allocation_usd\":55}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_68\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"air_monarch_return_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_94\",\"scope\":{\"scope_id\":\"scope_08\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"air_monarch_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_08\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"air_monarch_return_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_94\",\"scope\":{\"scope_id\":\"scope_68\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"air_monarch_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_68\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"air_monarch_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_96\",\"scope\":{\"scope_id\":\"scope_08\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"air_monarch_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_377\",\"detail\":\"Ad ad_92 in California (scope_68) achieved a confirmed return rate of 5.88% (1 return out of 17 orders), leaving a 4.12 percentage-point cushion below the 10% ceiling.\"},{\"source_id\":\"secondary-report_386\",\"detail\":\"Ad ad_94 in New York (scope_08) achieved a confirmed return rate of 5.56% (1 return out of 18 orders), leaving a 4.44 percentage-point cushion below the 10% ceiling.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, budget is allocated to the top-ranked qualified ad-scope pairs meeting the cost-per-outcome objective and return-rate limit of <=10%. Ad ad_92 in California (scope_68) is funded with USD 99 (its full scope/ad cap), delivering a confirmed cost per retained order of USD 3.94 and a return rate of 5.88% (a 4.12 percentage-point cushion). Ad ad_94 in New York (scope_08) is funded with the remaining USD 55 of the request budget, achieving a confirmed cost per outcome of USD 4.71 and a return rate of 5.56% (a 4.44 percentage-point cushion). All other pairs are either less cost-effective, out of scope, or pending settled return metrics."
+  }
+}

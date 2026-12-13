@@ -1,0 +1,202 @@
+{
+  "case_id": "case_304",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "timestamp_utc": "2026-12-13T08:00:12.656376+00:00",
+  "final_status": "passed",
+  "attempts_used": 1,
+  "tool_calls": [
+    {
+      "tool": "get_client_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded brief bose.md"
+    },
+    {
+      "tool": "get_case_evidence",
+      "args": {
+        "case_id": "case_304",
+        "as_of": "2026-06-19"
+      },
+      "result_summary": "scopes=2, deliveries=3, outcomes=6, secondary=3, ad_limits=0, ab_tests=0, video_segments=0",
+      "record_ids": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182",
+        "bose",
+        "bose.md",
+        "campaign_26",
+        "case_304",
+        "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "delivery_2163",
+        "delivery_2164",
+        "delivery_2165",
+        "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "outcome-report_4543",
+        "outcome-report_4544",
+        "outcome-report_4545",
+        "outcome-report_4546",
+        "outcome-report_4547",
+        "outcome-report_4548",
+        "scope_1227",
+        "scope_1228",
+        "secondary-report_2203",
+        "secondary-report_2204",
+        "secondary-report_2205"
+      ]
+    },
+    {
+      "tool": "get_media_description",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Attached cached VLM analysis for 5/5 ads",
+      "ads_with_media_analysis": [
+        "ad_123",
+        "ad_124",
+        "ad_125",
+        "ad_126",
+        "ad_182"
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "timestamp": "2026-12-13T08:00:12.655319+00:00",
+        "case_id": "case_304",
+        "stage": "agent_attempt_1",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 7674,
+        "output_tokens": 1008,
+        "thinking_tokens": 0,
+        "total_tokens": 8682,
+        "estimated_cost_usd": 0.004822,
+        "latency_sec": 3.42,
+        "finish_reason": "STOP"
+      },
+      "validation_errors": [],
+      "validation_warnings": [],
+      "raw_response_preview": "{\n  \"allocations\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_1227\"\n      },\n      \"allocation_usd\": 155\n    }\n  ],\n  \"unallocated_budget_usd\": 0,\n  \"decision_metrics\": [\n    {\n      \"ad_variant_id\": \"ad_123\",\n      \"scope\": {\n        \"scope_id\": \"scope_1227\"\n      },\n      \"primary\": {\n        \"name\": \"net_value\",\n        \"value\": 3132.78,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"coastal_collection_return_rate\",\n        \"value\": 5.0,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n  "
+    }
+  ],
+  "final_validation_errors": [],
+  "final_validation_warnings": [],
+  "final_plan": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_126",
+        "scope": {
+          "scope_id": "scope_1228"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4613.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_124",
+        "element": "ad_copy",
+        "reference": "ad_124 copy",
+        "proposed_change": "Prepend SKU availability messaging or explicit availability status before the collection message.",
+        "reason": "Placing actual SKU availability before the general collection message helps clarify stock levels immediately for interested buyers, potentially increasing conversion efficiency.",
+        "source_id": "delivery_2164"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_2203",
+        "detail": "Ad ad_123 in scope scope_1227 achieved a confirmed coastal collection return rate of 5.0% (18/360), meeting the <=8% secondary limit."
+      },
+      {
+        "source_id": "outcome-report_4544",
+        "detail": "Ad ad_123 in scope scope_1227 generated 84 retained eligible coastal collection orders, resulting in a confirmed net value of $3,132.78."
+      }
+    ],
+    "rationale": "Following the deterministic budget baseline and allocation rules, the full request budget of $155 is allocated to ad_123 in scope scope_1227. Both ad_123 and ad_124 met eligibility criteria and secondary return rate limits in New York (scope_1227), but ad_123 matches the deterministic baseline's top-ranked allocation. Scope scope_1228 is ineligible (eligible = 0) and excluded from rollout. There is zero unallocated budget remaining."
+  },
+  "csv_row": {
+    "case_id": "case_304",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1227\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1227\"},\"primary\":{\"name\":\"net_value\",\"value\":3132.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1227\"},\"primary\":{\"name\":\"net_value\",\"value\":3132.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_126\",\"scope\":{\"scope_id\":\"scope_1228\"},\"primary\":{\"name\":\"net_value\",\"value\":4613.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"ad_copy\",\"reference\":\"ad_124 copy\",\"proposed_change\":\"Prepend SKU availability messaging or explicit availability status before the collection message.\",\"reason\":\"Placing actual SKU availability before the general collection message helps clarify stock levels immediately for interested buyers, potentially increasing conversion efficiency.\",\"source_id\":\"delivery_2164\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"secondary-report_2203\",\"detail\":\"Ad ad_123 in scope scope_1227 achieved a confirmed coastal collection return rate of 5.0% (18/360), meeting the <=8% secondary limit.\"},{\"source_id\":\"outcome-report_4544\",\"detail\":\"Ad ad_123 in scope scope_1227 generated 84 retained eligible coastal collection orders, resulting in a confirmed net value of $3,132.78.\"}]",
+    "rationale": "Following the deterministic budget baseline and allocation rules, the full request budget of $155 is allocated to ad_123 in scope scope_1227. Both ad_123 and ad_124 met eligibility criteria and secondary return rate limits in New York (scope_1227), but ad_123 matches the deterministic baseline's top-ranked allocation. Scope scope_1228 is ineligible (eligible = 0) and excluded from rollout. There is zero unallocated budget remaining."
+  }
+}
